@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 6,
+  "catalogRevision": 7,
   "defaultFamily": "standard",
   "families": {
     "standard": {
       "currentBySchema": {
-        "1": "standard-r5-s1-e1"
+        "1": "standard-r6-s1-e1"
       },
       "releases": [
         {
@@ -177,12 +177,46 @@
             "url": "https://github.com/wh-rules/wh-rules-data/releases/download/standard-r5-s1-e1/standard-r5-s1-e1.zip"
           },
           "publishedAt": "2026-11-26T21:21:27Z"
+        },
+        {
+          "family": "standard",
+          "revision": 6,
+          "exportRevision": 1,
+          "tag": "standard-r6-s1-e1",
+          "rulesetRef": {
+            "id": "rs-ae79b885bbe3c12a784c7ca4a016e495a00174b1d786164c68f5fa285194198f",
+            "contentHash": "ae79b885bbe3c12a784c7ca4a016e495a00174b1d786164c68f5fa285194198f"
+          },
+          "baseRulesetRef": null,
+          "names": {
+            "en": "GW app 2.8.1 · MFM 1.6",
+            "ru": "Приложение GW 2.8.1 · MFM 1.6"
+          },
+          "scope": null,
+          "highlights": null,
+          "changeRefs": [
+            "995"
+          ],
+          "effectiveFrom": "2026-10-16",
+          "effectiveTo": null,
+          "appDataVersion": 995,
+          "mfmVersion": "1.6",
+          "manifest": {
+            "path": "bundles/standard-r6-s1-e1/manifest.json",
+            "sha256": "710e1a03f80c2a03ce3189c89cc68d9f198bb80e66820986b6a575b14e83c493"
+          },
+          "archive": {
+            "path": "archives/standard-r6-s1-e1.zip",
+            "sha256": "7efff765f7fa2b92fc287f9018cd4a5fdfb0a108213d14a6cd72ae4040c81fba",
+            "url": "https://github.com/wh-rules/wh-rules-data/releases/download/standard-r6-s1-e1/standard-r6-s1-e1.zip"
+          },
+          "publishedAt": "2026-12-01T10:56:05Z"
         }
       ]
     },
     "wcw-2026": {
       "currentBySchema": {
-        "1": "wcw-2026-r5-s1-e1"
+        "1": "wcw-2026-r6-s1-e1"
       },
       "releases": [
         {
@@ -449,6 +483,59 @@
             "url": "https://github.com/wh-rules/wh-rules-data/releases/download/wcw-2026-r5-s1-e1/wcw-2026-r5-s1-e1.zip"
           },
           "publishedAt": "2026-11-26T21:21:44Z"
+        },
+        {
+          "family": "wcw-2026",
+          "revision": 6,
+          "exportRevision": 1,
+          "tag": "wcw-2026-r6-s1-e1",
+          "rulesetRef": {
+            "id": "rs-8b0ee3caae0f3b164c211a1e45edf2cd54a3fb393fb0dad2f96a8d60c08e605d",
+            "contentHash": "8b0ee3caae0f3b164c211a1e45edf2cd54a3fb393fb0dad2f96a8d60c08e605d"
+          },
+          "baseRulesetRef": {
+            "contentHash": "ae79b885bbe3c12a784c7ca4a016e495a00174b1d786164c68f5fa285194198f",
+            "id": "rs-ae79b885bbe3c12a784c7ca4a016e495a00174b1d786164c68f5fa285194198f"
+          },
+          "names": {
+            "en": "WCW 2026",
+            "ru": "WCW 2026"
+          },
+          "scope": {
+            "en": "Official GW rules for WCW 2026. Elsewhere, use by agreement. Some rulings may become general rules. GW’s next update is planned for the week of 7 December.",
+            "ru": "Официальные правила GW для WCW 2026. Вне турнира применяются по договорённости. Часть решений может войти в общие правила. Ближайшее обновление GW запланировано на неделю с 7 декабря."
+          },
+          "highlights": {
+            "en": [
+              "Answers from the Warhammer studio for the event: 40 questions on the Core Rules, the Mission Deck and 12 factions.",
+              "Rules changed: Shambling Wall, Double-cross, Grot Shields, Unholy Resilience, Umbralefic Crystal, the Deathwing and more.",
+              "Weapons changed: Blood Angels, Chaos Space Marines, Deathwatch, Aggressor Squad.",
+              "Five Chapter detachments may not include units drawn from another Chapter."
+            ],
+            "ru": [
+              "Ответы студии Warhammer для турнира: 40 вопросов по базовым правилам, колоде миссий и 12 фракциям.",
+              "Изменены правила: Shambling Wall, Double-cross, Grot Shields, Unholy Resilience, Umbralefic Crystal, Deathwing и другие.",
+              "Изменено оружие: Blood Angels, Chaos Space Marines, Deathwatch, Aggressor Squad.",
+              "Пять детачментов орденов не могут включать юниты других орденов."
+            ]
+          },
+          "changeRefs": [
+            "wcw-2026"
+          ],
+          "effectiveFrom": null,
+          "effectiveTo": null,
+          "appDataVersion": 995,
+          "mfmVersion": "1.6",
+          "manifest": {
+            "path": "bundles/wcw-2026-r6-s1-e1/manifest.json",
+            "sha256": "76b58e8fae350d926ffeb0285bf37714d65618dae733afa995ff71ee3751812a"
+          },
+          "archive": {
+            "path": "archives/wcw-2026-r6-s1-e1.zip",
+            "sha256": "b84b963cae2bf5c0e65132f66b14916156196b063f60b2d4b69322884d2186af",
+            "url": "https://github.com/wh-rules/wh-rules-data/releases/download/wcw-2026-r6-s1-e1/wcw-2026-r6-s1-e1.zip"
+          },
+          "publishedAt": "2026-12-01T10:56:18Z"
         }
       ]
     }
