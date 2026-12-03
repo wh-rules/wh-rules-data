@@ -17,6 +17,10 @@ A tag such as `wcw-2026-r1-s1-e1` identifies rules revision 1, schema 1, export 
 A new accepted rules snapshot increments the family's rules revision. A packaging
 correction increments its export revision. An incompatible JSON contract increments the
 schema version. The catalog revision tracks changes to the catalog and its pointers.
+The GW app data and MFM versions identify upstream sources. A WH Rules correction
+can create a new rules revision while both upstream versions stay the same.
+`baseRulesetRef` identifies the Standard snapshot behind a WCW export. A WCW ZIP
+contains the complete result and can be imported on its own.
 
 ## Following updates
 
@@ -48,6 +52,7 @@ checks the corresponding canonical JSON or the original bytes of an image.
 | `roster/<slug>.js`, `ledBy/<slug>.js` | `data/roster/<slug>.json`, `data/ledBy/<slug>.json` |
 | `mfm/<file>.js` | `data/mfm/<file>.json` |
 | `missions.js`, `missionsRu.js` | `data/missions.json`, `data/missionsRu.json` |
+| `crucible/*.json` (when present) | [`data/crucible/*.json`](#crucible-of-champions) |
 
 JSON objects derived from JS modules contain their original declarative exports.
 Read a default export at `payload.default`, and named exports by name.
@@ -126,3 +131,83 @@ payload = (manifest_path.parent / record["path"]).read_bytes()
 assert hashlib.sha256(payload).hexdigest() == record["sha256"]
 datasheets = json.loads(payload)["default"]
 ```
+
+## Crucible of Champions
+
+Crucible is an optional narrative supplement, first included in Standard r8 and
+WCW 2026 r8 under schema 1. Detect support by looking for
+`data/crucible/catalogue.json` in `manifest.files`. Earlier archives omit
+the section. A client opening a roster pinned to an earlier archive should
+preserve its saved choices if it cannot resolve the character.
+
+Read all four files from the same archive.
+`catalogue.json` provides faction archetypes, profiles, weapons, specialisms and
+abilities. Keep the archetype and option identifiers when saving roster choices.
+`rules.json` provides army limits, weapon pricing, faction inheritance and
+restrictions, bodyguard aliases and localized summaries. Archetype overrides
+include per-model choices, paired abilities, required weapon steps and pricing.
+`abilityHints.json` maps the string form of a numeric ability ID to short
+`en` and `ru` descriptions. Native abilities
+carry their English text on the archetype. Look up their Russian text in
+`nativeRu.json` using the ability name, or the archetype name for an unnamed ability.
+
+Save this example as `read_crucible.py`. From the download directory, run
+`python3 read_crucible.py standard-r8-s1-e1.zip` (or pass the WCW archive).
+It prints the Hyperscientist’s native rule in English and Russian.
+
+```python
+import json
+import sys
+from zipfile import ZipFile
+
+with ZipFile(sys.argv[1]) as bundle:
+    manifest = json.loads(bundle.read("manifest.json"))
+    files = manifest["files"]
+    if "data/crucible/catalogue.json" not in files:
+        raise SystemExit(f"{manifest['tag']} has no bundled Crucible data")
+
+    def read(name):
+        record = files[f"data/crucible/{name}.json"]
+        return json.loads(bundle.read(record["path"]))
+
+    heroes = read("catalogue")["necrons"]["archetypes"]
+    hero = next(a for a in heroes if a["name"] == "Hyperscientist")
+    russian = read("nativeRu")
+    for ability in hero["nativeAbilities"]:
+        print(ability["text"])
+        print(russian[ability["name"] or hero["name"]])
+```
+
+A WH Rules saved build has `revision: 2` and uses
+`<faction slug>/<numeric archetype id>` as its kind. Keep the numeric IDs as
+integers large enough for unsigned 32-bit values. Its
+`patron`, `spec`, `skills` and `arms` reference numeric option IDs. Zero denotes
+an unselected patron or specialism. In a per-model archetype, `arms` belongs
+to the first model and `otherArms` holds one ID list per remaining model.
+An older build with no `otherArms` uses the first model's weapons for each
+model. Each model’s weapons contribute to the unit’s price. For Tri-lobe Vectors,
+`skills[i]` belongs to model `i`, and all three ability IDs must be distinct.
+The Hyperscientist's `pairedAbilityGroup` permits either one ordinary ability
+or two distinct abilities from that group.
+
+Start the unit’s points at the archetype’s `pts`, then add the selected patron,
+specialism and abilities’ `pts` once each (a missing value contributes zero).
+For each model add its selected weapons’ `extraCost` values and a surcharge
+for each weapon beyond `rules.includedWeapons`. The surcharge is
+`archetype.extraWeaponCost` when present, otherwise `rules.extraWeaponCost`.
+An explicit zero overrides the default.
+
+Faction inheritance merges the parent's archetypes, specialisms, abilities and
+weapons with the child's rows. Apply the child's excluded keywords afterwards.
+An option's `archs` restricts eligible archetype IDs. A guard is an initial
+hidden flag followed by ordered conditional replacements. Conditions name a
+normalized keyword or choice, prefix it with `!` for negation, or combine
+conditions in arrays starting with `and` or `or`. Weapon profiles provide
+name, range, attacks, skill, strength, AP, damage and weapon abilities in order.
+
+The underlying supplement is Games Workshop's *The Maelstrom: Lair of the
+Tyrant*, Crucible of Champions (10th edition). Catalogue IDs and choice
+conditions come from the project's BSData 10th-edition import. English native
+abilities combine that import with the project's book transcriptions. The
+Russian native texts and localized ability summaries are project overlays.
+Bodyguard aliases adapt the book's unit names to this ruleset's datasheets.
