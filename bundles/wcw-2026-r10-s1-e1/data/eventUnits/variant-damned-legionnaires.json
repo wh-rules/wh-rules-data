@@ -1,0 +1,203 @@
+{
+  "abilities": [
+    {
+      "name": "Combat Squads",
+      "text": "In the Declare Battle Formations step, you can split this unit into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units)."
+    },
+    {
+      "name": "Vengeful Spectres",
+      "text": "In your Shooting phase or the Fight phase, when this unit has attacked, select one enemy unit (excluding MONSTER/VEHICLE units) hit by those attacks. That unit makes a **[gloss:battle-shock-test:battle-shock roll]**, with -1 to that **battle-shock roll**."
+    }
+  ],
+  "composition": [
+    "1 Legionnaire Sergeant model",
+    "9 Legionnaire models"
+  ],
+  "core": "Deep Strike",
+  "factionKeywords": [
+    "Adeptus Astartes"
+  ],
+  "id": "variant-damned-legionnaires",
+  "keywords": [
+    "Infantry",
+    "Explosives",
+    "Imperium",
+    "Redacted"
+  ],
+  "loadout": "**The Legionnaire Sergeant is equipped with:** 1 Bolt Pistol; 1 Chainsword.\n\n**Every Legionnaire is equipped with:** 1 Boltgun; 1 Bolt Pistol; 1 Spectral Weapon.",
+  "melee": [
+    {
+      "a": "4",
+      "ap": "-3",
+      "d": "1",
+      "name": "Blazing Blade",
+      "s": "6",
+      "tags": [],
+      "ws": "3+"
+    },
+    {
+      "a": "5",
+      "ap": "-3",
+      "d": "1",
+      "name": "Chainsword",
+      "s": "5",
+      "tags": [],
+      "ws": "3+"
+    },
+    {
+      "a": "3",
+      "ap": "-3",
+      "d": "1",
+      "name": "Spectral Weapon",
+      "s": "5",
+      "tags": [],
+      "ws": "3+"
+    }
+  ],
+  "name": "Damned Legionnaires",
+  "options": [
+    "The Legionnaire Sergeant can have their Bolt Pistol replaced with 1 Plasma Pistol.",
+    "The Legionnaire Sergeant can have their Chainsword replaced with 1 Blazing Blade.",
+    "1 Legionnaire model can have their Boltgun replaced with 1 Heavy Flamer.",
+    "1 Legionnaire model can have their Boltgun replaced with one of the following:\n▪ 1 Meltagun\n▪ 1 Plasma Gun",
+    "1 Legionnaire model equipped with 1 Boltgun can be equipped with 1 Legionnaire Banner."
+  ],
+  "points": [
+    {
+      "models": 10,
+      "note": "1st",
+      "points": 165
+    },
+    {
+      "models": 10,
+      "note": "2nd+",
+      "points": 180
+    }
+  ],
+  "profiles": [
+    {
+      "inv": "4+",
+      "ld": "6+",
+      "m": "6\"",
+      "name": "Damned Legionnaires",
+      "oc": "1",
+      "sv": "3+",
+      "t": "5",
+      "w": "2"
+    }
+  ],
+  "ranged": [
+    {
+      "a": "1",
+      "ap": "-1",
+      "bs": "3+",
+      "d": "1",
+      "name": "Bolt Pistol",
+      "range": "12\"",
+      "s": "5",
+      "tags": [
+        "CLOSE-QUARTERS",
+        "IGNORES COVER"
+      ]
+    },
+    {
+      "a": "2",
+      "ap": "-1",
+      "bs": "3+",
+      "d": "1",
+      "name": "Boltgun",
+      "range": "24\"",
+      "s": "5",
+      "tags": [
+        "IGNORES COVER",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "a": "3",
+      "ap": "-1",
+      "bs": "-",
+      "d": "1",
+      "name": "Heavy Flamer",
+      "range": "12\"",
+      "s": "5",
+      "tags": [
+        "BLAST 2",
+        "TORRENT"
+      ]
+    },
+    {
+      "a": "1",
+      "ap": "-3",
+      "bs": "3+",
+      "d": "D3+2",
+      "name": "Meltagun",
+      "range": "12\"",
+      "s": "9",
+      "tags": [
+        "IGNORES COVER",
+        "MELTA 2"
+      ]
+    },
+    {
+      "a": "1",
+      "ap": "-2",
+      "bs": "3+",
+      "d": "1",
+      "name": "Plasma Gun – Standard",
+      "range": "24\"",
+      "s": "7",
+      "tags": [
+        "IGNORES COVER",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "a": "1",
+      "ap": "-3",
+      "bs": "3+",
+      "d": "2",
+      "name": "Plasma Gun – Supercharge",
+      "range": "24\"",
+      "s": "8",
+      "tags": [
+        "HAZARDOUS",
+        "IGNORES COVER",
+        "RAPID FIRE 1"
+      ]
+    },
+    {
+      "a": "1",
+      "ap": "-2",
+      "bs": "3+",
+      "d": "1",
+      "name": "Plasma Pistol – Standard",
+      "range": "12\"",
+      "s": "7",
+      "tags": [
+        "CLOSE-QUARTERS",
+        "IGNORES COVER"
+      ]
+    },
+    {
+      "a": "1",
+      "ap": "-3",
+      "bs": "3+",
+      "d": "2",
+      "name": "Plasma Pistol – Supercharge",
+      "range": "12\"",
+      "s": "8",
+      "tags": [
+        "CLOSE-QUARTERS",
+        "HAZARDOUS",
+        "IGNORES COVER"
+      ]
+    }
+  ],
+  "wargearAbilities": [
+    {
+      "name": "Legionnaire Banner",
+      "text": "At the end of your Movement phase, if this unit is controlling an **[gloss:objective:objective]**, that **objective** is **[gloss:secured-objective:secured]**."
+    }
+  ]
+}
