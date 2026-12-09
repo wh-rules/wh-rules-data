@@ -1,0 +1,558 @@
+{
+  "55366064": {
+    "en": "While leading, grant Feel No Pain 4+ against Psychic attacks.",
+    "ru": "Ведомый юнит получает Feel No Pain 4+ против Psychic-атак."
+  },
+  "224337782": {
+    "en": "The led unit gains +1 to hit and +1 to wound.",
+    "ru": "Ведомый юнит получает +1 к попаданию и +1 к ранению."
+  },
+  "226676577": {
+    "en": "Once per round, one eligible unit may receive a 0CP Stratagem, even after its use on a different unit.",
+    "ru": "Раз за раунд один юнит с этим правилом может получить стратагему за 0 CP, даже если в этой фазе её уже применили к другому юниту."
+  },
+  "299699452": {
+    "en": "The led unit can charge after Advancing.",
+    "ru": "Ведомый юнит может объявить чардж после Advance."
+  },
+  "324078493": {
+    "en": "Melee weapons in the unit gain Sustained Hits 1.",
+    "ru": "Оружие ближнего боя юнита получает Sustained Hits 1."
+  },
+  "363001254": {
+    "en": "The unit gains +1 to wound in melee.",
+    "ru": "Юнит получает +1 к ранению в ближнем бою."
+  },
+  "374185615": {
+    "en": "After hitting INFANTRY in your Shooting phase, roll 3D6. Each 4+ inflicts a mortal wound. Any such wound triggers Battle-shock.",
+    "ru": "После попадания по INFANTRY в свою фазу стрельбы бросьте 3D6. Каждые 4+ наносят смертельную рану. Если нанесена хотя бы одна, цель проходит Battle-shock."
+  },
+  "423045855": {
+    "en": "The led unit gains a 4+ invulnerable save.",
+    "ru": "Ведомый юнит получает непробиваемый спас-бросок 4+."
+  },
+  "426709001": {
+    "en": "The led unit gains +1 to hit in melee.",
+    "ru": "Ведомый юнит получает +1 к попаданию в ближнем бою."
+  },
+  "480853068": {
+    "en": "Once per turn, move up to 6″ in response to an enemy move ending within 9″ if outside Engagement Range.",
+    "ru": "Раз за ход вне Engagement Range герой может сместиться на 6″, если враг закончил Normal Move, Advance или Fall Back в 9″."
+  },
+  "535091617": {
+    "en": "The unit adds 1 to Advance and charge rolls.",
+    "ru": "Юнит получает +1 к броскам на Advance и чардж."
+  },
+  "555318574": {
+    "en": "The unit gains a 4+ invulnerable save.",
+    "ru": "Юнит получает непробиваемый спас-бросок 4+."
+  },
+  "560350947": {
+    "en": "The unit scores critical ranged hits on unmodified 5+.",
+    "ru": "При стрельбе юнит наносит критические попадания на немодифицированных 5+."
+  },
+  "577412857": {
+    "en": "In your Shooting phase, roll 4D6 against a visible enemy within 18″. Each 4+ inflicts one mortal wound.",
+    "ru": "В свою фазу стрельбы выберите видимого врага в 18″. На каждом результате 4+ на 4D6 цель получает смертельную рану."
+  },
+  "620977579": {
+    "en": "The unit gains Lethal Hits on ranged weapons.",
+    "ru": "Стрелковое оружие юнита получает Lethal Hits."
+  },
+  "642355418": {
+    "en": "Repair a HERETIC ASTARTES VEHICLE within 3″ for up to D3 wounds and temporarily give it +1 to hit.",
+    "ru": "В командную фазу чинит HERETIC ASTARTES VEHICLE в 3″ на D3 ран и даёт ему +1 к попаданию до следующей командной фазы."
+  },
+  "690876201": {
+    "en": "Melee weapons in the unit gain Sustained Hits 1.",
+    "ru": "Оружие ближнего боя юнита получает Sustained Hits 1."
+  },
+  "845691963": {
+    "en": "Once per round, one eligible unit may receive a 0CP Stratagem, even after its use on a different unit.",
+    "ru": "Раз за раунд один юнит с этим правилом может получить стратагему за 0 CP, даже если в этой фазе её уже применили к другому юниту."
+  },
+  "847842287": {
+    "en": "The led unit gains Feel No Pain 5+.",
+    "ru": "Ведомый юнит получает Feel No Pain 5+."
+  },
+  "879987934": {
+    "en": "Ranged weapons in the unit gain Sustained Hits 1.",
+    "ru": "Стрелковое оружие юнита получает Sustained Hits 1."
+  },
+  "992753781": {
+    "en": "Models in the led unit gain 1 OC.",
+    "ru": "Модели ведомого юнита получают +1 OC."
+  },
+  "1001209949": {
+    "en": "The led unit gains Lethal Hits.",
+    "ru": "Оружие ведомого юнита получает Lethal Hits."
+  },
+  "1001957850": {
+    "en": "Enemy Advances cannot start or finish within 9″ of the character.",
+    "ru": "Враг не может начинать или заканчивать Advance в 9″ от персонажа."
+  },
+  "1017506571": {
+    "en": "At the end of your Movement phase, repair a friendly Votann VEHICLE, EXOFRAME or IRONKIN STEELJACKS unit within 3″ for up to D3 wounds.",
+    "ru": "В конце своей фазы движения восстанавливает до D3 ран одной модели в дружественном юните Votann VEHICLE, EXOFRAME или IRONKIN STEELJACKS в 3″."
+  },
+  "1052377251": {
+    "en": "The led unit gains a 4+ invulnerable save against ranged attacks.",
+    "ru": "Против стрельбы ведомый юнит получает непробиваемый спас-бросок 4+."
+  },
+  "1087358203": {
+    "en": "Damaged enemy units within 9″ test for Battle-shock in their Command phase, with −1 for PSYKERS.",
+    "ru": "В командную фазу врага его юниты с потерями в 9″ проходят Battle-shock. Для PSYKER действует −1."
+  },
+  "1146477898": {
+    "en": "Models in the led unit gain 1 OC.",
+    "ru": "Модели ведомого юнита получают +1 OC."
+  },
+  "1167539014": {
+    "en": "After deployment, redeploy this unit and another friendly T’AU EMPIRE unit, optionally into Strategic Reserves.",
+    "ru": "После расстановки передислоцирует свой и ещё один дружественный юнит T’AU EMPIRE. Их можно отправить в стратегический резерв."
+  },
+  "1179410576": {
+    "en": "In your Shooting phase, force an enemy within 18″ to test for Battle-shock.",
+    "ru": "В свою фазу стрельбы заставляет врага в 18″ пройти Battle-shock."
+  },
+  "1195051410": {
+    "en": "After disembarking, the unit avoids Fire Overwatch for the rest of the turn.",
+    "ru": "После высадки юнит защищён от Fire Overwatch до конца хода."
+  },
+  "1198019253": {
+    "en": "Feel No Pain 4+ against mortal wounds and Psychic attacks.",
+    "ru": "Feel No Pain 4+ против смертельных ран и Psychic-атак."
+  },
+  "1207830701": {
+    "en": "The unit can shoot and charge after Falling Back.",
+    "ru": "Юнит может стрелять и объявлять чардж после Fall Back."
+  },
+  "1210110998": {
+    "en": "Once per battle, clear Battle-shock from a friendly T’AU EMPIRE unit within 12″.",
+    "ru": "Раз за бой снимает Battle-shock с дружественного юнита T’AU EMPIRE в 12″."
+  },
+  "1216277268": {
+    "en": "One bearer in your army can force an enemy within 18″ to test for Battle-shock in your Command phase.",
+    "ru": "В свою командную фазу один носитель способности в армии заставляет врага в 18″ пройти Battle-shock."
+  },
+  "1229962256": {
+    "en": "Models in the unit gain 1 OC.",
+    "ru": "Модели юнита получают +1 OC."
+  },
+  "1444950802": {
+    "en": "Once per round in your turn, force an enemy within 18″ to test for Battle-shock at −1.",
+    "ru": "Раз за раунд в начале фазы своего хода выбирает врага в 18″ для теста Battle-shock с −1."
+  },
+  "1453340544": {
+    "en": "Once per battle, return the unit to Strategic Reserves at the end of the enemy turn if outside Engagement Range.",
+    "ru": "Раз за бой в конце хода врага юнит может уйти в стратегический резерв, если он вне Engagement Range."
+  },
+  "1484570820": {
+    "en": "Enemies within 6″ have worse Leadership. Damaged units there also test for Battle-shock in their Command phase.",
+    "ru": "В радиусе 6″ Leadership врага ухудшается на 1. Юниты с потерями также проходят Battle-shock в свою командную фазу."
+  },
+  "1489232114": {
+    "en": "Re-roll Advances and Agile Manoeuvre rolls for the unit.",
+    "ru": "Юнит перебрасывает броски на Advance и броски при Agile Manoeuvre."
+  },
+  "1506176772": {
+    "en": "Attacks against the unit suffer −1 to hit.",
+    "ru": "Атаки по юниту получают −1 к попаданию."
+  },
+  "1518671844": {
+    "en": "Melee weapons in the unit gain Sustained Hits 1.",
+    "ru": "Оружие ближнего боя юнита получает Sustained Hits 1."
+  },
+  "1562932239": {
+    "en": "The led unit adds 1 to Advance and charge rolls.",
+    "ru": "Ведомый юнит получает +1 к броскам на Advance и чардж."
+  },
+  "1571084192": {
+    "en": "When the led unit fights, test Leadership. Pass to re-roll hits this phase, fail to re-roll only ones.",
+    "ru": "Когда ведомый юнит выбран для боя, пройдите Leadership. До конца фазы успех даёт переброс попаданий, провал — только единиц."
+  },
+  "1616856578": {
+    "en": "The led unit gains Deep Strike.",
+    "ru": "Ведомый юнит получает Deep Strike."
+  },
+  "1617964450": {
+    "en": "The character re-rolls hits against damaged units and also wounds against units below half strength.",
+    "ru": "Герой перебрасывает попадания по юнитам с потерями, а по юнитам ниже половины исходного состава — также ранения."
+  },
+  "1701980024": {
+    "en": "Attacks against the unit suffer −1 to hit.",
+    "ru": "Атаки по юниту получают −1 к попаданию."
+  },
+  "1779782052": {
+    "en": "Re-roll hit rolls for the led unit.",
+    "ru": "Ведомый юнит перебрасывает попадания."
+  },
+  "1817857436": {
+    "en": "When the unit destroys an enemy unit, roll 4+ to gain 1CP.",
+    "ru": "После уничтожения вражеского юнита атаками этого юнита на 4+ получите 1 CP."
+  },
+  "1845415329": {
+    "en": "Once per round, one eligible unit may receive a 0CP Stratagem, even after its use on a different unit.",
+    "ru": "Раз за раунд один юнит с этим правилом может получить стратагему за 0 CP, даже если в этой фазе её уже применили к другому юниту."
+  },
+  "1878178985": {
+    "en": "The led unit gains Lethal Hits.",
+    "ru": "Оружие ведомого юнита получает Lethal Hits."
+  },
+  "1885661224": {
+    "en": "The unit’s weapons gain Sustained Hits 1.",
+    "ru": "Оружие юнита получает Sustained Hits 1."
+  },
+  "1911736354": {
+    "en": "The led unit gains Infiltrators.",
+    "ru": "Ведомый юнит получает Infiltrators."
+  },
+  "1955827412": {
+    "en": "The led unit gains Scouts 6″ if it starts the battle outside a TRANSPORT.",
+    "ru": "Ведомый юнит получает Scouts 6″, если начинает бой вне TRANSPORT."
+  },
+  "1956870497": {
+    "en": "The led unit can charge after Advancing.",
+    "ru": "Ведомый юнит может объявить чардж после Advance."
+  },
+  "1997881608": {
+    "en": "The unit gains Lone Operative.",
+    "ru": "Модели юнита получают Lone Operative."
+  },
+  "2000248249": {
+    "en": "The unit gains Feel No Pain 4+ against Psychic attacks.",
+    "ru": "Юнит получает Feel No Pain 4+ против Psychic-атак."
+  },
+  "2016866592": {
+    "en": "The unit gains +1 to hit.",
+    "ru": "Юнит получает +1 к попаданию."
+  },
+  "2042071854": {
+    "en": "The led unit scores critical melee hits on unmodified 5+.",
+    "ru": "Ведомый юнит наносит критические попадания в ближнем бою на немодифицированных 5+."
+  },
+  "2083965657": {
+    "en": "Re-roll hit rolls of 1 for the unit.",
+    "ru": "Юнит перебрасывает единицы на попадание."
+  },
+  "2099674230": {
+    "en": "The led unit gains 1″ Move and re-rolls Advances and charges.",
+    "ru": "Ведомый юнит получает +1″ к M и перебрасывает Advance и чардж."
+  },
+  "2119867799": {
+    "en": "Once per phase, reduce the Damage of one failed save against the character to zero.",
+    "ru": "Раз за фазу после проваленного спас-броска героя можно снизить D этой атаки до нуля."
+  },
+  "2167585781": {
+    "en": "Only attackers within 18″ can shoot the led unit.",
+    "ru": "По ведомому юниту могут стрелять только модели в 18″."
+  },
+  "2169137647": {
+    "en": "Improve melee AP by 1 for the led unit.",
+    "ru": "AP оружия ближнего боя ведомого юнита улучшается на 1."
+  },
+  "2207906025": {
+    "en": "Enemy PSYKER units within 12″ gain Hazardous on Psychic weapons.",
+    "ru": "Psychic-оружие вражеских PSYKER в 12″ получает Hazardous."
+  },
+  "2244788426": {
+    "en": "Models gain 1 OC while the unit is free of Battle-shock.",
+    "ru": "Пока юнит не в Battle-shock, его модели получают +1 OC."
+  },
+  "2255200811": {
+    "en": "The character becomes a PSYKER and blocks enemy Reinforcements within 12″.",
+    "ru": "Герой получает PSYKER. Противник не может выставлять подкрепления в 12″ от него."
+  },
+  "2330230776": {
+    "en": "While leading, restore one destroyed non-CHARACTER model in your Command phase.",
+    "ru": "В свою командную фазу лидер возвращает одну уничтоженную модель ведомого юнита без CHARACTER."
+  },
+  "2349833783": {
+    "en": "After shooting outside Engagement Range, move up to 6″. Doing so prevents charging this turn.",
+    "ru": "После стрельбы вне Engagement Range юнит может сместиться на 6″. При этом чардж в этом ходу недоступен."
+  },
+  "2358326356": {
+    "en": "The unit stays Empowered without spending Pain tokens.",
+    "ru": "Юнит постоянно Empowered и активирует свои Pain-способности без затрат жетонов."
+  },
+  "2372181694": {
+    "en": "Attacks against the led unit suffer −1 to hit.",
+    "ru": "Атаки по ведомому юниту получают −1 к попаданию."
+  },
+  "2384893116": {
+    "en": "Enemies within 6″ have worse Leadership. Damaged units there also test for Battle-shock in their Command phase.",
+    "ru": "В радиусе 6″ Leadership врага ухудшается на 1. Юниты с потерями также проходят Battle-shock в свою командную фазу."
+  },
+  "2407144919": {
+    "en": "The led unit gains Lethal Hits.",
+    "ru": "Оружие ведомого юнита получает Lethal Hits."
+  },
+  "2438277482": {
+    "en": "Nominate prey at the start of round one. The character re-rolls hits and wounds against it.",
+    "ru": "В начале первого раунда назначьте добычу. Герой перебрасывает попадания и ранения против неё."
+  },
+  "2442183236": {
+    "en": "Shadow in the Warp applies −1 to enemy Battle-shock tests while a bearer is on the battlefield.",
+    "ru": "Пока носитель на поле, Shadow in the Warp даёт врагам −1 к вызванным этим правилом тестам Battle-shock."
+  },
+  "2445778253": {
+    "en": "Once per battle, enter Strategic Reserves at the end of the opponent’s Fight phase if outside Engagement Range.",
+    "ru": "Раз за бой юнит вне Engagement Range может уйти в стратегический резерв в конце фазы боя противника."
+  },
+  "2479473685": {
+    "en": "The led unit can shoot and charge after Advancing.",
+    "ru": "Ведомый юнит может стрелять и объявлять чардж после Advance."
+  },
+  "2545429964": {
+    "en": "Re-roll ranged hit rolls of 1 for the unit.",
+    "ru": "При стрельбе юнит перебрасывает единицы на попадание."
+  },
+  "2600913831": {
+    "en": "The led unit can ignore modifiers to BS, WS and hit rolls.",
+    "ru": "Ведомый юнит может игнорировать модификаторы BS, WS и бросков на попадание."
+  },
+  "2615812283": {
+    "en": "The unit gains +1 to wound in melee.",
+    "ru": "Юнит получает +1 к ранению в ближнем бою."
+  },
+  "2622135815": {
+    "en": "The unit benefits from cover against shooting.",
+    "ru": "Юнит получает укрытие против стрельбы."
+  },
+  "2622359874": {
+    "en": "The led unit gains Lethal Hits and scores critical hits on unmodified 5+.",
+    "ru": "Ведомый юнит получает Lethal Hits и критические попадания на немодифицированных 5+."
+  },
+  "2641528863": {
+    "en": "The led unit gains Lethal Hits in melee.",
+    "ru": "Оружие ближнего боя ведомого юнита получает Lethal Hits."
+  },
+  "2674596858": {
+    "en": "Re-roll the unit’s Battle-shock tests.",
+    "ru": "Юнит перебрасывает тесты Battle-shock."
+  },
+  "2677947480": {
+    "en": "Only attackers within 18″ can shoot the led unit.",
+    "ru": "По ведомому юниту могут стрелять только модели в 18″."
+  },
+  "2720374939": {
+    "en": "The unit’s melee weapons gain Anti-Infantry 3+.",
+    "ru": "Оружие ближнего боя юнита получает Anti-Infantry 3+."
+  },
+  "2720914820": {
+    "en": "Once per battle, clear Battle-shock from a friendly GENESTEALER CULTS unit within 12″.",
+    "ru": "Раз за бой снимает Battle-shock с дружественного юнита GENESTEALER CULTS в 12″."
+  },
+  "2763590501": {
+    "en": "The led unit gains Sustained Hits 1 on ranged weapons.",
+    "ru": "Стрелковое оружие ведомого юнита получает Sustained Hits 1."
+  },
+  "2765682227": {
+    "en": "Restore up to D3 wounds to a nearby ADEPTUS MECHANICUS model. A VEHICLE also gains Feel No Pain 5+ temporarily.",
+    "ru": "В командную фазу восстанавливает до D3 ран модели ADEPTUS MECHANICUS в 3″. VEHICLE также временно получает Feel No Pain 5+."
+  },
+  "2827270697": {
+    "en": "Once per round, one bearer in your army discounts a Stratagem targeting its unit by 1CP.",
+    "ru": "Раз за раунд один носитель в армии уменьшает стоимость стратагемы для своего юнита на 1 CP."
+  },
+  "2856159359": {
+    "en": "Models in the led unit destroyed in melee before fighting can fight on death on 4+.",
+    "ru": "На 4+ модель ведомого юнита, уничтоженная в ближнем бою до своей активации, может сражаться перед удалением."
+  },
+  "2856309271": {
+    "en": "Re-roll Advances and charges for the unit.",
+    "ru": "Юнит перебрасывает броски на Advance и чардж."
+  },
+  "2928814598": {
+    "en": "While leading, restore one destroyed non-CHARACTER model in your Command phase.",
+    "ru": "В свою командную фазу лидер возвращает одну уничтоженную модель ведомого юнита без CHARACTER."
+  },
+  "2936591696": {
+    "en": "Gain a Pain token when the unit destroys an enemy unit.",
+    "ru": "Получите жетон Pain, когда юнит уничтожает вражеский юнит."
+  },
+  "2947307917": {
+    "en": "A lone character with no ranged weapons other than pistols is protected from Fire Overwatch.",
+    "ru": "Одиночный герой без стрелкового оружия кроме пистолетов защищён от Fire Overwatch."
+  },
+  "2953936227": {
+    "en": "The led unit gains Sustained Hits 1 and Lance in melee.",
+    "ru": "Оружие ближнего боя ведомого юнита получает Sustained Hits 1 и Lance."
+  },
+  "3080727640": {
+    "en": "The unit gains +1 to wound in melee.",
+    "ru": "Юнит получает +1 к ранению в ближнем бою."
+  },
+  "3083524854": {
+    "en": "Repair a GREY KNIGHTS VEHICLE within 3″ for up to D3 wounds and temporarily give it +1 to hit.",
+    "ru": "В командную фазу чинит GREY KNIGHTS VEHICLE в 3″ на D3 ран и даёт ему +1 к попаданию до следующей командной фазы."
+  },
+  "3084802074": {
+    "en": "Repair an ADEPTUS ASTARTES VEHICLE within 3″ for up to D3 wounds and temporarily give it +1 to hit.",
+    "ru": "В командную фазу чинит ADEPTUS ASTARTES VEHICLE в 3″ на D3 ран и даёт ему +1 к попаданию до следующей командной фазы."
+  },
+  "3136832074": {
+    "en": "Gain 1CP when a melee attack from the unit destroys an enemy CHARACTER model.",
+    "ru": "Получите 1 CP, если атака юнита в ближнем бою уничтожила модель CHARACTER."
+  },
+  "3147876128": {
+    "en": "All weapons in the unit gain Lethal Hits.",
+    "ru": "Оружие юнита получает Lethal Hits."
+  },
+  "3158783045": {
+    "en": "After a Psychic shooting hit on INFANTRY, reduce its Move and charge rolls by 2 until your next turn.",
+    "ru": "После попадания Psychic-оружием в свою фазу стрельбы герой снижает M и броски на чардж одного юнита INFANTRY на 2 до начала вашего следующего хода."
+  },
+  "3193114891": {
+    "en": "The led unit gains 1″ Move and can re-roll Advances.",
+    "ru": "Ведомый юнит получает +1″ к M и перебрасывает Advance."
+  },
+  "3203929825": {
+    "en": "The unit’s melee weapons without Devastating Wounds gain Anti-Monster 3+ and Anti-Vehicle 3+.",
+    "ru": "Оружие ближнего боя юнита без Devastating Wounds получает Anti-Monster 3+ и Anti-Vehicle 3+."
+  },
+  "3228130569": {
+    "en": "The led unit can pile in and consolidate up to 6″.",
+    "ru": "Ведомый юнит выполняет Pile-in и Consolidation на расстояние до 6″."
+  },
+  "3229865648": {
+    "en": "All weapons in the unit gain Lethal Hits.",
+    "ru": "Оружие юнита получает Lethal Hits."
+  },
+  "3238405646": {
+    "en": "The led unit gains Sustained Hits 1 in melee.",
+    "ru": "Оружие ближнего боя ведомого юнита получает Sustained Hits 1."
+  },
+  "3275616271": {
+    "en": "The led unit gains Lethal Hits in melee.",
+    "ru": "Оружие ближнего боя ведомого юнита получает Lethal Hits."
+  },
+  "3333468891": {
+    "en": "Once per battle, clear Battle-shock from nearby ADEPTA SORORITAS.",
+    "ru": "Раз за бой снимает Battle-shock с ADEPTA SORORITAS в пределах 12″."
+  },
+  "3425130084": {
+    "en": "Once per battle, clear Battle-shock from a friendly NECRONS unit within 12″.",
+    "ru": "Раз за бой снимает Battle-shock с дружественного юнита NECRONS в 12″."
+  },
+  "3434670711": {
+    "en": "The led unit gains Sustained Hits 1 in melee.",
+    "ru": "Оружие ближнего боя ведомого юнита получает Sustained Hits 1."
+  },
+  "3484602486": {
+    "en": "The unit gains +1 to hit targets below half strength.",
+    "ru": "Юнит получает +1 к попаданию по целям ниже половины исходного состава."
+  },
+  "3504534817": {
+    "en": "Return one destroyed Bodyguard model in your Command phase while leading.",
+    "ru": "В свою командную фазу лидер возвращает одну уничтоженную модель сопровождения."
+  },
+  "3513294795": {
+    "en": "Ranged attacks against the unit suffer −1 to hit.",
+    "ru": "Стрельба по юниту получает −1 к попаданию."
+  },
+  "3537459956": {
+    "en": "The led unit gains Lethal Hits.",
+    "ru": "Оружие ведомого юнита получает Lethal Hits."
+  },
+  "3639280612": {
+    "en": "Return one destroyed Bodyguard model in your Command phase while leading.",
+    "ru": "В свою командную фазу лидер возвращает одну уничтоженную модель сопровождения."
+  },
+  "3649666461": {
+    "en": "Melee weapons in the unit gain Sustained Hits 1.",
+    "ru": "Оружие ближнего боя юнита получает Sustained Hits 1."
+  },
+  "3663202848": {
+    "en": "Only attackers within 18″ can shoot this unit.",
+    "ru": "По этому юниту могут стрелять только модели в 18″."
+  },
+  "3689938232": {
+    "en": "Once per battle, clear Battle-shock from a friendly GREY KNIGHTS unit within 12″.",
+    "ru": "Раз за бой снимает Battle-shock с дружественного юнита GREY KNIGHTS в 12″."
+  },
+  "3736458562": {
+    "en": "Mark a visible enemy within 18″ in the Fight phase. KHORNE attacks against it improve Strength, AP and Damage by 1.",
+    "ru": "В фазу боя выбирает видимого врага в 18″. До конца фазы атаки KHORNE по нему улучшают S, AP и D на 1."
+  },
+  "3753831154": {
+    "en": "The led unit gains a 5+ invulnerable save.",
+    "ru": "Ведомый юнит получает непробиваемый спас-бросок 5+."
+  },
+  "3812387668": {
+    "en": "Once per round, one bearer in your army discounts a Stratagem targeting its unit by 1CP.",
+    "ru": "Раз за раунд один носитель в армии уменьшает стоимость стратагемы для своего юнита на 1 CP."
+  },
+  "3866629686": {
+    "en": "After this character shoots in your Shooting phase, one enemy it hit tests for Battle-shock.",
+    "ru": "После стрельбы героя в свою фазу стрельбы один вражеский юнит, по которому он попал, проходит Battle-shock."
+  },
+  "3902627841": {
+    "en": "Once per battle in shooting or melee, the character’s Psychic weapons gain 3 Attacks and 3 Strength for the phase.",
+    "ru": "Раз за бой в фазу стрельбы или боя Psychic-оружие героя получает +3 A и +3 S до конца фазы."
+  },
+  "3950037224": {
+    "en": "Re-roll Advances and charges for the unit.",
+    "ru": "Юнит перебрасывает броски на Advance и чардж."
+  },
+  "3965113729": {
+    "en": "In the enemy Command phase, choose a visible enemy within 18″. On 2+ it suffers −2 to Battle-shock and Leadership tests until its next Command phase. On 1 your unit takes D3 mortal wounds.",
+    "ru": "В командную фазу врага выберите видимый юнит в 18″. На 2+ он получает −2 к Battle-shock и Leadership до своей следующей командной фазы. На 1 ваш юнит получает D3 смертельных ран."
+  },
+  "3978346939": {
+    "en": "Re-roll charges for the led unit.",
+    "ru": "Ведомый юнит перебрасывает броски на чардж."
+  },
+  "3979357745": {
+    "en": "The unit gains +1 to wound.",
+    "ru": "Юнит получает +1 к броскам на ранение."
+  },
+  "3986918646": {
+    "en": "The led unit gains Lethal Hits in melee.",
+    "ru": "Оружие ближнего боя ведомого юнита получает Lethal Hits."
+  },
+  "4012911595": {
+    "en": "If the unit destroys an enemy in melee, every enemy unit within 6″ of the character tests for Battle-shock.",
+    "ru": "Если юнит уничтожил вражеский юнит в ближнем бою, каждый враг в 6″ от героя проходит Battle-shock."
+  },
+  "4015873354": {
+    "en": "The character re-rolls wound rolls.",
+    "ru": "Персонаж перебрасывает броски на ранение."
+  },
+  "4025391637": {
+    "en": "The character gains Lone Operative.",
+    "ru": "Персонаж получает Lone Operative."
+  },
+  "4069279330": {
+    "en": "Models in the led unit gain 1 OC.",
+    "ru": "Модели ведомого юнита получают +1 OC."
+  },
+  "4075314402": {
+    "en": "When fighting alone, re-roll melee hits and wounds.",
+    "ru": "Без ведомого юнита герой перебрасывает попадания и ранения в ближнем бою."
+  },
+  "4095667839": {
+    "en": "Re-roll charges for the led unit.",
+    "ru": "Ведомый юнит перебрасывает броски на чардж."
+  },
+  "4121648197": {
+    "en": "The led unit re-rolls Advances and its Blood Surge distance die.",
+    "ru": "Ведомый юнит перебрасывает Advance и кубик дальности Blood Surge."
+  },
+  "4130230347": {
+    "en": "The character gains a 4+ invulnerable save.",
+    "ru": "Персонаж получает непробиваемый спас-бросок 4+."
+  },
+  "4153220592": {
+    "en": "The unit gains Lethal Hits on ranged weapons.",
+    "ru": "Стрелковое оружие юнита получает Lethal Hits."
+  },
+  "4277778392": {
+    "en": "The unit’s ranged weapons gain Assault.",
+    "ru": "Стрелковое оружие юнита получает Assault."
+  },
+  "4292477348": {
+    "en": "After a Psychic shooting hit, mark the target for +1 to hit from friendly THOUSAND SONS for the phase.",
+    "ru": "После попадания Psychic-оружием в свою фазу стрельбы герой отмечает цель. До конца фазы THOUSAND SONS получают +1 к попаданию по ней."
+  }
+}
