@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 11,
+  "catalogRevision": 12,
   "defaultFamily": "standard",
   "families": {
     "standard": {
       "currentBySchema": {
-        "1": "standard-r10-s1-e1"
+        "1": "standard-r11-s1-e1"
       },
       "releases": [
         {
@@ -347,6 +347,40 @@
             "url": "https://github.com/wh-rules/wh-rules-data/releases/download/standard-r10-s1-e1/standard-r10-s1-e1.zip"
           },
           "publishedAt": "2026-12-08T12:37:06Z"
+        },
+        {
+          "family": "standard",
+          "revision": 11,
+          "exportRevision": 1,
+          "tag": "standard-r11-s1-e1",
+          "rulesetRef": {
+            "id": "rs-1411ae5e9331a109fdddac317bfbacda95952faa0ffc0d207a22fdea5b81c7b1",
+            "contentHash": "1411ae5e9331a109fdddac317bfbacda95952faa0ffc0d207a22fdea5b81c7b1"
+          },
+          "baseRulesetRef": null,
+          "names": {
+            "en": "December rules update · MFM 1.7",
+            "ru": "Декабрьское обновление правил · MFM 1.7"
+          },
+          "scope": null,
+          "highlights": null,
+          "changeRefs": [
+            "mfm-1.7"
+          ],
+          "effectiveFrom": null,
+          "effectiveTo": null,
+          "appDataVersion": 995,
+          "mfmVersion": "1.7",
+          "manifest": {
+            "path": "bundles/standard-r11-s1-e1/manifest.json",
+            "sha256": "5491172887d8e58987e41857a633dacbd1092c9ab28a1e74e07f29f0fc8acf61"
+          },
+          "archive": {
+            "path": "archives/standard-r11-s1-e1.zip",
+            "sha256": "f58a9ef3f50a31a3cdd3f65a0d9e03ced58f3d63c16c30ee2afb9d1c8f76809e",
+            "url": "https://github.com/wh-rules/wh-rules-data/releases/download/standard-r11-s1-e1/standard-r11-s1-e1.zip"
+          },
+          "publishedAt": "2026-12-09T16:07:23Z"
         }
       ]
     },
