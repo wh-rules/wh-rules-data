@@ -1,0 +1,275 @@
+{
+  "default": {
+    "box": "tyranids-assault-brood",
+    "detachment": {
+      "dp": 0,
+      "enhancements": [
+        {
+          "name": "Cerebral Parasites",
+          "pts": 10,
+          "req": [
+            {
+              "kw": [
+                "Assault Brood",
+                "Parasite of Mortrex"
+              ]
+            }
+          ],
+          "type": "miniature"
+        },
+        {
+          "limit": 3,
+          "name": "Hive Champions (Upgrade)",
+          "nonCharOk": 1,
+          "pts": 10,
+          "req": [
+            {
+              "kw": [
+                "Assault Brood",
+                "Tyrant Guard"
+              ]
+            }
+          ],
+          "type": "upgrade"
+        }
+      ],
+      "linkedUnits": [
+        {
+          "count": 1,
+          "unit": "assault-brood-biovore"
+        },
+        {
+          "count": 1,
+          "unit": "assault-brood-leader",
+          "warlord": 1
+        },
+        {
+          "count": 1,
+          "unit": "assault-brood-tyrant-guard"
+        },
+        {
+          "count": 1,
+          "unit": "assault-brood-genestealers"
+        },
+        {
+          "count": 1,
+          "unit": "assault-brood-genestealers"
+        }
+      ],
+      "name": "Assault Brood",
+      "sid": "2faffec0-2a34-4998-823c-61e1944de8a9"
+    },
+    "slug": "tyranids",
+    "units": [
+      {
+        "defaults": [
+          [
+            0,
+            [
+              [
+                3799,
+                1
+              ],
+              [
+                3800,
+                1
+              ]
+            ]
+          ]
+        ],
+        "fkws": [
+          "Tyranids"
+        ],
+        "flags": {},
+        "id": "assault-brood-biovore",
+        "kws": [
+          "Assault Brood",
+          "Biovores",
+          "Great Devourer",
+          "Infantry"
+        ],
+        "linked": 1,
+        "name": "Assault Brood Biovore",
+        "sid": "05d34128-28fc-4386-948b-1bbe6a73f911",
+        "sizes": [
+          {
+            "default": 1,
+            "per": [
+              1,
+              1
+            ],
+            "pts": 0
+          }
+        ]
+      },
+      {
+        "defaults": [
+          [
+            0,
+            [
+              [
+                3801,
+                1
+              ]
+            ]
+          ]
+        ],
+        "fkws": [
+          "Tyranids"
+        ],
+        "flags": {},
+        "id": "assault-brood-genestealers",
+        "kws": [
+          "Assault Brood",
+          "Genestealers",
+          "Great Devourer",
+          "Infantry",
+          "Vanguard Invader"
+        ],
+        "linked": 1,
+        "name": "Assault Brood Genestealers",
+        "sid": "7bc63b9f-e104-490a-8903-efd8b1663685",
+        "sizes": [
+          {
+            "default": 1,
+            "per": [
+              5,
+              5
+            ],
+            "pts": 0
+          }
+        ]
+      },
+      {
+        "defaults": [
+          [
+            0,
+            [
+              [
+                3802,
+                1
+              ],
+              [
+                3803,
+                1
+              ]
+            ]
+          ]
+        ],
+        "fkws": [
+          "Tyranids"
+        ],
+        "flags": {
+          "char": 1
+        },
+        "has": [
+          "Deep Strike"
+        ],
+        "id": "assault-brood-leader",
+        "kws": [
+          "Assault Brood",
+          "Character",
+          "Fly",
+          "Great Devourer",
+          "Infantry",
+          "Parasite of Mortrex",
+          "Vanguard Invader"
+        ],
+        "linked": 1,
+        "name": "Assault Brood Leader",
+        "sid": "1988a5c7-afb2-41fa-9480-266c2d1c8685",
+        "sizes": [
+          {
+            "default": 1,
+            "per": [
+              1,
+              1
+            ],
+            "pts": 0
+          }
+        ]
+      },
+      {
+        "defaults": [
+          [
+            0,
+            [
+              [
+                3804,
+                1
+              ]
+            ]
+          ],
+          [
+            1,
+            [
+              [
+                3805,
+                1
+              ]
+            ]
+          ],
+          [
+            2,
+            [
+              [
+                3806,
+                1
+              ]
+            ]
+          ]
+        ],
+        "fkws": [
+          "Tyranids"
+        ],
+        "flags": {},
+        "id": "assault-brood-tyrant-guard",
+        "kws": [
+          "Assault Brood",
+          "Great Devourer",
+          "Infantry",
+          "Tyrant Guard"
+        ],
+        "linked": 1,
+        "minis": [
+          {
+            "n": "Tyrant Guard with Bone Cleaver"
+          },
+          {
+            "n": "Tyrant Guard with Crushing Claws"
+          },
+          {
+            "n": "Tyrant Guard with Scything Talons"
+          }
+        ],
+        "modelKws": {},
+        "name": "Assault Brood Tyrant Guard",
+        "sid": "8364b841-cfdb-4257-aeaa-3cd1c9ab78ea",
+        "sizes": [
+          {
+            "comp": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "default": 1,
+            "per": [
+              3,
+              3
+            ],
+            "pts": 0
+          }
+        ]
+      }
+    ]
+  }
+}
