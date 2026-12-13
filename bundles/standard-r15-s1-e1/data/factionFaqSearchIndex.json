@@ -1,0 +1,5746 @@
+{
+  "factionFaqSearchIndex": [
+    [
+      "black-templars",
+      "Black Templars",
+      [
+        [
+          0,
+          "errata",
+          "Keywords Section",
+          "Секция «Ключевые слова»"
+        ],
+        [
+          1,
+          "errata",
+          "Faithful Cenobytes ability",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Auto Boltstorm Gauntlets",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Chaplain on Bike, Twin Bolt Rifle",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Outrider Squad, Twin Bolt Rifle",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Land Raider Crusader, Multi-melta",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Chief Librarian Tigurius, Keyword Section",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Kaius Konorius, Keywords Section",
+          null
+        ],
+        [
+          8,
+          "qa",
+          "When using an ability such as Author of the Codex, Master Tactician or Strategic Acumen to select a combat doctrine to be active for a unit, does this count as my once per battle combat doctrine selection for the Combat Doctrines army rule?",
+          "Если я использую способность вроде Author of the Codex, Master Tactician или Strategic Acumen, чтобы выбрать боевую доктрину для юнита, считается ли это моим выбором этой боевой доктрины один раз за битву по армейскому правилу Combat Doctrines?"
+        ],
+        [
+          9,
+          "errata",
+          "Librarian in Terminator Armour",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Iron Father Feirros, Iron Father Ability",
+          "Iron Father Feirros, способность Iron Father"
+        ],
+        [
+          11,
+          "errata",
+          "Techmarine, Techmarine Ability",
+          "Techmarine, способность Techmarine"
+        ],
+        [
+          12,
+          "errata",
+          "Captain Titus, Righteous Fury Ability",
+          "Captain Titus, способность Righteous Fury"
+        ],
+        [
+          13,
+          "errata",
+          "Kayvaan Shrike",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Corrections: Company Heroes, Keywords Section",
+          null
+        ]
+      ]
+    ],
+    [
+      "blood-angels",
+      "Blood Angels",
+      [
+        [
+          0,
+          "errata",
+          "Angelic Inheritors detachment rule",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Plasma Pistol",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Plasma Pistol",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Twin Heavy Bolter",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Death Company Captain with Jump Pack, Keyword Section",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Auto Boltstorm Gauntlets",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Chaplain on Bike, Twin Bolt Rifle",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Outrider Squad, Twin Bolt Rifle",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Land Raider Crusader, Multi-melta",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Chief Librarian Tigurius, Keyword Section",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Kaius Konorius, Keywords Section",
+          null
+        ],
+        [
+          11,
+          "qa",
+          "When using an ability such as Author of the Codex, Master Tactician or Strategic Acumen to select a combat doctrine to be active for a unit, does this count as my once per battle combat doctrine selection for the Combat Doctrines army rule?",
+          "Если я использую способность вроде Author of the Codex, Master Tactician или Strategic Acumen, чтобы выбрать боевую доктрину для юнита, считается ли это моим выбором этой боевой доктрины один раз за битву по армейскому правилу Combat Doctrines?"
+        ],
+        [
+          12,
+          "errata",
+          "Librarian in Terminator Armour",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Iron Father Feirros, Iron Father Ability",
+          "Iron Father Feirros, способность Iron Father"
+        ],
+        [
+          14,
+          "errata",
+          "Techmarine, Techmarine Ability",
+          "Techmarine, способность Techmarine"
+        ],
+        [
+          15,
+          "errata",
+          "Captain Titus, Righteous Fury Ability",
+          "Captain Titus, способность Righteous Fury"
+        ],
+        [
+          16,
+          "errata",
+          "Kayvaan Shrike",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Corrections: Company Heroes, Keywords Section",
+          null
+        ]
+      ]
+    ],
+    [
+      "dark-angels",
+      "Dark Angels",
+      [
+        [
+          0,
+          "errata",
+          "Icon of Old Caliban",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Primarch of the First Legion Ability",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Dark Angels Bodyguard and Primarch of the First Legion Abilities",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Belial Leader Options",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Dark Angels Bodyguard and Primarch of the First Legion Abilities",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "The Deathwing, 1st bullet",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Lion El'Jonson, The Emperor's Shield Ability",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Lion El'Jonson, The Watchers Ability",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Lion El'Jonson, Invulnerable Save",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Auto Boltstorm Gauntlets",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Chaplain on Bike, Twin Bolt Rifle",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Outrider Squad, Twin Bolt Rifle",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Land Raider Crusader, Multi-melta",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Chief Librarian Tigurius, Keyword Section",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Kaius Konorius, Keywords Section",
+          null
+        ],
+        [
+          15,
+          "qa",
+          "When using an ability such as Author of the Codex, Master Tactician or Strategic Acumen to select a combat doctrine to be active for a unit, does this count as my once per battle combat doctrine selection for the Combat Doctrines army rule?",
+          "Если я использую способность вроде Author of the Codex, Master Tactician или Strategic Acumen, чтобы выбрать боевую доктрину для юнита, считается ли это моим выбором этой боевой доктрины один раз за битву по армейскому правилу Combat Doctrines?"
+        ],
+        [
+          16,
+          "errata",
+          "Librarian in Terminator Armour",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Iron Father Feirros, Iron Father Ability",
+          "Iron Father Feirros, способность Iron Father"
+        ],
+        [
+          18,
+          "errata",
+          "Techmarine, Techmarine Ability",
+          "Techmarine, способность Techmarine"
+        ],
+        [
+          19,
+          "errata",
+          "Captain Titus, Righteous Fury Ability",
+          "Captain Titus, способность Righteous Fury"
+        ],
+        [
+          20,
+          "errata",
+          "Kayvaan Shrike",
+          null
+        ],
+        [
+          21,
+          "errata",
+          "Corrections: Company Heroes, Keywords Section",
+          null
+        ]
+      ]
+    ],
+    [
+      "deathwatch",
+      "Deathwatch",
+      [
+        [
+          0,
+          "errata",
+          "Combi-weapon - Damnatus",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Keywords",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Plasma Cannon Strength",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Combi-weapon - Purgatus",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Unit Composition",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Auto Boltstorm Gauntlets",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Chaplain on Bike, Twin Bolt Rifle",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Outrider Squad, Twin Bolt Rifle",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Land Raider Crusader, Multi-melta",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Chief Librarian Tigurius, Keyword Section",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Kaius Konorius, Keywords Section",
+          null
+        ],
+        [
+          12,
+          "qa",
+          "When using an ability such as Author of the Codex, Master Tactician or Strategic Acumen to select a combat doctrine to be active for a unit, does this count as my once per battle combat doctrine selection for the Combat Doctrines army rule?",
+          "Если я использую способность вроде Author of the Codex, Master Tactician или Strategic Acumen, чтобы выбрать боевую доктрину для юнита, считается ли это моим выбором этой боевой доктрины один раз за битву по армейскому правилу Combat Doctrines?"
+        ],
+        [
+          13,
+          "errata",
+          "Librarian in Terminator Armour",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Iron Father Feirros, Iron Father Ability",
+          "Iron Father Feirros, способность Iron Father"
+        ],
+        [
+          15,
+          "errata",
+          "Techmarine, Techmarine Ability",
+          "Techmarine, способность Techmarine"
+        ],
+        [
+          16,
+          "errata",
+          "Captain Titus, Righteous Fury Ability",
+          "Captain Titus, способность Righteous Fury"
+        ],
+        [
+          17,
+          "errata",
+          "Kayvaan Shrike",
+          null
+        ],
+        [
+          18,
+          "errata",
+          "Corrections: Company Heroes, Keywords Section",
+          null
+        ]
+      ]
+    ],
+    [
+      "space-marines",
+      "Space Marines",
+      [
+        [
+          0,
+          "errata",
+          "Auto Boltstorm Gauntlets",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Chaplain on Bike, Twin Bolt Rifle",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Outrider Squad, Twin Bolt Rifle",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Land Raider Crusader, Multi-melta",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Chief Librarian Tigurius, Keyword Section",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Kaius Konorius, Keywords Section",
+          null
+        ],
+        [
+          6,
+          "qa",
+          "When using an ability such as Author of the Codex, Master Tactician or Strategic Acumen to select a combat doctrine to be active for a unit, does this count as my once per battle combat doctrine selection for the Combat Doctrines army rule?",
+          "Если я использую способность вроде Author of the Codex, Master Tactician или Strategic Acumen, чтобы выбрать боевую доктрину для юнита, считается ли это моим выбором этой боевой доктрины один раз за битву по армейскому правилу Combat Doctrines?"
+        ],
+        [
+          7,
+          "errata",
+          "Librarian in Terminator Armour",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Iron Father Feirros, Iron Father Ability",
+          "Iron Father Feirros, способность Iron Father"
+        ],
+        [
+          9,
+          "errata",
+          "Techmarine, Techmarine Ability",
+          "Techmarine, способность Techmarine"
+        ],
+        [
+          10,
+          "errata",
+          "Captain Titus, Righteous Fury Ability",
+          "Captain Titus, способность Righteous Fury"
+        ],
+        [
+          11,
+          "errata",
+          "Kayvaan Shrike",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Corrections: Company Heroes, Keywords Section",
+          null
+        ]
+      ]
+    ],
+    [
+      "space-wolves",
+      "Space Wolves",
+      [
+        [
+          0,
+          "errata",
+          "Logan Grimnar, Storm Bolter",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Bjorn the Fell-handed",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Datasheet Abilities",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "High King of Fenris Ability",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Fervour of the Ancients Ability",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Restriction Added",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Restriction Added",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Wolf-touched",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Wolf Scouts, Weapon Updates",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Auto Boltstorm Gauntlets",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Chaplain on Bike, Twin Bolt Rifle",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Outrider Squad, Twin Bolt Rifle",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Land Raider Crusader, Multi-melta",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Chief Librarian Tigurius, Keyword Section",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Kaius Konorius, Keywords Section",
+          null
+        ],
+        [
+          15,
+          "qa",
+          "When using an ability such as Author of the Codex, Master Tactician or Strategic Acumen to select a combat doctrine to be active for a unit, does this count as my once per battle combat doctrine selection for the Combat Doctrines army rule?",
+          "Если я использую способность вроде Author of the Codex, Master Tactician или Strategic Acumen, чтобы выбрать боевую доктрину для юнита, считается ли это моим выбором этой боевой доктрины один раз за битву по армейскому правилу Combat Doctrines?"
+        ],
+        [
+          16,
+          "errata",
+          "Librarian in Terminator Armour",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Iron Father Feirros, Iron Father Ability",
+          "Iron Father Feirros, способность Iron Father"
+        ],
+        [
+          18,
+          "errata",
+          "Techmarine, Techmarine Ability",
+          "Techmarine, способность Techmarine"
+        ],
+        [
+          19,
+          "errata",
+          "Captain Titus, Righteous Fury Ability",
+          "Captain Titus, способность Righteous Fury"
+        ],
+        [
+          20,
+          "errata",
+          "Kayvaan Shrike",
+          null
+        ],
+        [
+          21,
+          "errata",
+          "Corrections: Company Heroes, Keywords Section",
+          null
+        ]
+      ]
+    ],
+    [
+      "adepta-sororitas",
+      "Adepta Sororitas",
+      [
+        [
+          0,
+          "errata",
+          "Junith Eruita, Fiery Conviction Ability",
+          null
+        ],
+        [
+          1,
+          "qa",
+          "When using the Divine Intervention stratagem, can I use any of the Miracle dice that were generated when that CHARACTER was destroyed as part of the Miracle dice I can discard to set that CHARACTER back up?",
+          "При применении стратагемы Divine Intervention могу ли я потратить на возвращение модели CHARACTER кубики Miracle, которые получил при её уничтожении?"
+        ],
+        [
+          2,
+          "errata",
+          "Canoness, Canoness with Jump Pack, Intranzia Fraye, Junith Eruita, Morvenn Vahl – Faction Abilities",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Army Rules",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Canoness, Canoness with Jump Pack, Sacred Command Ability",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Acts of Faith, Gaining Miracle Dice Section",
+          "Acts of Faith, раздел Gaining Miracle Dice"
+        ],
+        [
+          6,
+          "errata",
+          "Bringers of Flame Detachment, Fervent Purgation Detachment Rule",
+          "Bringers of Flame Detachment, правило детачмента Fervent Purgation"
+        ],
+        [
+          7,
+          "errata",
+          "Bringers of Flame Detachment, Shield of Aversion Stratagem, Effect Section",
+          "Bringers of Flame Detachment, стратагема Shield of Aversion, секция «Эффект»"
+        ],
+        [
+          8,
+          "errata",
+          "Blazing Ire Stratagem, CP Cost",
+          "Стратагема Blazing Ire, стоимость в CP"
+        ],
+        [
+          9,
+          "errata",
+          "Cleansing Flames Stratagem, CP Cost",
+          "Стратагема Cleansing Flames, стоимость в CP"
+        ],
+        [
+          10,
+          "errata",
+          "Rites of Fire Stratagem, Effect Section",
+          "Стратагема Rites of Fire, секция «Эффект»"
+        ],
+        [
+          11,
+          "errata",
+          "Hallowed Martyrs Detachment, Divine Intervention Stratagem, Target and Effect section",
+          "Детачмент Hallowed Martyrs, стратагема Divine Intervention, разделы Target и Effect"
+        ],
+        [
+          12,
+          "errata",
+          "Hallowed Martyrs Detachment, Suffering and Sacrifice Stratagem, Effect section",
+          "Hallowed Martyrs Detachment, стратагема Suffering and Sacrifice, секция «Эффект»"
+        ],
+        [
+          13,
+          "errata",
+          "Penitent Host Detachment, Desperate for Redemption Detachment Rule",
+          "Penitent Host Detachment, правило детачмента Desperate for Redemption"
+        ],
+        [
+          14,
+          "errata",
+          "Penitent Host Detachment, Devout Fanaticism Stratagem, When and Effect Sections",
+          "Penitent Host Detachment, стратагема Devout Fanaticism, секции «Когда» и «Эффект»"
+        ],
+        [
+          15,
+          "errata",
+          "Castigator, Exorcist, Immolator, Sororitas Rhino – Keywords section",
+          "Castigator, Exorcist, Immolator, Sororitas Rhino — секция «Ключевые слова»"
+        ],
+        [
+          16,
+          "errata",
+          "Celestian Sacresants, Keywords section",
+          "Celestian Sacresants, раздел Keywords"
+        ],
+        [
+          17,
+          "errata",
+          "Dialogus, Dogmata, Hospitaller, Imagifier – Core Abilities section",
+          "Dialogus, Dogmata, Hospitaller, Imagifier — базовые способности"
+        ],
+        [
+          18,
+          "errata",
+          "Daemonifuge, Mysterious Saviours Ability",
+          "Daemonifuge, способность Mysterious Saviours"
+        ],
+        [
+          19,
+          "errata",
+          "Dominion Squad, Righteous Awareness Ability",
+          "Dominion Squad, способность Righteous Awareness"
+        ],
+        [
+          20,
+          "errata",
+          "Immolator, Transport section, second paragraph",
+          "Immolator, секция «Транспорт», второй абзац"
+        ],
+        [
+          21,
+          "errata",
+          "Retributor Squad, Storm of Retribution Ability",
+          "Retributor Squad, способность Storm of Retribution"
+        ],
+        [
+          22,
+          "errata",
+          "Saint Celestine, Healing Tears Ability",
+          "Saint Celestine, способность Healing Tears"
+        ],
+        [
+          23,
+          "errata",
+          "Triumph of Saint Katherine, Solemn Procession Ability",
+          "Triumph of Saint Katherine, способность Solemn Procession"
+        ],
+        [
+          24,
+          "errata",
+          "Zephyrim Squad, Embodied Prophecy Ability",
+          "Zephyrim Squad, способность Embodied Prophecy"
+        ],
+        [
+          25,
+          "errata",
+          "Army of Faith, Blinding Radiance, Target and Effect Sections",
+          "Army of Faith, Blinding Radiance, секции «Цель» и «Эффект»"
+        ],
+        [
+          26,
+          "errata",
+          "Army of Faith Detachment",
+          null
+        ],
+        [
+          27,
+          "errata",
+          "Junith Eruita, The Pulpit of Saint Holline's Basilica Ability",
+          "Junith Eruita, способность The Pulpit of Saint Holline's Basilica"
+        ],
+        [
+          28,
+          "errata",
+          "Hallowed Martyrs Detachment, Divine Intervention Stratagem, Effect Section",
+          "Hallowed Martyrs Detachment, стратагема Divine Intervention, секция «Эффект»"
+        ],
+        [
+          29,
+          "errata",
+          "Penitent Host Detachment - Catechism of Divine Penitence Enhancement",
+          "Penitent Host Detachment — улучшение Catechism of Divine Penitence"
+        ],
+        [
+          30,
+          "qa",
+          "When an ADEPTA SORORITAS unit from my army is destroyed, if that unit was within 12\" of a friendly Imagifier when it was destroyed, does that Imagifier’s Litany of Deeds ability allow me to re‑roll the result of the Miracle dice I gain as a result of the Acts of Faith army rule?",
+          "Если юнит ADEPTA SORORITAS моей армии уничтожен, и на момент уничтожения он был в пределах 12\" от дружественного Imagifier, позволяет ли способность того Imagifier Litany of Deeds перебросить результат Miracle dice, которую я получаю благодаря правилу армии Acts of Faith?"
+        ],
+        [
+          31,
+          "qa",
+          "If a CHARACTER with the Saintly Example Enhancement is destroyed while within 12\" of a friendly Imagifier, can I use that Imagifier’s Litany of Deeds ability to re‑roll the results of the additional D3 Miracle dice I gain from that Enhancement, before adding them to my Miracle Dice pool?",
+          "Если модель CHARACTER с улучшением Saintly Example уничтожена, находясь в пределах 12\" от дружественного Imagifier, могу ли я использовать способность того Imagifier Litany of Deeds, чтобы перебросить результаты дополнительных D3 Miracle dice, которые я получаю от этого улучшения, перед тем как добавить их в мой запас Miracle dice?"
+        ],
+        [
+          32,
+          "qa",
+          "If a CHARACTER with the Verse of Holy Piety Enhancement uses that Enhancement to activate a Vow of Atonement at the start of a battle round, but that CHARACTER is destroyed before the end of that battle round (e.g. by an attack with the [PRECISION] ability), is that Vow of Atonement still active for the remaining models in that unit until the start of the next battle round?",
+          "Если модель CHARACTER с улучшением Verse of Holy Piety использует это улучшение, чтобы активировать Vow of Atonement в начале раунда боя, но та модель CHARACTER уничтожена до конца этого раунда боя (например, атакой со способностью [PRECISION]), остаётся ли тот Vow of Atonement активным для оставшихся моделей того юнита до начала следующего раунда боя?"
+        ],
+        [
+          33,
+          "qa",
+          "Can a Miracle dice be used as part of a re‑roll?",
+          "Можно ли использовать Miracle dice как часть переброса?"
+        ],
+        [
+          34,
+          "qa",
+          "If I re‑roll a roll in which I substituted a dice with a Miracle dice, do I get to use the Miracle dice in that re‑roll (e.g. when re‑rolling a Charge roll)?",
+          "Если я перебрасываю бросок, в котором я заменил кость с помощью Miracle dice, могу ли я использовать ту Miracle dice в этом переброске (например, при переброске броска на нападение)?"
+        ],
+        [
+          35,
+          "qa",
+          "Can the Triumph of Saint Katherine’s Simulacrum of the Ebon Chalice Relics of the Matriarchs ability be used to substitute two dice in a single roll?",
+          "Можно ли использовать способность Simulacrum of the Ebon Chalice Relics of the Matriarchs модели Triumph of Saint Katherine, чтобы заменить две кости в одном броске?"
+        ],
+        [
+          36,
+          "qa",
+          "How do Miracle Dice work during the attack sequence?",
+          "Как Miracle Dice работают в ходе последовательности атаки?"
+        ]
+      ]
+    ],
+    [
+      "adeptus-custodes",
+      "Adeptus Custodes",
+      [
+        [
+          0,
+          "qa",
+          "If a unit that does not have the Martial Ka’tah army rule is readied, can that unit use ka’tah abilities?",
+          "Может ли подготовленный юнит использовать способности ka’tah, если у него нет армейского правила Martial Ka’tah?"
+        ],
+        [
+          1,
+          "qa",
+          "Can a Shield-Captain use its Master of Ka'tahs ability to activate both the Dacatarai and Kaptaris ka'tah abilities in the same phase, by activating one, using Master of Ka'tahs to become readied, then activating the other?",
+          "Может ли Shield-Captain использовать Master of Ka’tahs, чтобы активировать обе способности ka’tah, Dacatarai и Kaptaris, в одной фазе? Для этого он активирует одну способность, становится подготовленным за счёт Master of Ka’tahs и активирует вторую."
+        ],
+        [
+          2,
+          "errata",
+          "AURIC CHAMPIONS, SUPERIOR CREATION",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Shield-Captain on Dawneagle Jetbike, Core Abilities Section",
+          "Shield-Captain on Dawneagle Jetbike, секция «Базовые способности»"
+        ],
+        [
+          4,
+          "errata",
+          "Lions of the Emperor Detachment, Unleash the Lions Stratagem, Effect Section",
+          null
+        ]
+      ]
+    ],
+    [
+      "adeptus-mechanicus",
+      "Adeptus Mechanicus",
+      [
+        [
+          0,
+          "errata",
+          "Skitarii Hunter Cohort Detachment, Stealth Optimisation Detachment Rule",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Haloscreed Battle Clade Detachment, Transoracular Dyad Wafers Enhancement",
+          "Haloscreed Battle Clade Detachment, улучшение Transoracular Dyad Wafers"
+        ],
+        [
+          3,
+          "errata",
+          "Analytical Divination Stratagem, Target Section",
+          "Стратагема Analytical Divination, секция «Цель»"
+        ],
+        [
+          4,
+          "errata",
+          "Cybernetica Datasmith",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Skitarii Marshal, Core Abilities section",
+          "Skitarii Marshal, базовые способности"
+        ],
+        [
+          6,
+          "errata",
+          "Technoarcheologist, Core Abilities section",
+          "Technoarcheologist, базовые способности"
+        ],
+        [
+          7,
+          "errata",
+          "Doctrina Imperatives",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Cohort Cybernetica Detachment, Cyber-psalm Programming Detachment Rule",
+          "Cohort Cybernetica Detachment, правило детачмента Cyber-psalm Programming"
+        ],
+        [
+          9,
+          "errata",
+          "Rad-Zone Corps Detachment",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Skitarii Hunter Cohort Detachment",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Skitarii Hunter Cohort Detachment, Veiled Hunter Enhancement",
+          "Skitarii Hunter Cohort Detachment, улучшение Veiled Hunter"
+        ],
+        [
+          12,
+          "errata",
+          "Datasheets",
+          "Датащиты"
+        ],
+        [
+          13,
+          "errata",
+          "Skorpius Disintegrator, Skorpius Dunerider – Keywords section",
+          "Skorpius Disintegrator, Skorpius Dunerider, секция «Ключевые слова»"
+        ],
+        [
+          14,
+          "errata",
+          "Archaeopter Fusilave, Archaeopter Stratoraptor – Core Abilities section",
+          "Archaeopter Fusilave, Archaeopter Stratoraptor, базовые способности"
+        ],
+        [
+          15,
+          "errata",
+          "Archaeopter Fusilave, Archaeopter Stratoraptor – Profiles",
+          "Archaeopter Fusilave, Archaeopter Stratoraptor, профили"
+        ],
+        [
+          16,
+          "errata",
+          "Archaeopter Transvector",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Archaeopter Fusilave, Bomb Rack Ability",
+          "Archaeopter Fusilave, способность Bomb Rack"
+        ],
+        [
+          18,
+          "errata",
+          "Archaeopter Transvector, Aerial Deployment Ability",
+          "Archaeopter Transvector, способность Aerial Deployment"
+        ],
+        [
+          19,
+          "errata",
+          "Belisarius Cawl",
+          null
+        ],
+        [
+          20,
+          "errata",
+          "Skitarii Marshal, Servo-skull Uplink Ability",
+          "Skitarii Marshal, способность Servo-skull Uplink"
+        ],
+        [
+          21,
+          "errata",
+          "Skorpius Dunerider, Core Abilities",
+          "Skorpius Dunerider, базовые способности"
+        ],
+        [
+          22,
+          "errata",
+          "Onager Dunecrawler",
+          null
+        ],
+        [
+          23,
+          "errata",
+          "Ironstrider Ballistarii",
+          null
+        ],
+        [
+          24,
+          "errata",
+          "Serberys Raiders, Tactica Obliqua Ability",
+          "Serberys Raiders, способность Tactica Obliqua"
+        ],
+        [
+          25,
+          "errata",
+          "Sicarian Infiltrators, Melee Weapons",
+          null
+        ],
+        [
+          26,
+          "errata",
+          "Sicarian Ruststalkers, Melee Weapons",
+          null
+        ],
+        [
+          27,
+          "errata",
+          "Skorpius Disintegrator, Ferrumite Cannon",
+          null
+        ],
+        [
+          28,
+          "errata",
+          "Kastelan Robots, Repulsor Grid ability",
+          "Kastelan Robots, способность Repulsor Grid"
+        ],
+        [
+          29,
+          "qa",
+          "If I target a unit with the Auto-divinatory Targeting Stratagem while the Protector Imperative is active for my army, in what order are the Ballistic Skill modifiers applied?",
+          "Если я нацеливаю стратагему Auto-divinatory Targeting на юнит, пока для моей армии активен Protector Imperative, в каком порядке применяются модификаторы баллистического навыка?"
+        ],
+        [
+          30,
+          "qa",
+          "When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the unit that ability affects?",
+          "Когда я выбираю одну из способностей Icon of War у Thulia Ghuld, когда я выбираю юнит, на который действует эта способность?"
+        ],
+        [
+          31,
+          "errata",
+          "Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "astra-militarum",
+      "Astra Militarum",
+      [
+        [
+          0,
+          "errata",
+          "Ursula Creed, Tactical Genius Ability",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Cadian Castellan, Commissar Yarrick, Leman Russ Commander, Lord Marshal Dreir, Lord Solar Leontus, Rogal Dorn Commander, Ursula Creed – Faction Abilities",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Unit Composition, Leader Section",
+          null
+        ],
+        [
+          3,
+          "qa",
+          "Can a Kasrkin unit that is battle-shocked use its Warrior Elite ability to select an Order?",
+          "Может ли юнит Kasrkin в боевом шоке использовать Warrior Elite, чтобы выбрать приказ?"
+        ],
+        [
+          4,
+          "errata",
+          "Abhuman Auxiliaries Detachment, Absolutist Principles Detachment Rule",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Bridgehead Strike Detachment, Fire Zone Purge Detachment Rule",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Designation Force Detachment, Designated Targets Detachment Rule",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Combined Arms Detachment, Drill Commander Enhancement",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Commissar Yarrick, Keywords Section",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Commissar Graves, Keywords Section",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Commissar Graves on Foot, Keywords Section",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Commissar Graves, Abilities Section",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Commissar Graves, Abilities Section",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Commissar Graves, Mechanised Spearhead Ability",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Commissar Graves on Foot, Abilities Section",
+          null
+        ],
+        [
+          15,
+          "errata",
+          "Recon Element Detachment, Master of Camouflage Detachment Rule",
+          null
+        ],
+        [
+          16,
+          "errata",
+          "Commissar Yarrick - Delete Hero of the Hades Hive ability and section",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Voice of Command Army Rule, 3rd Paragraph",
+          null
+        ],
+        [
+          18,
+          "errata",
+          "Lord Solar Leontus, The Lord Solar Ability",
+          null
+        ],
+        [
+          19,
+          "errata",
+          "Combined Arms Detachment",
+          null
+        ],
+        [
+          20,
+          "errata",
+          "The following units have the FRAME keyword:",
+          "Следующие юниты имеют ключевое слово FRAME:"
+        ],
+        [
+          21,
+          "errata",
+          "Commissar Yarrick, Counterstrategist Ability, 3rd Bullet Point",
+          "Commissar Yarrick, способность Counterstrategist, 3-й пункт"
+        ],
+        [
+          22,
+          "errata",
+          "Grizzled Company Detachment, Additional Armour Stratagem, Effect Section",
+          "Grizzled Company Detachment, стратагема Additional Armour, секция «Эффект»"
+        ],
+        [
+          23,
+          "errata",
+          "Armoured Infantry Detachment, Squadron Command detachment rule, On My Signal order",
+          "Armoured Infantry Detachment, правило детачмента Squadron Command, приказ On My Signal"
+        ],
+        [
+          24,
+          "errata",
+          "Recon Element Detachment, Masters of Camouflage Detachment Rule",
+          "Детачмент Recon Element, правило детачмента Masters of Camouflage"
+        ],
+        [
+          25,
+          "errata",
+          "Recon Element Detachment, Tanglefoot Grenades Stratagem, Effect Section",
+          "Recon Element Detachment, стратагема Tanglefoot Grenades, секция «Эффект»"
+        ],
+        [
+          26,
+          "errata",
+          "Recon Element Detachment",
+          null
+        ],
+        [
+          27,
+          "errata",
+          "Recon Element Detachment, Draw Them Out Stratagem, Target Section",
+          "Recon Element Detachment, стратагема Draw Them Out, секция «Цель»"
+        ],
+        [
+          28,
+          "errata",
+          "Cadian Command Squad, Cadia Stands! Ability",
+          "Cadian Command Squad, способность Cadia Stands!"
+        ],
+        [
+          29,
+          "errata",
+          "Mechanised Assault Detachment, Swift Interception Stratagem, Target section",
+          "Mechanised Assault Detachment, стратагема Swift Interception, секция «Цель»"
+        ],
+        [
+          30,
+          "errata",
+          "Siege Regiment Detachment, Artillery Support Detachment Rule, Creeping Barrage",
+          "Siege Regiment Detachment, правило детачмента Artillery Support, Creeping Barrage"
+        ],
+        [
+          31,
+          "errata",
+          "Basilisk, Earthshaker Rounds Ability",
+          "Basilisk, способность Earthshaker Rounds"
+        ],
+        [
+          32,
+          "errata",
+          "Catachan Command Squad, Ranged Weapons table",
+          "Catachan Command Squad, таблица Ranged Weapons"
+        ],
+        [
+          33,
+          "errata",
+          "Death Korps of Krieg",
+          null
+        ],
+        [
+          34,
+          "errata",
+          "Death Riders, Screening Line Ability",
+          "Death Riders, способность Screening Line"
+        ],
+        [
+          35,
+          "errata",
+          "Kasrkin, Weapons Tables",
+          "Kasrkin, таблицы Weapons"
+        ],
+        [
+          36,
+          "errata",
+          "Krieg Combat Engineers, Remote Mine Ability",
+          "Krieg Combat Engineers, способность Remote Mine"
+        ],
+        [
+          37,
+          "errata",
+          "Krieg Command Squad",
+          null
+        ],
+        [
+          38,
+          "errata",
+          "Krieg Heavy Weapons Squad",
+          null
+        ],
+        [
+          39,
+          "errata",
+          "Leman Russ Commander, Death Befitting an Officer",
+          null
+        ],
+        [
+          40,
+          "errata",
+          "Lord Solar Leontus, Orders Section",
+          "Lord Solar Leontus, секция «Приказы»"
+        ],
+        [
+          41,
+          "errata",
+          "Militarum Tempestus Command Squad",
+          null
+        ],
+        [
+          42,
+          "errata",
+          "Ogryn Bodyguard",
+          null
+        ],
+        [
+          43,
+          "errata",
+          "Tempestus Scions",
+          null
+        ],
+        [
+          44,
+          "errata",
+          "Tempestus Aquilons",
+          null
+        ],
+        [
+          45,
+          "errata",
+          "Gaunt’s Ghosts, Covert Stealth Team ability",
+          "Gaunt’s Ghosts, способность Covert Stealth Team"
+        ],
+        [
+          46,
+          "errata",
+          "Valkyrie",
+          null
+        ],
+        [
+          47,
+          "qa",
+          "If a unit becomes affected by the same Order multiple times, do those Orders affect that unit multiple times?",
+          "Если юнит становится затронут одним и тем же приказом несколько раз, затрагивают ли эти приказы тот юнит несколько раз?"
+        ],
+        [
+          48,
+          "qa",
+          "Can the Reinforcements! Stratagem be used on a unit that is Battle-shocked?",
+          "Можно ли использовать стратагему Reinforcements! на юните, подверженном боевому шоку?"
+        ],
+        [
+          49,
+          "qa",
+          "If a unit contains two models equipped with a vox-caster, can I attempt to generate 1CP twice when the bearer’s unit is targeted with a Stratagem?",
+          "Если юнит содержит две модели, оснащённые vox-caster, могу ли я попытаться сгенерировать 1CP дважды, когда юнит носителя становится целью стратагемы?"
+        ],
+        [
+          50,
+          "qa",
+          "Can I attempt to generate 1CP from a unit containing a vox-caster, when targeting that unit with the Reinforcements! Stratagem?",
+          "Могу ли я попытаться сгенерировать 1CP от юнита, содержащего vox-caster, когда нацеливаю на тот юнит стратагему Reinforcements!?"
+        ],
+        [
+          51,
+          "qa",
+          "When using the Creeping Barrage ability, how do you resolve the maximum number of units that can be shaken?",
+          "При использовании способности Creeping Barrage, как определить максимальное число юнитов, которые могут быть потрясены?"
+        ],
+        [
+          52,
+          "qa",
+          "When an Ogryn Bodyguard joins a Militarum Tempestus Command Squad, can the unit set up using the Deep Strike ability?",
+          "Когда Ogryn Bodyguard присоединяется к Militarum Tempestus Command Squad, может ли юнит быть выставлен с помощью способности Deep Strike?"
+        ],
+        [
+          53,
+          "errata",
+          "Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "grey-knights",
+      "Grey Knights",
+      [
+        [
+          0,
+          "errata",
+          "Grey Knights Thunderhawk Gunship",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "GREY KNIGHTS - Grand Master, Grand Master in Nemesis Dreadknight – Warrior Strategist Ability",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Army Rules, Gate of Infinity Army Rule, Last Paragraph",
+          "Правила армии, правило армии Gate of Infinity, последний абзац"
+        ],
+        [
+          4,
+          "errata",
+          "Augurium Task Force, One Foot in the Future Enhancement",
+          "Augurium Task Force, улучшение One Foot in the Future"
+        ],
+        [
+          5,
+          "errata",
+          "Augurium Task Force, Aggressive Anticipation Stratagem, Effect Section",
+          "Augurium Task Force, стратагема Aggressive Anticipation, секция «Эффект»"
+        ],
+        [
+          6,
+          "errata",
+          "Banishers Detachment, Shadow of Anarch Stratagem, Target Section",
+          "Banishers Detachment, стратагема Shadow of Anarch, секция «Цель»"
+        ],
+        [
+          7,
+          "errata",
+          "Brotherhood Strike Detachment, Combat Manifestation Stratagem, Effect Section",
+          "Brotherhood Strike Detachment, стратагема Combat Manifestation, секция «Эффект»"
+        ],
+        [
+          8,
+          "errata",
+          "Hallowed Conclave Detachment, Eye of the Augurium Enhancement",
+          "Hallowed Conclave Detachment, улучшение Eye of the Augurium"
+        ],
+        [
+          9,
+          "errata",
+          "Sanctic Spearhead Detachment, Sigil of Exigence Enhancement",
+          "Sanctic Spearhead Detachment, улучшение Sigil of Exigence"
+        ],
+        [
+          10,
+          "errata",
+          "Hallowed Conclave Detachment, Precognitive Strategies Stratagem, Target Section",
+          "Hallowed Conclave Detachment, стратагема Precognitive Strategies, секция «Цель»"
+        ],
+        [
+          11,
+          "errata",
+          "Land Raider, Land Raider Crusader, Land Raider Redeemer, Razorback, Rhino – Keywords Section",
+          "Land Raider, Land Raider Crusader, Land Raider Redeemer, Razorback, Rhino, секция «Ключевые слова»"
+        ],
+        [
+          12,
+          "errata",
+          "Stormtalon Gunship, Stormhawk Interceptor",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Stormraven Gunship",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Brotherhood Chaplain, Abilities, Core Abilities",
+          "Brotherhood Chaplain, способности, базовые способности"
+        ],
+        [
+          15,
+          "errata",
+          "Brotherhood Techmarine, Guardians of the Machine Ability",
+          "Brotherhood Techmarine, способность Guardians of the Machine"
+        ],
+        [
+          16,
+          "errata",
+          "Grand Master Voldus, Sanctuary Ability",
+          "Grand Master Voldus, способность Sanctuary"
+        ],
+        [
+          17,
+          "errata",
+          "Datasheets",
+          "Листы данных"
+        ],
+        [
+          18,
+          "qa",
+          "Can a unit with the Sigil of Exigence enhancement use that ability during my opponent’s first turn?",
+          "Может ли юнит с улучшением Sigil of Exigence использовать эту способность в первый ход моего оппонента?"
+        ],
+        [
+          19,
+          "errata",
+          "GREY KNIGHTS Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "imperial-agents",
+      "Imperial Agents",
+      [
+        [
+          0,
+          "errata",
+          "ARMY RULE ASSIGNED AGENTS",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Keywords",
+          null
+        ],
+        [
+          3,
+          "qa",
+          "When using an Assassin’s Shadow Assignment rule, if I am using the Veiled Blade Elimination Force detachment and I replace that Assassin model with another, does the replacement Assassin have the relevant Extremis ability?",
+          "Если в детачменте Veiled Blade Elimination Force я заменяю модель Assassin другой моделью по правилу Shadow Assignment, получает ли новая модель соответствующую способность Extremis?"
+        ],
+        [
+          4,
+          "errata",
+          "IMPERIAL AGENTS - Inquisitor Coteaz, Spy Network Ability",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "IMPERIAL AGENTS - Inquisitor, Power of the Rosette Ability",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Veiled Blade Elimination Force Detachment, Intraneural Biotech enhancement",
+          "Veiled Blade Elimination Force Detachment, улучшение Intraneural Biotech"
+        ],
+        [
+          7,
+          "errata",
+          "Ordo Malleus Daemon Hunters Detachment, Truesilver Armour Stratagem, Effect Section",
+          "Ordo Malleus Daemon Hunters Detachment, стратагема Truesilver Armour, секция «Эффект»"
+        ],
+        [
+          8,
+          "errata",
+          "Ordo Malleus Daemon Hunters Detachment, Gift of the Prescient Enhancement",
+          "Ordo Malleus Daemon Hunters Detachment, улучшение Gift of the Prescient"
+        ],
+        [
+          9,
+          "errata",
+          "Ordo Xenos Alien Hunters Detachment, Armour of Contempt Stratagem, Effect Section",
+          "Ordo Xenos Alien Hunters Detachment, стратагема Armour of Contempt, секция «Эффект»"
+        ],
+        [
+          10,
+          "errata",
+          "Order Xenos Alien Hunters Detachment, Rapid Tactical Relocation Stratagem, Effect Section",
+          "Order Xenos Alien Hunters Detachment, стратагема Rapid Tactical Relocation, секция «Эффект»"
+        ],
+        [
+          11,
+          "errata",
+          "Ministorum Priest, Core Abilities section",
+          "Ministorum Priest, секция «Базовые способности»"
+        ],
+        [
+          12,
+          "errata",
+          "Imperial Rhino, Inquisitorial Chimera and Sisters of Battle Immolator – Keywords Section",
+          "Imperial Rhino, Inquisitorial Chimera и Sisters of Battle Immolator, секция «Ключевые слова»"
+        ],
+        [
+          13,
+          "errata",
+          "Corvus Blackstar",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Callidus Assassin",
+          null
+        ],
+        [
+          15,
+          "errata",
+          "Culexus Assassin, Etheric Emergence Ability",
+          "Culexus Assassin, способность Etheric Emergence"
+        ],
+        [
+          16,
+          "errata",
+          "Imperial Rhino, Transport Section",
+          "Imperial Rhino, секция «Транспорт»"
+        ],
+        [
+          17,
+          "errata",
+          "Inquisitor, Leader Section",
+          "Inquisitor, секция «Лидер»"
+        ],
+        [
+          18,
+          "errata",
+          "Inquisitorial Agents, Inquisitorial Henchmen Section",
+          "Inquisitorial Agents, секция Inquisitorial Henchmen"
+        ],
+        [
+          19,
+          "errata",
+          "Inquisitor Draxus, Leader Section",
+          "Inquisitor Draxus, секция «Лидер»"
+        ],
+        [
+          20,
+          "errata",
+          "Sisters of Battle Immolator, Invulnerable Save",
+          "Sisters of Battle Immolator, неуязвимый спас-бросок"
+        ],
+        [
+          21,
+          "errata",
+          "Vindicare Assassin, Dead Shot Ability",
+          "Vindicare Assassin, способность Dead Shot"
+        ],
+        [
+          22,
+          "errata",
+          "Voidsmen-at-Arms, Navy Bodyguard Section",
+          "Voidsmen-at-Arms, секция Navy Bodyguard"
+        ],
+        [
+          23,
+          "errata",
+          "Datasheets",
+          "Листы данных"
+        ],
+        [
+          24,
+          "qa",
+          "While using the Imperialis Fleet Detachment, if I attach a CHARACTER to a unit selected using the Clandestine Operation or Combat Landers Enhancement, does that CHARACTER also gain the ability conferred by that Enhancement (i.e. Infiltrators or Deep Strike, respectively)?",
+          "Используя Imperialis Fleet Detachment, если я придаю CHARACTER юниту, выбранному улучшением Clandestine Operation или Combat Landers, получает ли этот CHARACTER также способность, дарованную этим улучшением (то есть Infiltrators или Deep Strike соответственно)?"
+        ],
+        [
+          25,
+          "errata",
+          "IMPERIAL AGENTS Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "imperial-knights",
+      "Imperial Knights",
+      [
+        [
+          0,
+          "errata",
+          "Cerastus Knight Acheron, Weapon Updates",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Acastus Knight Asterius, Keywords Section",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Acastus Knight Porphyrion, Keywords Section",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Cerastus Knight Castigator, Weapon Updates",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Acastus Knight Asterius, Abilities Section",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Acastus Knight Porphyrion, Abilities Section",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Acastus Knight Asterius and Acastus Knight Porphyrion, Keywords Section",
+          "Acastus Knight Asterius и Acastus Knight Porphyrion, секция «Ключевые слова»"
+        ],
+        [
+          8,
+          "errata",
+          "Armiger Moirax, Protection Protocols ability",
+          "Armiger Moirax, способность Protection Protocols"
+        ],
+        [
+          9,
+          "qa",
+          "When determining an additional Oath as part of the Heroes of Legend detachment rule for the Questoris Companions detachment, if I select We Vow to Lay Low the Tyrant..., when do I select the CHARACTER model in my opponent's army?",
+          "Если я выбираю We Vow to Lay Low the Tyrant… как дополнительную клятву по правилу Heroes of Legend детачмента Questoris Companions, когда я выбираю модель CHARACTER в армии оппонента?"
+        ],
+        [
+          10,
+          "errata",
+          "Using Sir Hekhtur",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Knight Warden, Weapon Updates",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Knight Preceptor, Weapon Updates",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Knight Defender, Weapon Updates",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Code Chivalric Army Rule, 4th paragraph",
+          null
+        ],
+        [
+          15,
+          "errata",
+          "IMPERIAL KNIGHTS - Canis Rex, Legendary Freeblade Ability",
+          null
+        ],
+        [
+          16,
+          "errata",
+          "IMPERIAL KNIGHTS Army Rules",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Knight Castellan, Weapon Updates",
+          null
+        ],
+        [
+          18,
+          "errata",
+          "Knight Castellan, Ion Aegis Ability",
+          null
+        ],
+        [
+          19,
+          "errata",
+          "Knight Valiant, Weapon Updates",
+          null
+        ],
+        [
+          20,
+          "errata",
+          "Knight Valiant, Ion Aegis Ability",
+          null
+        ],
+        [
+          21,
+          "errata",
+          "Knight Paladin, Weapon Updates",
+          null
+        ],
+        [
+          22,
+          "errata",
+          "Knight Errant, Weapon Updates",
+          null
+        ],
+        [
+          23,
+          "errata",
+          "Code Chivalric, ‘We pledge to reap a great tally’ Deed",
+          "Code Chivalric, Deed «We pledge to reap a great tally»"
+        ],
+        [
+          24,
+          "errata",
+          "Gate Warden Lance Detachment, Dauntless Defenders Detachment Rule",
+          "Детачмент Gate Warden Lance, правило детачмента Dauntless Defenders"
+        ],
+        [
+          25,
+          "errata",
+          "Valourstrike Lance Detachment, Tactical Foil Stratagem, Target Section",
+          "Valourstrike Lance Detachment, стратагема Tactical Foil, секция «Цель»"
+        ],
+        [
+          26,
+          "errata",
+          "Valourstrike Lance Detachment, Bold Gallantry Detachment Rule",
+          "Valourstrike Lance Detachment, правило детачмента Bold Gallantry"
+        ],
+        [
+          27,
+          "errata",
+          "Valourstrike Lance Detachment, Run Them Through! Stratagem, Target Section",
+          "Valourstrike Lance Detachment, стратагема Run Them Through!, секция «Цель»"
+        ],
+        [
+          28,
+          "errata",
+          "Valourstrike Lance Detachment, Full Tilt Stratagem, Target Section",
+          "Valourstrike Lance Detachment, стратагема Full Tilt, секция «Цель»"
+        ],
+        [
+          29,
+          "errata",
+          "Canis Rex, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden – Profiles",
+          "Canis Rex, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, секция «Профили»"
+        ],
+        [
+          30,
+          "errata",
+          "Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden – Damaged Section",
+          "Canis Rex, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Warden, секция Damaged"
+        ],
+        [
+          31,
+          "errata",
+          "Knight Castellan, Knight Valiant – Damaged Section",
+          "Knight Castellan, Knight Valiant, секция Damaged"
+        ],
+        [
+          32,
+          "qa",
+          "Can Adeptus Mechanicus units use the Doctrina Imperatives ability when taken as part of the Questor Forgepact Detachment?",
+          "Могут ли юниты Adeptus Mechanicus использовать способность Doctrina Imperatives, если взяты как часть Questor Forgepact Detachment?"
+        ],
+        [
+          33,
+          "errata",
+          "Army Rules, Super-heavy Walker",
+          null
+        ]
+      ]
+    ],
+    [
+      "titan-legions",
+      "Titan Legions",
+      [
+        [
+          0,
+          "errata",
+          "Reaver Titan, Warbringer Nemesis Titan, Warhound Titan and Warlord Titan - Keywords section",
+          "Reaver Titan, Warbringer Nemesis Titan, Warhound Titan и Warlord Titan, секция «Ключевые слова»"
+        ]
+      ]
+    ],
+    [
+      "chaos-daemons",
+      "Chaos Daemons",
+      [
+        [
+          0,
+          "errata",
+          "Kairos Fateweaver, One Head Looks Forward Ability",
+          null
+        ],
+        [
+          1,
+          "qa",
+          "Can a Pink Horrors unit with a CHARACTER attached to it use its Split ability if all Pink Horror models are destroyed in one activation (but the CHARACTER survives)?",
+          "Может ли юнит Pink Horrors с присоединённым CHARACTER использовать Split, если все модели Pink Horror уничтожены за одну активацию, а CHARACTER выжил?"
+        ],
+        [
+          2,
+          "errata",
+          "Shadow Legion Detachment, First Prince of Chaos Detachment Rule, Penumbral Puppetry Ability",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Daemon Prince of Chaos, Prince of Darkness Datasheet Ability",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Be’lakor, Bloodthirster, Great Unclean One, Kairos Fateweaver, Keeper of Secrets, Lord of Change, Rotigus, Shalaxi Helbane, Skarbrand – Faction Abilities",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Shadow Legion, Shade Path Stratagem",
+          "Shadow Legion, стратагема Shade Path"
+        ],
+        [
+          6,
+          "errata",
+          "Shadow Legion detachment, Penumbral Puppetry detachment rule",
+          "Shadow Legion Detachment, правило детачмента Penumbral Puppetry"
+        ],
+        [
+          7,
+          "errata",
+          "Blood Legion Detachment, Murdercall Detachment Rule",
+          "Blood Legion Detachment, правило детачмента Murdercall"
+        ],
+        [
+          8,
+          "errata",
+          "Blood Legion Detachment, Fools' Flight stratagem, When, Target and Effect Sections",
+          "Blood Legion Detachment, стратагема Fool’s Flight, секции «Когда», «Цель» и «Эффект»"
+        ],
+        [
+          9,
+          "errata",
+          "Daemonic Incursion Detachment, Warp Rifts Rule",
+          "Daemonic Incursion Detachment, правило детачмента Warp Rifts"
+        ],
+        [
+          10,
+          "errata",
+          "Shadow Legion Detachment, Shadow's Caress Rule",
+          "Shadow Legion Detachment, правило Shadow’s Caress"
+        ],
+        [
+          11,
+          "errata",
+          "Feculent Gnarlmaw, Screamers, Skull Altar - Keywords section",
+          "Feculent Gnarlmaw, Screamers, Skull Altar, секция «Ключевые слова»"
+        ],
+        [
+          12,
+          "errata",
+          "Horticulous Slimux, Beast Handler Ability",
+          "Horticulous Slimux, способность Beast Handler"
+        ],
+        [
+          13,
+          "errata",
+          "Kairos Fateweaver, One Head Looks Back Ability",
+          "Kairos Fateweaver, способность One Head Looks Back"
+        ],
+        [
+          14,
+          "qa",
+          "When using the Daemonic Pact rule to add LEGIONES DAEMONICA units to my army, are any of the Shadow of Chaos army rules in effect (including Daemonic Manifestation and Daemonic Terror)?",
+          "Если я использую правило Daemonic Pact, чтобы добавить юниты LEGIONES DAEMONICA в свою армию, действуют ли какие-либо из правил армии Shadow of Chaos (включая Daemonic Manifestation и Daemonic Terror)?"
+        ],
+        [
+          15,
+          "qa",
+          "When using the Pink Horrors Split ability, when adding Blue Horror models to this unit, can this ability take the unit above it's starting strength?",
+          "При использовании способности Split юнита Pink Horrors, когда в этот юнит добавляются модели Blue Horror, может ли эта способность довести численность юнита выше начальной численности?"
+        ],
+        [
+          16,
+          "qa",
+          "If a Pink Horror or a Blue Horror is destroyed as a result of its own weapon’s [HAZARDOUS] ability, can that model’s unit use its Split ability?",
+          "Если модель Pink Horror или Blue Horror уничтожена в результате способности собственного оружия [HAZARDOUS], может ли юнит этой модели использовать свою способность Split?"
+        ],
+        [
+          17,
+          "qa",
+          "When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return Pink Horrors to that unit?",
+          "Когда я возвращаю модели в юнит Blue Horrors, который начал бой как юнит Pink Horrors, могу ли я вернуть в этот юнит модели Pink Horrors?"
+        ],
+        [
+          18,
+          "qa",
+          "When I return models to a unit of Blue Horrors that began the battle as a unit of Pink Horrors, can I return models to that unit to bring it above the starting strength of that unit of Pink Horrors?",
+          "Когда я возвращаю модели в юнит Blue Horrors, который начал бой как юнит Pink Horrors, могу ли я вернуть в этот юнит модели так, чтобы довести его численность выше начальной численности того юнита Pink Horrors?"
+        ],
+        [
+          19,
+          "qa",
+          "Do Pink Horrors’ and Blue Horrors’ Split abilities trigger when the damage is dealt by something other than an attack?",
+          "Срабатывают ли способности Split юнитов Pink Horrors и Blue Horrors, когда урон нанесён чем-то, помимо атаки?"
+        ],
+        [
+          20,
+          "qa",
+          "Does Be’lakor’s The Dark Master ability allow it to be set up closer than 9\" to enemy models, in a location that is not otherwise within my army’s Shadow of Chaos, using the Warp Rifts Detachment rule?",
+          "Позволяет ли способность The Dark Master юнита Be’lakor выставить его ближе 9\" к вражеским моделям в месте, которое иначе не находится в пределах Shadow of Chaos вашей армии, при использовании правила детачмента Warp Rifts?"
+        ],
+        [
+          21,
+          "qa",
+          "Do the Greater Daemon of Slaanesh, Greater Daemon of Nurgle, Greater Daemon of Khorne or Greater Daemon of Tzeentch abilities allow a unit that has one of those abilities to be set up closer than 9\" to enemy models, in a location that is not otherwise within my army’s Shadow of Chaos, using the Warp Rifts Detachment rule?",
+          "Позволяют ли способности Greater Daemon of Slaanesh, Greater Daemon of Nurgle, Greater Daemon of Khorne или Greater Daemon of Tzeentch юниту с одной из этих способностей выставиться ближе 9\" к вражеским моделям в месте, которое иначе не находится в пределах Shadow of Chaos вашей армии, при использовании правила детачмента Warp Rifts?"
+        ],
+        [
+          22,
+          "qa",
+          "If there are no objective markers within No Man’s Land or within my opponent’s deployment zone, does The Shadow of Chaos affect those areas of the battlefield?",
+          "Если в ничейной земле или в зоне развёртывания моего оппонента нет маркеров цели, действует ли Shadow of Chaos на эти области поля боя?"
+        ],
+        [
+          23,
+          "qa",
+          "If a unit of Pink Horrors suffers casualties such that there are no Pink Horror models left, and it then uses the Blue Horrors datasheet, what is the starting strength of that Blue Horrors unit?",
+          "Если юнит Pink Horrors несёт потери так, что моделей Pink Horrors не остаётся, и затем он использует лист Blue Horrors, какова начальная численность этого юнита Blue Horrors?"
+        ],
+        [
+          24,
+          "qa",
+          "Does using the Insane Bravery Stratagem on a LEGIONES DAEMONICA unit mean that unit is considered to have made a battle-shock roll?",
+          "Означает ли применение стратагемы Insane Bravery на юнит LEGIONES DAEMONICA, что тот юнит считается совершившим проверку боевого шока?"
+        ],
+        [
+          25,
+          "errata",
+          "Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "chaos-knights",
+      "Chaos Knights",
+      [
+        [
+          0,
+          "errata",
+          "Chaos Acastus Knight Asterius, Keywords Section",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Chaos Acastus Knight Porphyrion, Keywords Section",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Chaos Acastus Knight Asterius, Chaos, Abilities Section",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Chaos Acastus Knight Porphyrion, Abilities Section",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Chaos Cerastus Knight Acheron, Weapon Updates",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Chaos Cerastus Knight Castigator, Weapon Updates",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Chaos Acastus Knight Asterius and Chaos Acastus Knight Porphyrion - Keywords Section",
+          "Chaos Acastus Knight Asterius и Chaos Acastus Knight Porphyrion, секция «Ключевые слова»"
+        ],
+        [
+          8,
+          "errata",
+          "War Dog Moirax, Protection Protocols ability",
+          "War Dog Moirax, способность Protection Protocols"
+        ],
+        [
+          9,
+          "errata",
+          "Hunting Warpack Detachment, Scenting Fear Detachment Rule",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Bastions of Tyranny Detachment, Annihilate the Unworthy Detachment Rule",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Traitoris Lance Detachment, Paragons of Terror Detachment Rule",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Traitoris Lance Detachment, Malevolent Heraldry Enhancement",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Lords of Dread Detachment, Claimed for the Dark Gods Stratagem, When Section, Update to Existing Errata",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Houndpack Lance Detachment, Marked Prey Detachment Rule",
+          null
+        ],
+        [
+          15,
+          "errata",
+          "Helhunt Lance Detachment, Masters of the Pack Detachment Rule",
+          null
+        ],
+        [
+          16,
+          "errata",
+          "Helhunt Lance Detachment, Aspect of the Beast Enhancement",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Helhunt Lance Detachment, Merciless Fusillade Stratagem, Effect Section",
+          null
+        ],
+        [
+          18,
+          "errata",
+          "Helhunt Lance Detachment, Flush the Quarry Stratagem, Target and Effect Sections",
+          null
+        ],
+        [
+          19,
+          "errata",
+          "Knight Tyrant, Infernal Aegis Ability",
+          null
+        ],
+        [
+          20,
+          "errata",
+          "Knight Desecrator, Obsessive Ruthlessness Ability, Update to Existing Errata",
+          null
+        ],
+        [
+          21,
+          "errata",
+          "Knight Tyrant, Weapon Updates",
+          null
+        ],
+        [
+          22,
+          "errata",
+          "Knight Ruinator, Weapon Updates",
+          null
+        ],
+        [
+          23,
+          "errata",
+          "Harbingers of Dread Army Rule",
+          null
+        ],
+        [
+          24,
+          "errata",
+          "Harbingers of Dread Army Rule, Dread Abilities",
+          null
+        ],
+        [
+          25,
+          "errata",
+          "Knight Despoiler, Weapon Updates",
+          null
+        ],
+        [
+          26,
+          "errata",
+          "Knight Desecrator, Weapon Updates",
+          null
+        ],
+        [
+          27,
+          "errata",
+          "Helhunt Lance Detachment, Goaded Beast Stratagem, Effect Section",
+          "Helhunt Lance Detachment, стратагема Goaded Beast, секция «Эффект»"
+        ],
+        [
+          28,
+          "errata",
+          "Helhunt Lance Detachment, Beasthide Manifestation Stratagem, Effect Section",
+          "Helhunt Lance Detachment, стратагема Beasthide Manifestation, секция «Эффект»"
+        ],
+        [
+          29,
+          "errata",
+          "Iconoclast Fiefdom Detachment, Preserve the Idols Stratagem, Target Section",
+          "Iconoclast Fiefdom Detachment, стратагема Preserve the Idols, секция «Цель»"
+        ],
+        [
+          30,
+          "errata",
+          "Harbingers of Dread, ‘Darkness’ Dread ability",
+          "Harbingers of Dread, способность Dread «Darkness»"
+        ],
+        [
+          31,
+          "errata",
+          "Infernal Lance Detachment, Hellforged Construction Stratagem, Effect Section",
+          "Infernal Lance Detachment, стратагема Hellforged Construction, секция «Эффект»"
+        ],
+        [
+          32,
+          "errata",
+          "Houndpack Lance Detachment, Animalistic Rage Stratagem, When Section",
+          "Houndpack Lance Detachment, стратагема Animalistic Rage, секция «Когда»"
+        ],
+        [
+          33,
+          "errata",
+          "Houndpack Lance Detachment, Harrying Hounds Stratagem, Target Section",
+          "Houndpack Lance Detachment, стратагема Harrying Hounds, секция «Цель»"
+        ],
+        [
+          34,
+          "errata",
+          "Infernal Lance Detachment, Malefic Surge Detachment Rule",
+          "Infernal Lance Detachment, правило детачмента Malefic Surge"
+        ],
+        [
+          35,
+          "errata",
+          "Lords of Dread Detachment, Mirror of Fates Enhancement",
+          "Lords of Dread Detachment, улучшение Mirror of Fates"
+        ],
+        [
+          36,
+          "errata",
+          "Traitoris Lance Detachment, Storm of Darkness Stratagem, When and Effect Sections",
+          "Детачмент Traitoris Lance, стратагема Storm of Darkness, разделы When и Effect"
+        ],
+        [
+          37,
+          "errata",
+          "Lords of Dread Detachment, Claimed for the Dark Gods Stratagem, When Section",
+          "Lords of Dread Detachment, стратагема Claimed for the Dark Gods, секция «Когда»"
+        ],
+        [
+          38,
+          "errata",
+          "Traitoris Lance Detachment, Imperious Advance Stratagem, Effect Section",
+          "Traitoris Lance Detachment, стратагема Imperious Advance, секция «Эффект»"
+        ],
+        [
+          39,
+          "errata",
+          "Knight Abominant, Volkite Combustor weapon",
+          "Knight Abominant, оружие Volkite Combustor"
+        ],
+        [
+          40,
+          "errata",
+          "Knight Abominant, Warp Storms ability",
+          "Knight Abominant, способность Warp Storms"
+        ],
+        [
+          41,
+          "errata",
+          "Knight Desecrator",
+          null
+        ],
+        [
+          42,
+          "errata",
+          "Knight Ruinator",
+          null
+        ],
+        [
+          43,
+          "errata",
+          "Army Rules",
+          null
+        ],
+        [
+          44,
+          "errata",
+          "Army Rules, Super-heavy Walker",
+          null
+        ]
+      ]
+    ],
+    [
+      "chaos-space-marines",
+      "Chaos Space Marines",
+      [
+        [
+          0,
+          "errata",
+          "Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack – Lord of Chaos Ability",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Combi-weapon",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Close Combat Weapon",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Abaddon the Despoiler, Dark Destiny Ability",
+          "Abaddon the Despoiler, способность Dark Destiny"
+        ],
+        [
+          4,
+          "errata",
+          "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Deceptors Detachment, Soul Link Enhancement",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Deceptors Detachment, Scrambled Coordinates Stratagem, When Section",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Fellhammer Siege-Host Detachment, Siegecraft Stratagem Effect Section",
+          null
+        ],
+        [
+          8,
+          "qa",
+          "If I use the Cults of the Dark Gods rule to add Plague Marines to my Chaos Space Marines army, does the Plague Marines’ Infused with the Blessings of Nurgle ability have any effect?",
+          "Если я использую правило Cults of the Dark Gods, чтобы добавить Plague Marines в мою армию Chaos Space Marines, будет ли иметь эффект способность Infused with the Blessings of Nurgle юнита Plague Marines?"
+        ],
+        [
+          9,
+          "qa",
+          "Can I select a unit to shoot when there are no eligible targets so that unit can make a Dark Pact?",
+          "Могу ли я выбрать юнит для стрельбы, когда нет подходящих целей, чтобы этот юнит мог заключить Dark Pact?"
+        ],
+        [
+          10,
+          "qa",
+          "If I am using the Veterans of the Long War Detachment, can I select a unit embarked within a TRANSPORT to be my focus of hatred?",
+          "Если я использую детачмент Veterans of the Long War, могу ли я выбрать юнит, погружённый в TRANSPORT, в качестве моего фокуса ненависти?"
+        ],
+        [
+          11,
+          "qa",
+          "Can I use the Opportunistic Raiders Stratagem to Fall Back with a unit of Warp Talons, then use that unit’s Warp Strike ability to place it into Strategic Reserves?",
+          "Могу ли я использовать стратагему Opportunistic Raiders, чтобы отступить юнитом Warp Talons, а затем использовать способность Warp Strike этого юнита, чтобы поместить его в стратегический резерв?"
+        ],
+        [
+          12,
+          "qa",
+          "For the Opportunistic Raiders Stratagem, is a unit that did not fight this phase an eligible target for that Stratagem, provided it was eligible to fight at one point during the phase?",
+          "Для стратагемы Opportunistic Raiders, является ли юнит, что не сражался в этой фазе, подходящей целью для этой стратагемы, если он имел право сражаться в какой-то момент фазы?"
+        ],
+        [
+          13,
+          "qa",
+          "If I am using the Deceptors Detachment, when I use the Scrambled Coordinates Stratagem, can my opponent sequence one or more of their ‘end of your Movement phase’ abilities (e.g. Da Jump) to happen after that Stratagem’s effect ends?",
+          "Если я использую детачмент Deceptors, когда я использую стратагему Scrambled Coordinates, может ли мой оппонент выстроить порядок одной или более своих способностей «в конце вашей фазы движения» (например, Da Jump) так, чтобы они сработали после окончания эффекта этой стратагемы?"
+        ],
+        [
+          14,
+          "qa",
+          "If I am using the Veterans of the Long War Detachment and I select an Attached unit to be my focus of hatred, if that unit splits for any reason, are each of the resulting units my focus of hatred until the start of my next Command phase?",
+          "Если я использую детачмент Veterans of the Long War и выбираю Attached-юнит в качестве моего фокуса ненависти, если этот юнит по какой-либо причине разделяется, являются ли все получившиеся юниты моим фокусом ненависти до начала моей следующей фазы командования?"
+        ],
+        [
+          15,
+          "qa",
+          "Does Fabius Bile’s Enhanced Warriors ability apply if Fabius starts the battle as part of an Attached unit inside a transport?",
+          "Действует ли способность Enhanced Warriors Fabius Bile, если Fabius начинает битву как часть Attached-юнита внутри транспорта?"
+        ],
+        [
+          16,
+          "qa",
+          "When is the model destroyed by the Traitor Enforcer’s Brutal Example ability removed?",
+          "Когда убирается модель, уничтоженная способностью Brutal Example Traitor Enforcer?"
+        ],
+        [
+          17,
+          "qa",
+          "When I select a unit as the target of the Fire Overwatch Stratagem, can that unit make a Dark Pact?",
+          "Когда я выбираю юнит целью стратагемы Fire Overwatch, может ли этот юнит заключить Dark Pact?"
+        ],
+        [
+          18,
+          "qa",
+          "For the Warp Talons’ Warp Strike ability, is a unit that did not fight this phase eligible to use that ability, provided it was eligible to fight at one point during the phase?",
+          "Для способности Warp Strike юнита Warp Talons, имеет ли право использовать эту способность юнит, что не сражался в этой фазе, если он имел право сражаться в какой-то момент фазы?"
+        ],
+        [
+          19,
+          "errata",
+          "Red Corsairs Reave Captain, Raiders Due Ability",
+          "Red Corsairs Reave Captain, способность Raiders Due"
+        ],
+        [
+          20,
+          "errata",
+          "Huron's Marauders Detachment, To The Favoured The Spoils Stratagem, Effect Section",
+          "Huron's Marauders Detachment, стратагема To The Favoured The Spoils, секция «Эффект»"
+        ],
+        [
+          21,
+          "errata",
+          "Huron Blackheart, Hamadrya's Knowledge (Psychic) Ability",
+          "Huron Blackheart, способность Hamadrya's Knowledge (Psychic)"
+        ],
+        [
+          22,
+          "errata",
+          "Warpstrike Champions Detachment, Portal of Spite Stratagem, Effect Section",
+          "Warpstrike Champions Detachment, стратагема Portal of Spite, секция «Эффект»"
+        ],
+        [
+          23,
+          "errata",
+          "Warpstrike Champions Detachment, Empyric Dislocation Stratagem, Effect Section",
+          "Warpstrike Champions Detachment, стратагема Empyric Dislocation, секция «Эффект»"
+        ],
+        [
+          24,
+          "errata",
+          "Traitor Guardsmen Squad,Twisted Defence Force Ability",
+          "Traitor Guardsmen Squad, способность Twisted Defence Force"
+        ],
+        [
+          25,
+          "errata",
+          "Pactbound Zealots Detachment, Restrictions Section",
+          "Pactbound Zealots Detachment, секция «Ограничения»"
+        ],
+        [
+          26,
+          "errata",
+          "Veterans of the Long War Detachment, Contemptuous Disregard Stratagem, Effect Section",
+          "Veterans of the Long War Detachment, стратагема Contemptuous Disregard, секция «Эффект»"
+        ],
+        [
+          27,
+          "errata",
+          "Renegade Raiders Detachment, Unfailingly Obdurate Stratagem, Effect Section",
+          "Renegade Raiders Detachment, стратагема Unfailingly Obdurate, секция «Эффект»"
+        ],
+        [
+          28,
+          "errata",
+          "Chaos Cult Detachment, Keywords Section",
+          "Chaos Cult Detachment, секция «Ключевые слова»"
+        ],
+        [
+          29,
+          "errata",
+          "Chaos Cult Detachment, Warped Foresight Enhancement",
+          "Chaos Cult Detachment, улучшение Warped Foresight"
+        ],
+        [
+          30,
+          "errata",
+          "Deceptors Detachment, Falsehood Enhancement, third sentence",
+          "Deceptors Detachment, улучшение Falsehood, третье предложение"
+        ],
+        [
+          31,
+          "errata",
+          "Deceptors Detachment, Relentless Pursuit Stratagem, Target Section",
+          "Deceptors Detachment, стратагема Relentless Pursuit, секция «Цель»"
+        ],
+        [
+          32,
+          "errata",
+          "Dreadtalons Detachment, Screaming Descent Stratagem, Effect section",
+          "Dreadtalons Detachment, стратагема Screaming Descent, секция «Эффект»"
+        ],
+        [
+          33,
+          "errata",
+          "Pactbound Zealots Detachment, Marks of Chaos Detachment Rule, Restrictions Section",
+          "Pactbound Zealots Detachment, правило детачмента Marks of Chaos, секция «Ограничения»"
+        ],
+        [
+          34,
+          "errata",
+          "Soulforged Warpack Detachment, Feeding Frenzy Stratagem, Target Section",
+          "Soulforged Warpack Detachment, стратагема Feeding Frenzy, секция «Цель»"
+        ],
+        [
+          35,
+          "errata",
+          "Soulforged Warpack Detachment, Unstoppable Rampage Stratagem, Target Section",
+          "Soulforged Warpack Detachment, стратагема Unstoppable Rampage, секция «Цель»"
+        ],
+        [
+          36,
+          "errata",
+          "Soulforged Warpack Detachment, Predatory Pursuit Stratagem, Target Section",
+          "Soulforged Warpack Detachment, стратагема Predatory Pursuit, секция «Цель»"
+        ],
+        [
+          37,
+          "errata",
+          "Master of Executions, Core Abilities Section",
+          "Master of Executions, секция «Базовые способности»"
+        ],
+        [
+          38,
+          "errata",
+          "Veterans of the Long War Detachment, Eager For Vengeance Enhancement",
+          "Veterans of the Long War Detachment, улучшение Eager For Vengeance"
+        ],
+        [
+          39,
+          "errata",
+          "Veterans of the Long War Detachment, Bringers of Despair Stratagem",
+          "Veterans of the Long War Detachment, стратагема Bringers of Despair"
+        ],
+        [
+          40,
+          "errata",
+          "Veterans of the Long War Detachment, Millennia of Experience Stratagem, Target Section",
+          "Veterans of the Long War Detachment, стратагема Millennia of Experience, секция «Цель»"
+        ],
+        [
+          41,
+          "errata",
+          "Chaos Land Raider, Chaos Predator Annihilator, Chaos Predator Destructor, Chaos Rhino, Chaos Vindicator, Khorne Lord of Skulls, Noctilith Crown – Keywords Section",
+          "Chaos Land Raider, Chaos Predator Annihilator, Chaos Predator Destructor, Chaos Rhino, Chaos Vindicator, Khorne Lord of Skulls, Noctilith Crown – секция «Ключевые слова»"
+        ],
+        [
+          42,
+          "errata",
+          "Heldrake",
+          null
+        ],
+        [
+          43,
+          "errata",
+          "Accursed Cultists, Howling Horde Ability",
+          "Accursed Cultists, способность Howling Horde"
+        ],
+        [
+          44,
+          "errata",
+          "Cypher, Agent of Discord Ability",
+          "Cypher, способность Agent of Discord"
+        ],
+        [
+          45,
+          "errata",
+          "Fabius Bile, Chirurgeon Ability",
+          "Fabius Bile, способность Chirurgeon"
+        ],
+        [
+          46,
+          "errata",
+          "Chaos Lord in Terminator Armour, Keywords Section",
+          "Chaos Lord in Terminator Armour, секция «Ключевые слова»"
+        ],
+        [
+          47,
+          "errata",
+          "Chaos Rhino, Wargear Options",
+          "Chaos Rhino, опции снаряжения"
+        ],
+        [
+          48,
+          "errata",
+          "Chaos Predator Annihilator, Annihilator Ability",
+          "Chaos Predator Annihilator, способность Annihilator"
+        ],
+        [
+          49,
+          "errata",
+          "Chaos Predator Destructor, Melee Weapons, Armoured Tracks",
+          null
+        ],
+        [
+          50,
+          "errata",
+          "Heretic Astartes Daemon Prince, Abilities Section",
+          "Heretic Astartes Daemon Prince, способности"
+        ],
+        [
+          51,
+          "errata",
+          "Lord Discordant on Helstalker",
+          null
+        ],
+        [
+          52,
+          "errata",
+          "Obliterators, Warp Rift Firepower Ability",
+          "Obliterators, способность Warp Rift Firepower"
+        ],
+        [
+          53,
+          "errata",
+          "Vashtorr the Arkifane",
+          null
+        ],
+        [
+          54,
+          "errata",
+          "Warp Talons, Warp Strike Ability",
+          "Warp Talons, способность Warp Strike"
+        ],
+        [
+          55,
+          "errata",
+          "Chaos Rhino, Transport Section",
+          "Chaos Rhino, секция «Транспорт»"
+        ],
+        [
+          56,
+          "errata",
+          "Chaos Land Raider, Transport Section",
+          "Chaos Land Raider, секция «Транспорт»"
+        ],
+        [
+          57,
+          "errata",
+          "Datasheets",
+          "Листы данных"
+        ],
+        [
+          58,
+          "errata",
+          "Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "chaos-titan-legions",
+      "Chaos Titan Legions",
+      [
+        [
+          0,
+          "errata",
+          "Chaos Reaver Titan, Chaos Warbringer Nemesis Titan, Chaos Warhound Titan and Chaos Warlord Titan - Keywords section",
+          "Chaos Reaver Titan, Chaos Warbringer Nemesis Titan, Chaos Warhound Titan и Chaos Warlord Titan, секция «Ключевые слова»"
+        ]
+      ]
+    ],
+    [
+      "death-guard",
+      "Death Guard",
+      [
+        [
+          0,
+          "errata",
+          "Shambling Wall - Effect Section",
+          null
+        ],
+        [
+          1,
+          "qa",
+          "When I use the Shambling Wall stratagem, what happens to my opponent's [DEVASTATING WOUNDS] attacks?",
+          "Когда я применяю стратагему Shambling Wall, что происходит с атаками оппонента с [DEVASTATING WOUNDS]?"
+        ],
+        [
+          2,
+          "qa",
+          "When I use the Shambling Wall stratagem, what happens if an attack with D greater than 1 destroys the last POXWALKER model? Does the remaining damage 'spill over' to the target unit?",
+          "При применении стратагемы Shambling Wall атака с D выше 1 уничтожает последнюю модель POXWALKER. Переходит ли оставшийся урон на исходную цель?"
+        ],
+        [
+          3,
+          "errata",
+          "Unholy Resilience Ability",
+          null
+        ],
+        [
+          4,
+          "qa",
+          "If my Chaos Spawn unit is destroyed by melee attacks, is that unit's Lethal Ichor ability still resolved for those attacks?",
+          "Если мой юнит Chaos Spawn уничтожен атаками ближнего боя, отыгрывается ли его способность Lethal Ichor для этих атак?"
+        ],
+        [
+          5,
+          "errata",
+          "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          null
+        ],
+        [
+          6,
+          "qa",
+          "Does my Skullsquirm Blight ability affect my units or the Afflicted enemy units?",
+          "Действует ли моя способность Skullsquirm Blight на мои юниты или на поражённые (Afflicted) вражеские юниты?"
+        ],
+        [
+          7,
+          "errata",
+          "DEATH GUARD - Daemon Prince of Nurgle, Fevered Strategist Ability",
+          null
+        ],
+        [
+          8,
+          "qa",
+          "If a Poxwalkers unit is destroyed, but some of the models in that unit are waiting to Fight on Death (e.g. from Mortarion's Boon of Death ability), what happens if those models' attacks trigger the Curse of the Walking Pox ability?",
+          "Если юнит Poxwalkers уничтожен, но некоторые его модели ещё ждут, чтобы сразиться после гибели, например благодаря Boon of Death у Mortarion, что происходит, если их атаки активируют Curse of the Walking Pox?"
+        ],
+        [
+          9,
+          "errata",
+          "Nurgle's Gift, Contagion Range Section",
+          "Nurgle's Gift, секция Contagion Range"
+        ],
+        [
+          10,
+          "errata",
+          "Nurgle's Gift, Skullsquirm Blight",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Mortarion's Hammer Detachment, Stinking Mire Stratagem, Target and Effect Sections",
+          "Детачмент Mortarion's Hammer, стратагема Stinking Mire, разделы Target и Effect"
+        ],
+        [
+          12,
+          "errata",
+          "Tallyband Summoners Detachment, Beckoning Blight Enhancement",
+          "Tallyband Summoners Detachment, улучшение Beckoning Blight"
+        ],
+        [
+          13,
+          "errata",
+          "Datasheets",
+          "Листы данных"
+        ],
+        [
+          14,
+          "errata",
+          "Deathshroud Terminators, Death Approaches ability",
+          "Deathshroud Terminators, способность Death Approaches"
+        ],
+        [
+          15,
+          "errata",
+          "Chaos Land Raider, Chaos Predator Annihilator, Chaos Predator Destructor, Chaos Rhino, Miasmic Malignifier, Plagueburst Crawler – Keywords section",
+          "Chaos Land Raider, Chaos Predator Annihilator, Chaos Predator Destructor, Chaos Rhino, Miasmic Malignifier, Plagueburst Crawler, секция «Ключевые слова»"
+        ],
+        [
+          16,
+          "errata",
+          "Chaos Predator Destructor, Predator Autocannon",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Virulent Vectorum Detachment, Worldblight Detachment Rule",
+          "Virulent Vectorum Detachment, правило детачмента Worldblight"
+        ],
+        [
+          18,
+          "errata",
+          "Mortarion, Diseased Influence Ability",
+          "Mortarion, способность Diseased Influence"
+        ],
+        [
+          19,
+          "errata",
+          "Mortarion, Inflamed Reprisal Ability",
+          "Mortarion, способность Inflamed Reprisal"
+        ],
+        [
+          20,
+          "errata",
+          "Typhus, Eater Plague Ability",
+          "Typhus, способность Eater Plague"
+        ],
+        [
+          21,
+          "qa",
+          "Does the Plagueburst Crawler’s Spore-laced Shock Waves ability inflict mortal wounds every turn to units affected by the ability?",
+          "Наносит ли способность Spore-laced Shock Waves у Plagueburst Crawler смертельные раны каждый ход юнитам, затронутым этой способностью?"
+        ],
+        [
+          22,
+          "qa",
+          "Does my Skullsquirm Blight ability affect my units or the Afflicted enemy units?",
+          "Действует ли моя способность Skullsquirm Blight на мои юниты или на поражённые (Afflicted) вражеские юниты?"
+        ],
+        [
+          23,
+          "errata",
+          "DEATH GUARD Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "emperors-children",
+      "Emperor’s Children",
+      [
+        [
+          0,
+          "errata",
+          "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Court of the Phoenician Detachment, Catalytic Stimulus Stratagem, Effect Section",
+          "Court of the Phoenician Detachment, стратагема Catalytic Stimulus, секция «Эффект»"
+        ],
+        [
+          2,
+          "errata",
+          "Coterie of the Conceited Detachment, Armour of Abhorrence Stratagem, Effect Section",
+          "Coterie of the Conceited Detachment, стратагема Armour of Abhorrence, секция «Эффект»"
+        ],
+        [
+          3,
+          "errata",
+          "Chaos Land Raider and Chaos Rhino – Keywords Section",
+          "Chaos Land Raider и Chaos Rhino, секция «Ключевые слова»"
+        ],
+        [
+          4,
+          "errata",
+          "Carnival of Excess Detachment, Empyric Suffusion Enhancement",
+          "Carnival of Excess Detachment, улучшение Empyric Suffusion"
+        ],
+        [
+          5,
+          "errata",
+          "Mercurial Host Detachment, Dark Vigour Stratagem, Target Section",
+          "Mercurial Host Detachment, стратагема Dark Vigour, секция «Цель»"
+        ],
+        [
+          6,
+          "errata",
+          "Peerless Bladesment Detachment, Faultless Opportunist Enhancement",
+          "Peerless Bladesmen Detachment, улучшение Faultless Opportunist"
+        ],
+        [
+          7,
+          "errata",
+          "Rapid Evisceration Detachment, Mechanised Murder Detachment Rule",
+          "Rapid Evisceration Detachment, правило детачмента Mechanised Murder"
+        ],
+        [
+          8,
+          "errata",
+          "Rapid Evisceration Detachment, On to the Next Stratagem,",
+          "Детачмент Rapid Evisceration, стратагема On to the Next"
+        ],
+        [
+          9,
+          "errata",
+          "Slaanesh's Chosen Detachment, Refusal to be Outdone Stratagem, Effect Section",
+          "Slaanesh’s Chosen Detachment, стратагема Refusal to Be Outdone, секция «Эффект»"
+        ],
+        [
+          10,
+          "errata",
+          "Slaanesh's Chosen Detachment, Vengeful Surge Stratagem",
+          "Slaanesh’s Chosen Detachment, стратагема Vengeful Surge"
+        ],
+        [
+          11,
+          "errata",
+          "Chaos Spawn, Scuttling Horrors Ability",
+          "Chaos Spawn, способность Scuttling Horrors"
+        ],
+        [
+          12,
+          "errata",
+          "Chaos Terminators, Lethal Obsession Ability",
+          "Chaos Terminators, способность Lethal Obsession"
+        ],
+        [
+          13,
+          "errata",
+          "Flawless Blades, Melee Weapons, Blissblade",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Heldrake",
+          null
+        ],
+        [
+          15,
+          "errata",
+          "Infractors, Melee Weapons, Power Sword",
+          null
+        ],
+        [
+          16,
+          "errata",
+          "Tormentors, Melee Weapons, Power Sword",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Dark Apparitions Stratagem",
+          "Стратагема Dark Apparitions"
+        ],
+        [
+          18,
+          "errata",
+          "Fulgrim, Keywords Section",
+          "Fulgrim, секция «Ключевые слова»"
+        ],
+        [
+          19,
+          "errata",
+          "Datasheets",
+          "Листы данных"
+        ],
+        [
+          20,
+          "qa",
+          "While using the Carnival of Excess Detachment, for the purposes of the Daemonic Empowerment rule, if my unit already has a weapon with [SUSTAINED HITS] (e.g. Shalaxi Helbane’s Pavane of Slaanesh, which has [SUSTAINED HITS 3]), does an unmodified Hit roll of 5+ for such a weapon score a Critical Hit?",
+          "При использовании детачмента Carnival of Excess, для целей правила Daemonic Empowerment, если у моего юнита уже есть оружие со способностью [SUSTAINED HITS] (например, Pavane of Slaanesh юнита Shalaxi Helbane, у которого есть [SUSTAINED HITS 3]), засчитывается ли немодифицированный бросок на попадание 5+ для такого оружия как критическое попадание?"
+        ],
+        [
+          21,
+          "qa",
+          "While using the Coterie of the Conceited Detachment, if my WARLORD is not on the battlefield, can I use the Unbound Arrogance Stratagem?",
+          "При использовании детачмента Coterie of the Conceited, если мой WARLORD не на поле боя, могу ли я использовать стратагему Unbound Arrogance?"
+        ],
+        [
+          22,
+          "qa",
+          "Can the same enemy unit be affected by Noise Marines’ Terrifying Crescendo ability more than once, for multiple subtractions to its Battle-shock and Leadership tests?",
+          "Может ли один и тот же вражеский юнит подвергаться воздействию способности Terrifying Crescendo юнита Noise Marines более одного раза, для нескольких вычитаний из его проверок боевого шока и тестов на лидерство?"
+        ],
+        [
+          23,
+          "errata",
+          "EMPERORS CHILDREN Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "thousand-sons",
+      "Thousand Sons",
+      [
+        [
+          0,
+          "errata",
+          "Umbralefic Crystal",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "THOUSAND SONS - Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Hexwarp Thrallband Detachment, Flow of Magic Detachment Rule, 3rd paragraph",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Daemon Prince of Tzeentch, Glamour of Tzeentch Ability",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Defiler, Destroyer of Futures Ability",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Warpforged Cabal Detachment, Ensorcelled Infusion Stratagem, CP Cost",
+          "Warpforged Cabal Detachment, стратагема Ensorcelled Infusion, стоимость в CP"
+        ],
+        [
+          6,
+          "errata",
+          "Warpforged Cabal Detachment, Hex-marked Armour Stratagem, Effect Section",
+          "Warpforged Cabal Detachment, стратагема Hex-marked Armour, секция «Эффект»"
+        ],
+        [
+          7,
+          "errata",
+          "Chaos Land Raider, Chaos Predator Annihilator, Chaos Predator Destructor, Chaos Rhino and Chaos Vindicator – Keywords Section",
+          "Chaos Land Raider, Chaos Predator Annihilator, Chaos Predator Destructor, Chaos Rhino и Chaos Vindicator — секция «Ключевые слова»"
+        ],
+        [
+          8,
+          "errata",
+          "Heldrake",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Army Rule, Cabal of Sorcerers",
+          "Правила армии, правило армии Cabal of Sorcerers"
+        ],
+        [
+          10,
+          "errata",
+          "Grand Coven Detachment, Incandaeum Enhancement",
+          "Grand Coven Detachment, улучшение Incandaeum"
+        ],
+        [
+          11,
+          "errata",
+          "Changehost of Deceit Detachment, Ethereal Phantasm Stratagem, Target Section",
+          "Changehost of Deceit Detachment, стратагема Ethereal Phantasm, секция «Цель»"
+        ],
+        [
+          12,
+          "errata",
+          "Changehost of Deceit Detachment, Chronosorcerous Bleed Stratagem",
+          "Changehost of Deceit Detachment, стратагема Chronosorcerous Bleed"
+        ],
+        [
+          13,
+          "errata",
+          "Warpforged Cabal Detachment, Ensorcelled Infusion Stratagem, Target Section",
+          "Warpforged Cabal Detachment, стратагема Ensorcelled Infusion, секция «Цель»"
+        ],
+        [
+          14,
+          "errata",
+          "Warpmeld Pact Detachment, Warpmeld Sacrifice Detachment Rule",
+          "Warpmeld Pact Detachment, правило детачмента Warpmeld Sacrifice"
+        ],
+        [
+          15,
+          "errata",
+          "Warpmeld Pact Detachment, Twisted Mirage Stratagem, Effect Section",
+          "Warpmeld Pact Detachment, стратагема Twisted Mirage, секция «Эффект»"
+        ],
+        [
+          16,
+          "errata",
+          "Daemon Prince of Tzeentch with Wings, Aetherstride Ability",
+          "Daemon Prince of Tzeentch with Wings, способность Aetherstride"
+        ],
+        [
+          17,
+          "errata",
+          "Chaos Rhino, Core Abilities",
+          "Chaos Rhino, базовые способности"
+        ],
+        [
+          18,
+          "errata",
+          "Chaos Vindicator, Profile",
+          "Chaos Vindicator, профиль"
+        ],
+        [
+          19,
+          "errata",
+          "Flamers, Profile",
+          "Flamers, профиль"
+        ],
+        [
+          20,
+          "errata",
+          "Infernal Master, Ranged Weapons, inferno bolt pistol",
+          null
+        ],
+        [
+          21,
+          "errata",
+          "Kairos Fateweaver, Ranged Weapons, Infernal Gateway",
+          null
+        ],
+        [
+          22,
+          "errata",
+          "Mutalith Vortex Beast, Immaterial Flare Ability",
+          "Mutalith Vortex Beast, способность Immaterial Flare"
+        ],
+        [
+          23,
+          "errata",
+          "Lord of Change, Ranged Weapons",
+          null
+        ],
+        [
+          24,
+          "errata",
+          "Maulerfiend, Snarling Protector Ability",
+          "Maulerfiend, способность Snarling Protector"
+        ],
+        [
+          25,
+          "errata",
+          "Screamers, Profile",
+          "Screamers, профиль"
+        ],
+        [
+          26,
+          "errata",
+          "Sekhetar Robots, Prophetic Sentinels Ability",
+          "Sekhetar Robots, способность Prophetic Sentinels"
+        ],
+        [
+          27,
+          "errata",
+          "Sorcerer in Terminator Armour, Marked by Fate Ability",
+          "Sorcerer in Terminator Armour, способность Marked by Fate"
+        ],
+        [
+          28,
+          "errata",
+          "Tzaangor Enlightened with Fatecaster Greatbows, Malign Trickery Ability",
+          "Tzaangor Enlightened with Fatecaster Greatbows, способность Malign Trickery"
+        ],
+        [
+          29,
+          "errata",
+          "Grand Coven Detachment, Umbralefic Crystal Enhancement",
+          "Grand Coven Detachment, улучшение Umbralefic Crystal"
+        ],
+        [
+          30,
+          "errata",
+          "Warpmeld Pact Detachment, Bray Lord Enhancement",
+          "Warpmeld Pact Detachment, улучшение Bray Lord"
+        ],
+        [
+          31,
+          "qa",
+          "Do I need to sequence all of my Cabal of Sorcerers Rituals at the start of my Shooting phase?",
+          "Обязан ли я определять последовательность всех моих Rituals по правилу Cabal of Sorcerers в начале моей фазы стрельбы?"
+        ],
+        [
+          32,
+          "errata",
+          "Kairos Fateweaver, One Head Looks Back Ability",
+          "Kairos Fateweaver, способность One Head Looks Back"
+        ],
+        [
+          33,
+          "errata",
+          "Rubricae Phalanx Detachment",
+          null
+        ],
+        [
+          34,
+          "errata",
+          "Datasheets",
+          "Листы данных"
+        ],
+        [
+          35,
+          "qa",
+          "When using the Touched by Tzeentch Stratagem in the Warpmeld Pact Detachment, do I have to declare if my unit will shoot or charge after Advancing as soon as I use the Stratagem?",
+          "Когда я использую стратагему Touched by Tzeentch в детачменте Warpmeld Pact, обязан ли я сразу объявить, будет ли мой юнит стрелять или объявлять нападение после продвижения, как только я использую эту стратагему?"
+        ],
+        [
+          36,
+          "qa",
+          "When going second, can a Tzaangor unit that started the game on the battlefield and was placed into Strategic Reserves by its Ambushing Hunters ability then arrive during my first turn using the Twisted Mirage Stratagem?",
+          "Если я хожу вторым, может ли юнит Tzaangor, что начал битву на поле боя и был помещён в стратегический резерв способностью Ambushing Hunters, затем прибыть в мой первый ход с помощью стратагемы Twisted Mirage?"
+        ],
+        [
+          37,
+          "qa",
+          "Can the Exalted Sorcerer on Disk of Tzeentch and the Tzaangor Shaman lead Tzaangor Enlightened with fatecaster greatbows?",
+          "Могут ли Exalted Sorcerer on Disk of Tzeentch и Tzaangor Shaman возглавлять Tzaangor Enlightened with fatecaster greatbows?"
+        ],
+        [
+          38,
+          "qa",
+          "While using the Rubricae Phalanx Detachment, if I attach a CHARACTER to a unit selected using the Risen Rubricae Enhancement, does that CHARACTER also gain the Infiltrators ability?",
+          "Если, используя детачмент Rubricae Phalanx, я приписываю модель CHARACTER к юниту, выбранному улучшением Risen Rubricae, получает ли та модель CHARACTER также способность Infiltrators?"
+        ],
+        [
+          39,
+          "qa",
+          "When using the Cabal of Sorcerers army rule, do I have to choose whether to Channel the Warp before rolling any dice?",
+          "Когда я использую правило армии Cabal of Sorcerers, обязан ли я решить, использовать ли Channel the Warp, до броска каких-либо костей?"
+        ],
+        [
+          40,
+          "qa",
+          "When using the Cabal of Sorcerers army rule, if I roll one or more doubles or triples, does my model only suffer D3 mortal wounds if I chose to Channel the Warp?",
+          "Когда я использую правило армии Cabal of Sorcerers, если я выбросил один или более дублей или троек, получает ли моя модель D3 смертельные раны только если я решил использовать Channel the Warp?"
+        ],
+        [
+          41,
+          "errata",
+          "THOUSAND SONS Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "world-eaters",
+      "World Eaters",
+      [
+        [
+          0,
+          "errata",
+          "Meet Any Challenge",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Unleash Wrath Ability",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Meet Any Challenge",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "WORLD EATERS - Daemon Prince of Khorne, Direct the Slaughter Ability",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Defiler, Unleash Wrath Ability, 2nd Bullet Point",
+          "Defiler, способность Unleash Wrath, 2-й пункт"
+        ],
+        [
+          6,
+          "errata",
+          "Blessings of Khorne, Unbridled Bloodlust",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Berzerker Warband Detachment Relentless Rage Detachment Rule",
+          "Berzerker Warband Detachment, правило детачмента Relentless Rage"
+        ],
+        [
+          8,
+          "errata",
+          "Berzerker's Wrath Stratagem, Target and Effect Sections",
+          "Стратагема Berzerker's Wrath, секции «Цель» и «Эффект»"
+        ],
+        [
+          9,
+          "errata",
+          "Cult of Blood Detachment, Butcher Lord Enhancement",
+          "Cult of Blood Detachment, улучшение Butcher Lord"
+        ],
+        [
+          10,
+          "errata",
+          "Fury Unleashed Stratagem, Effect Section",
+          "Стратагема Fury Unleashed, секция «Эффект»"
+        ],
+        [
+          11,
+          "errata",
+          "Khorne Daemonkin Detachment, Disciple of Khorne Enhancement",
+          "Khorne Daemonkin Detachment, улучшение Disciple of Khorne"
+        ],
+        [
+          12,
+          "errata",
+          "Summoned by Slaughter Stratagem",
+          "Стратагема Summoned by Slaughter"
+        ],
+        [
+          13,
+          "errata",
+          "Brazen Fury Detachment Rule",
+          "Правило детачмента Brazen Fury"
+        ],
+        [
+          14,
+          "errata",
+          "Warp Stalkers Stratagem, Effect section",
+          "Стратагема Warp Stalkers, секция «Эффект»"
+        ],
+        [
+          15,
+          "errata",
+          "Rapid Manifestation Stratagem",
+          "Стратагема Rapid Manifestation"
+        ],
+        [
+          16,
+          "errata",
+          "Datasheets",
+          "Листы данных"
+        ],
+        [
+          17,
+          "errata",
+          "Angron, Driven by Ultimate Rage Ability",
+          "Angron, способность Driven by Ultimate Rage"
+        ],
+        [
+          18,
+          "errata",
+          "Chaos Land Raider, Chaos Predator Annihilator, Chaos Predator Destructor, Chaos Rhino, Khorne Lord of Skulls – Keywords Section",
+          "Chaos Land Raider, Chaos Predator Annihilator, Chaos Predator Destructor, Chaos Rhino, Khorne Lord of Skulls — секция «Ключевые слова»"
+        ],
+        [
+          19,
+          "errata",
+          "Heldrake",
+          null
+        ],
+        [
+          20,
+          "errata",
+          "Chaos Rhino, Meet Any Challenge Ability",
+          "Chaos Rhino, способность Meet Any Challenge"
+        ],
+        [
+          21,
+          "errata",
+          "Chaos Terminators, Blood Fury Ability",
+          "Chaos Terminators, способность Blood Fury"
+        ],
+        [
+          22,
+          "errata",
+          "Exalted Eightbound, Rend and Tear Ability",
+          "Exalted Eightbound, способность Rend and Tear"
+        ],
+        [
+          23,
+          "errata",
+          "Goremongers, Loping Speed Ability",
+          "Goremongers, способность Loping Speed"
+        ],
+        [
+          24,
+          "errata",
+          "Khorne Berzerkers, Abilities Section",
+          "Khorne Berzerkers, секция «Способности»"
+        ],
+        [
+          25,
+          "errata",
+          "Khorne Berzerkers and Jakhals, Icon of Khorne",
+          null
+        ],
+        [
+          26,
+          "errata",
+          "Khârn the Betrayer, The Betrayer Ability",
+          "Khârn the Betrayer, способность The Betrayer"
+        ],
+        [
+          27,
+          "errata",
+          "Khorne Berzerkers, Blood Surge Ability",
+          "Khorne Berzerkers, способность Blood Surge"
+        ],
+        [
+          28,
+          "errata",
+          "Helbrute, Frenzy Ability",
+          "Helbrute, способность Frenzy"
+        ],
+        [
+          29,
+          "errata",
+          "Maulerfiend, Scent Of Blood Ability",
+          "Maulerfiend, способность Scent Of Blood"
+        ],
+        [
+          30,
+          "errata",
+          "Slaughterbound, Melee Weapons, Lacerator and Daemonic Claw",
+          null
+        ],
+        [
+          31,
+          "qa",
+          "Can I use the Summoned by Slaughter Stratagem to deploy Bloodletters in the first battle round?",
+          "Могу ли я использовать стратагему Summoned by Slaughter, чтобы развернуть Bloodletters в первом боевом раунде?"
+        ],
+        [
+          32,
+          "qa",
+          "If Angron is destroyed and I use his Reborn in Blood ability, can I still use the Wrath of Khorne Detachment ability for the Vessels of Wrath Detachment?",
+          "Если Angron уничтожен и я использую его способность Reborn in Blood, могу ли я всё ещё использовать правило детачмента Wrath of Khorne для детачмента Vessels of Wrath?"
+        ],
+        [
+          33,
+          "qa",
+          "While using the Khorne Daemonkin Detachment, can I select a CHARACTER with the Disciple of Khorne Enhancement to be my WARLORD?",
+          "Используя детачмент Khorne Daemonkin, могу ли я выбрать CHARACTER с улучшением Disciple of Khorne своим WARLORD?"
+        ],
+        [
+          34,
+          "qa",
+          "While using the Khorne Daemonkin Detachment, if I attach a Lord on Juggernaut with the Disciple of Khorne Enhancement to a unit of Bloodcrushers or Flesh Hounds, does that unit benefit from the Blessings of Khorne ability, even though only the Lord on Juggernaut has that ability?",
+          "Используя детачмент Khorne Daemonkin, если я присоединяю Lord on Juggernaut с улучшением Disciple of Khorne к юниту Bloodcrushers или Flesh Hounds, получает ли этот юнит преимущество от способности Blessings of Khorne, даже если этой способностью обладает только Lord on Juggernaut?"
+        ],
+        [
+          35,
+          "errata",
+          "WORLD EATERS Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "aeldari",
+      "Aeldari",
+      [
+        [
+          0,
+          "errata",
+          "Autarch, Autarch Wayleaper, Eldrad Ulthran, Prince Yriel – Faction Abilities",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Battle Focus Army Rule, Agile Manoeuvres, Star Engines",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Change to Transport section",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Autarch, Autarch Wayleaper, Path of Command Ability",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Warlock, Runes of Fortune ability",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Devoted of Ynnead Detachment, Strength from Death Detachment Rule, Lethal Intent",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Devoted of Ynnead Detachment, Parting the Veil Stratagem, CP Cost",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Starfangs, Hallucinogen Grenades Ability",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Starweaver",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Vyper, Harassment Fire Ability",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Wraithknight, Weapon Updates",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Wraithknight, Point‑blank Devastation ability",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Wraithknight with Ghostglaive, Weapon Updates",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Ynnari Incubi, Weapon Updates",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Yvraine, Herald of Ynnead Ability",
+          "Yvraine, способность Herald of Ynnead"
+        ],
+        [
+          15,
+          "errata",
+          "Ynnari Archon, Reborn Mastermind Ability",
+          null
+        ],
+        [
+          16,
+          "errata",
+          "Eldrad Ulthran, Diviner of Futures Ability",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Corsair Coterie Detachment, Archraider Enhancement, Lord of Deceit ability",
+          "Corsair Coterie Detachment, улучшение Archraider, способность Lord of Deceit"
+        ],
+        [
+          18,
+          "errata",
+          "Corsair Coterie Detachment, Vengeful Sorrow Stratagem, Effect Section",
+          "Corsair Coterie Detachment, стратагема Vengeful Sorrow, секция «Эффект»"
+        ],
+        [
+          19,
+          "errata",
+          "Serpent's Brood Detachment, Weaving Stride Stratagem, Target Section",
+          "Serpent's Brood Detachment, стратагема Weaving Stride, секция «Цель»"
+        ],
+        [
+          20,
+          "errata",
+          "Agile Manoeuvres, Sudden Strike",
+          null
+        ],
+        [
+          21,
+          "errata",
+          "Agile Manoeuvres, Star Engines",
+          null
+        ],
+        [
+          22,
+          "errata",
+          "Aspect Host Detachment, Skyborne Sanctuary Stratagem, Target and Effect Sections",
+          "Aspect Host Detachment, стратагема Skyborne Sanctuary, секции «Цель» и «Эффект»"
+        ],
+        [
+          23,
+          "errata",
+          "Devoted of Ynnead Detachment, Strength from Death Detachment Rule",
+          "Devoted of Ynnead Detachment, правило детачмента Strength from Death"
+        ],
+        [
+          24,
+          "errata",
+          "Ghosts of the Webway Detachment, Tricksters' Retort Stratagem, Target Section",
+          "Ghosts of the Webway Detachment, стратагема Tricksters' Retort, секция «Цель»"
+        ],
+        [
+          25,
+          "errata",
+          "Guardian Battlehost Detachment, Breath of Vaul Enhancement",
+          "Guardian Battlehost Detachment, улучшение Breath of Vaul"
+        ],
+        [
+          26,
+          "errata",
+          "Seer Council Detachment, Unshrouded Truth Stratagem, Target and Effect Sections",
+          "Seer Council Detachment, стратагема Unshrouded Truth, секции «Цель» и «Эффект»"
+        ],
+        [
+          27,
+          "errata",
+          "Spirit Conclave Detachment, Higher Duty Enhancement",
+          "Spirit Conclave Detachment, улучшение Higher Duty"
+        ],
+        [
+          28,
+          "errata",
+          "Warhost Detachment, Skyborne Sanctuary Stratagem, Target and Effect Sections",
+          "Warhost Detachment, стратагема Skyborne Sanctuary, секции «Цель» и «Эффект»"
+        ],
+        [
+          29,
+          "errata",
+          "Warhost Detachment, Fire and Fade Stratagem, Restrictions Section",
+          "Warhost Detachment, стратагема Fire and Fade, секция «Ограничения»"
+        ],
+        [
+          30,
+          "errata",
+          "Windrider Host Detachment, Daring Riders Stratagem, Effect Section",
+          "Windrider Host Detachment, стратагема Daring Riders, секция «Эффект»"
+        ],
+        [
+          31,
+          "errata",
+          "Windrider Host Detachment, Overflight Stratagem",
+          "Windrider Host Detachment, стратагема Overflight"
+        ],
+        [
+          32,
+          "errata",
+          "Warlock, Core Abilities section",
+          "Warlock, базовые способности"
+        ],
+        [
+          33,
+          "errata",
+          "Dark Reapers, Dire Avengers, Fire Dragons, Howling Banshees, Striking Scorpions, Swooping Hawks, Warp Spiders – Aspect Shrine Token ability",
+          "Dark Reapers, Dire Avengers, Fire Dragons, Howling Banshees, Striking Scorpions, Swooping Hawks, Warp Spiders — способность Aspect Shrine Token"
+        ],
+        [
+          34,
+          "errata",
+          "Asurmen, Hand of Asuryan Ability",
+          "Asurmen, способность Hand of Asuryan"
+        ],
+        [
+          35,
+          "errata",
+          "Baharroth, Cloudstrider Ability",
+          "Baharroth, способность Cloudstrider"
+        ],
+        [
+          36,
+          "errata",
+          "Corsair Voidreavers",
+          null
+        ],
+        [
+          37,
+          "errata",
+          "Falcon, Transport Section",
+          "Falcon, секция «Транспорт»"
+        ],
+        [
+          38,
+          "errata",
+          "Rangers, Path of the Outcast Ability",
+          "Rangers, способность Path of the Outcast"
+        ],
+        [
+          39,
+          "errata",
+          "Shadowseer, Wargear Options",
+          "Shadowseer, опции снаряжения"
+        ],
+        [
+          40,
+          "errata",
+          "Starweaver, Rapid Embarkation Ability",
+          "Starweaver, способность Rapid Embarkation"
+        ],
+        [
+          41,
+          "errata",
+          "Crimson Hunter, Hemlock Wraithfighter",
+          null
+        ],
+        [
+          42,
+          "errata",
+          "Datasheets",
+          "Датащиты"
+        ],
+        [
+          43,
+          "errata",
+          "Eldrad Ulthran, Leader Section",
+          "Eldrad Ulthran, секция «Лидер»"
+        ],
+        [
+          44,
+          "errata",
+          "Skyweavers, Acrobatic Grace Ability",
+          "Skyweavers, способность Acrobatic Grace"
+        ],
+        [
+          45,
+          "errata",
+          "The Yncarne, Inevitable Death Ability",
+          "The Yncarne, способность Inevitable Death"
+        ],
+        [
+          46,
+          "errata",
+          "Wave Serpent, Transport Section",
+          "Wave Serpent, секция «Транспорт»"
+        ],
+        [
+          47,
+          "errata",
+          "Warlock Conclave",
+          null
+        ],
+        [
+          48,
+          "errata",
+          "Warlock Skyrunners",
+          null
+        ],
+        [
+          49,
+          "errata",
+          "Yvraine, Herald of Ynnead Ability",
+          "Yvraine, способность Herald of Ynnead"
+        ],
+        [
+          50,
+          "errata",
+          "Ynnari Venom",
+          null
+        ],
+        [
+          51,
+          "errata",
+          "Ynnari Incubi, Melee Weapons, Demiklaives (single blade)",
+          null
+        ],
+        [
+          52,
+          "qa",
+          "After using the Torc of Morai-Heg Enhancement, must my opponent continue to use the selected Stratagem at the increased cost if they have necessary CP available?",
+          "После использования улучшения Torc of Morai-Heg, обязан ли мой оппонент продолжить использование выбранной стратагемы по увеличенной стоимости, если у него есть необходимое количество CP?"
+        ],
+        [
+          53,
+          "qa",
+          "After using the Torc of Morai-Heg Enhancement, if my opponent does not have the necessary CP available for the selected Stratagem, what happens?",
+          "После использования улучшения Torc of Morai-Heg, что происходит, если у моего оппонента нет необходимого количества CP для выбранной стратагемы?"
+        ],
+        [
+          54,
+          "qa",
+          "When using the Yncarne’s Ethereal Form ability, can I choose for it to regain fewer lost wounds than the D3 roll generated?",
+          "Когда я использую способность Ethereal Form у The Yncarne, могу ли я выбрать, чтобы она восстановила меньше потерянных ран, чем показал результат броска D3?"
+        ],
+        [
+          55,
+          "qa",
+          "Can the Yncarne use the Inevitable Death ability during my opponent’s first turn?",
+          "Может ли The Yncarne использовать способность Inevitable Death в первый ход моего оппонента?"
+        ],
+        [
+          56,
+          "errata",
+          "Ghosts of the Webway Detachment, Travelling Players section",
+          "Детачмент Ghosts of the Webway, раздел Travelling Players"
+        ],
+        [
+          57,
+          "errata",
+          "The Visarch, Core Abilities section",
+          "The Visarch, раздел Core Abilities"
+        ],
+        [
+          58,
+          "qa",
+          "When using the Windrider Host detachment, does the Ride the Wind detachment rule allow ASURYANI MOUNTED/VYPER units from my army to make an ingress move in the first battle round?",
+          "При использовании детачмента Windrider Host позволяет ли правило детачмента Ride the Wind юнитам ASURYANI MOUNTED/VYPER моей армии совершать манёвр прибытия в первом раунде боя?"
+        ],
+        [
+          59,
+          "errata",
+          "Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "drukhari",
+      "Drukhari",
+      [
+        [
+          0,
+          "errata",
+          "DRUKHARI - Archon, Lady Malys – Faction Abilities",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Double-cross - Effect Section",
+          null
+        ],
+        [
+          2,
+          "qa",
+          "When I use the Double-cross stratagem, what happens to my opponent's [DEVASTATING WOUNDS] attacks?",
+          "Когда я применяю стратагему Double-cross, что происходит с атаками оппонента с [DEVASTATING WOUNDS]?"
+        ],
+        [
+          3,
+          "qa",
+          "When I use the Double-cross stratagem, what happens if an attack with D greater than 1 destroys the last DRUKHARI model? Does the remaining damage 'spill over' to the target unit?",
+          "При применении стратагемы Double-cross атака с D выше 1 уничтожает последнюю модель DRUKHARI. Переходит ли оставшийся урон на исходную цель?"
+        ],
+        [
+          4,
+          "qa",
+          "When I use the Double-cross stratagem, what happens if my DRUKHARI unit has Feel No Pain?",
+          "Что происходит при применении стратагемы Double-cross, если у моего юнита DRUKHARI есть Feel No Pain?"
+        ],
+        [
+          5,
+          "errata",
+          "Power From Pain Army Rule, Gaining Pain Tokens Section",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "DRUKHARI - Archon, Devious Mastermind Ability",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Tools of Torment Detachment, Darkest Artifice Detachment Rule",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Tools of Torment Detachment, Urgent Metamorphosis Stratagem, Effect Section",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Tools of Torment Detachment, Salting the Wound Stratagem Replacement",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Tools of Torment Detachment, Salting the Wound Stratagem, Lore Section Replacement",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Exhibition of Slaughter Detachment, Exacting Cruelty Detachment Rule",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Exhibition of Slaughter Detachment, Periapt of Torments Enhancement Replacement",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Exhibition of Slaughter Detachment, Periapt of Torments Enhancement Lore Replacement",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Exhibition of Slaughter Detachment, Acrobatic Display Stratagem Replacement",
+          null
+        ],
+        [
+          15,
+          "errata",
+          "Exhibition of Slaughter Detachment, Acrobatic Display Stratagem Lore Replacement",
+          null
+        ],
+        [
+          16,
+          "errata",
+          "Kabalite Agonysts Detachment, Contracted Harvest Detachment Rule",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Realspace Raiders Detachment, Labyrinthine Cunning Enhancement",
+          null
+        ],
+        [
+          18,
+          "errata",
+          "Reaper's Wager Detachment, Dance Macabre Stratagem, Target Section",
+          "Reaper's Wager Detachment, стратагема Dance Macabre, секция «Цель»"
+        ],
+        [
+          19,
+          "errata",
+          "Army Rule Section",
+          "Секция «Правило армии»"
+        ],
+        [
+          20,
+          "errata",
+          "Covenite Coterie Detachment, Connoisseurs of Pain Stratagem, Effect Section",
+          "Covenite Coterie Detachment, стратагема Connoisseurs of Pain, секция «Эффект»"
+        ],
+        [
+          21,
+          "errata",
+          "Covenite Coterie Detachment, Enfolding Nightmare Stratagem, Effect Section",
+          "Covenite Coterie Detachment, стратагема Enfolding Nightmare, секция «Эффект»"
+        ],
+        [
+          22,
+          "errata",
+          "Skysplinter Assault Detachment, Wraithlike Retreat Stratagem, Effect Section",
+          "Skysplinter Assault Detachment, стратагема Wraithlike Retreat, секция «Эффект»"
+        ],
+        [
+          23,
+          "errata",
+          "Skysplinter Assault Detachment, Swooping Mockery Stratagem, Target Section",
+          "Skysplinter Assault Detachment, стратагема Swooping Mockery, секция «Цель»"
+        ],
+        [
+          24,
+          "errata",
+          "Spectacle of Spite Detachment, A Challenge Met Stratagem",
+          "Spectacle of Spite Detachment, стратагема A Challenge Met"
+        ],
+        [
+          25,
+          "errata",
+          "Raider, Ravager, Venom – Keywords Section",
+          "Raider, Ravager, Venom — секция «Ключевые слова»"
+        ],
+        [
+          26,
+          "errata",
+          "Razorwing Jetfighter, Voidraven Bomber",
+          null
+        ],
+        [
+          27,
+          "errata",
+          "Hellions, Skyboard Evasion Ability",
+          "Hellions, способность Skyboard Evasion"
+        ],
+        [
+          28,
+          "errata",
+          "Lady Malys, Mind Like a Steel Trap Ability",
+          "Lady Malys, способность Mind Like a Steel Trap"
+        ],
+        [
+          29,
+          "errata",
+          "Venom",
+          null
+        ],
+        [
+          30,
+          "errata",
+          "Voidraven Bomber, Void Mine Ability",
+          "Voidraven Bomber, способность Void Mine"
+        ],
+        [
+          31,
+          "errata",
+          "Covenite Coterie Detachment, Postmortality Stratagem, Effect Section",
+          "Covenite Coterie Detachment, стратагема Postmortality, секция «Эффект»"
+        ],
+        [
+          32,
+          "errata",
+          "Archon, Shadowfield Ability",
+          "Archon, способность Shadowfield"
+        ],
+        [
+          33,
+          "errata",
+          "Scourges with Shardcarbines, Swooping Descent Ability",
+          "Scourges with Shardcarbines, способность Swooping Descent"
+        ],
+        [
+          34,
+          "qa",
+          "Does the Venom’s Aerialists ability allow a unit to embark within a TRANSPORT even if it disembarked from a TRANSPORT this turn?",
+          "Позволяет ли способность Aerialists у Venom юниту погрузиться в TRANSPORT, даже если он высадился из TRANSPORT в этот ход?"
+        ],
+        [
+          35,
+          "errata",
+          "DRUKHARI Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "genestealer-cults",
+      "Genestealer Cults",
+      [
+        [
+          0,
+          "errata",
+          "Acolyte Hybrids with Autopistols, Weapon Updates",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Patriarch, Primus – Faction Abilities",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Cult Ambush Army Rule, Units in Cult Ambush Section, Update to Existing Errata",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Cult Ambush Army Rule, Resurgence Points Section, Update to Existing Errata",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Patriarch, Weapon Updates",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "GENESTEALER CULT Army Rules",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "GENESTEALER CULT - Nexos, Battlefield Analysis Ability",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Host of Ascension Detachment, Primed and Readied Stratagem, Update to Existing Errata",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Biosanctic Broodsurge Detachment, Hypermorphic Fury Detachment Rule",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Outlander Claw Detachment, Close-range Shoot-out Stratagem",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Purestrain Broodswarm Detachment, Talons of the Sire Enhancement",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Achilles Ridgerunners, Crossfire Ability",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Achilles Ridgerunners, Spotter Ability",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Achilles Ridgerunners, Survey Augur Ability",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Primus, Cult Demagogue Ability, Errata Removal",
+          null
+        ],
+        [
+          15,
+          "errata",
+          "Benefictus, Core Abilities",
+          null
+        ],
+        [
+          16,
+          "errata",
+          "Goliath Rockgrinder, Grinding Line-breaker Ability",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Purestrain Genestealers, Weapon Updates",
+          null
+        ],
+        [
+          18,
+          "errata",
+          "Abominant, Weapon Updates",
+          null
+        ],
+        [
+          19,
+          "errata",
+          "Aberrants, Weapon Updates",
+          null
+        ],
+        [
+          20,
+          "errata",
+          "Cult Ambush",
+          null
+        ],
+        [
+          21,
+          "errata",
+          "Final Day Detachment, Divine Imperative Stratagem",
+          "Final Day Detachment, стратагема Divine Imperative"
+        ],
+        [
+          22,
+          "errata",
+          "Biosantic Broodsurge Detachment, Predatory Instincts Enhancement",
+          "Biosantic Broodsurge Detachment, улучшение Predatory Instincts"
+        ],
+        [
+          23,
+          "errata",
+          "Biosantic Broodsurge Detachment, Stimulated Bio-surge Stratagem, Effect section",
+          "Biosantic Broodsurge Detachment, стратагема Stimulated Bio-surge, секция «Эффект»"
+        ],
+        [
+          24,
+          "errata",
+          "Biosanctic Broodsurge Detachment, Evasive Vanguard Stratagem, When and Effect Sections",
+          "Biosanctic Broodsurge Detachment, стратагема Evasive Vanguard, секции «Когда» и «Эффект»"
+        ],
+        [
+          25,
+          "errata",
+          "Brood Brothers Auxilia Detachment, Integrated Tactics Detachment Rule, Brood Brothers Section",
+          "Brood Brothers Auxilia Detachment, правило детачмента Integrated Tactics, секция «Brood Brothers»"
+        ],
+        [
+          26,
+          "errata",
+          "Brood Brothers Auxilia Detachment, Adaptive Reprisal Enhancement",
+          "Brood Brothers Auxilia Detachment, улучшение Adaptive Reprisal"
+        ],
+        [
+          27,
+          "errata",
+          "Brood Brothers Auxilia Detachment, In the Shadow of Iron Stratagem, When and Effect Section",
+          "Brood Brothers Auxilia Detachment, стратагема In the Shadow of Iron, секции «Когда» и «Эффект»"
+        ],
+        [
+          28,
+          "errata",
+          "Brood Brothers Auxilia Detachment, Regimental Reinforcements Stratagem, Effect Section",
+          "Brood Brothers Auxilia Detachment, стратагема Regimental Reinforcements, секция «Эффект»"
+        ],
+        [
+          29,
+          "errata",
+          "Host of Ascension Detachment, Prowling Agitant Enhancement",
+          "Host of Ascension Detachment, улучшение Prowling Agitant"
+        ],
+        [
+          30,
+          "errata",
+          "Host of Ascension Detachment, Primed and Readied Stratagem, CP cost",
+          "Host of Ascension Detachment, стратагема Primed and Readied, стоимость в CP"
+        ],
+        [
+          31,
+          "errata",
+          "Host of Ascension Detachment, Return to the Shadows Stratagem, When and Target Sections",
+          "Host of Ascension Detachment, стратагема Return to the Shadows, секции «Когда» и «Цель»"
+        ],
+        [
+          32,
+          "errata",
+          "Host of Ascension Detachment, Tunnel Crawlers Stratagem, Effect Section",
+          "Host of Ascension Detachment, стратагема Tunnel Crawlers, секция «Эффект»"
+        ],
+        [
+          33,
+          "errata",
+          "Outlander Claw Detachment, Rapid Takeover Detachment Rule",
+          "Outlander Claw Detachment, правило детачмента Rapid Takeover"
+        ],
+        [
+          34,
+          "errata",
+          "Outlander Claw Detachment, Along Shadowed Trails Stratagem, Target and Effect Sections",
+          "Outlander Claw Detachment, стратагема Along Shadowed Trails, секции «Цель» и «Эффект»"
+        ],
+        [
+          35,
+          "errata",
+          "Rapid Feint Stratagem, Target Section",
+          "Стратагема Rapid Feint, секция «Цель»"
+        ],
+        [
+          36,
+          "errata",
+          "Xenocreed Cogregation Detachment, Deeds That Speak to the Masses Enhancement",
+          "Xenocreed Cogregation Detachment, улучшение Deeds That Speak to the Masses"
+        ],
+        [
+          37,
+          "errata",
+          "Xenocreed Congregation Detachment, The Downtrodden Rise Stratagem, When and Effect Sections",
+          "Xenocreed Congregation Detachment, стратагема The Downtrodden Rise, секции «Когда» и «Эффект»"
+        ],
+        [
+          38,
+          "errata",
+          "Xenocreed Congregation Tireless Fervour Stratagem, Effect Section",
+          "Xenocreed Congregation, стратагема Tireless Fervour, секция «Эффект»"
+        ],
+        [
+          39,
+          "errata",
+          "Goliath Rockgrinder, Goliath Truck – Keywords Section",
+          "Goliath Rockgrinder, Goliath Truck — секция «Ключевые слова»"
+        ],
+        [
+          40,
+          "errata",
+          "Biophagus, Clamavus, Locus, Nexos – Core Abilities Section",
+          "Biophagus, Clamavus, Locus, Nexos — базовые способности"
+        ],
+        [
+          41,
+          "errata",
+          "Biophagus, Unit Composition, Wargear",
+          "Biophagus, состав юнита, снаряжение"
+        ],
+        [
+          42,
+          "errata",
+          "Acolyte Hybrids with Hand Flamers, Ranged Weapons",
+          null
+        ],
+        [
+          43,
+          "errata",
+          "Acolyte Iconward, Summon the Cult Ability",
+          "Acolyte Iconward, способность Summon the Cult"
+        ],
+        [
+          44,
+          "errata",
+          "Goliath Rockgrinder, Ranged Weapons",
+          null
+        ],
+        [
+          45,
+          "errata",
+          "Goliath Truck, Ranged Weapons",
+          null
+        ],
+        [
+          46,
+          "errata",
+          "Hybrid Metamorphs, Brood Surge Ability",
+          "Hybrid Metamorphs, способность Brood Surge"
+        ],
+        [
+          47,
+          "errata",
+          "Kelermorph, Hypersensory Abilities",
+          "Kelermorph, способности Hypersensory Abilities"
+        ],
+        [
+          48,
+          "errata",
+          "Nexos, Abilities, Battlefield Analysis",
+          "Nexos, способности, Battlefield Analysis"
+        ],
+        [
+          49,
+          "errata",
+          "Primus, Cult Demagogue Ability",
+          "Primus, способность Cult Demagogue"
+        ],
+        [
+          50,
+          "errata",
+          "Reductus Saboteur",
+          null
+        ],
+        [
+          51,
+          "errata",
+          "Sanctus",
+          null
+        ],
+        [
+          52,
+          "qa",
+          "When setting up a unit using the Cult Ambush army rule, if my opponent has an ability that places restrictions on where my Reserves units can be set up (e.g. a Space Marine Infiltrator Squad’s Omni-scramblers ability), do I have to meet those restrictions when setting up my unit (e.g. for Omni-scramblers, not within 12” of that Infiltrator Squad)?",
+          "Когда я выставляю юнит с помощью правила армии Cult Ambush, если у моего оппонента есть способность, накладывающая ограничения на то, где могут быть выставлены мои юниты из резервов (например, способность Omni-scramblers юнита Space Marine Infiltrator Squad), должен ли я соблюдать эти ограничения при выставлении моего юнита (например, для Omni-scramblers — не в пределах 12\" от того Infiltrator Squad)?"
+        ],
+        [
+          53,
+          "qa",
+          "If I include Kasrkin units in my army using the rules for Brood Brothers, can I use their Warrior Elite ability to select an Order for them in my Command phase?",
+          "Если я включаю юниты Kasrkin в свою армию по правилам Brood Brothers, могу ли я использовать их способность Warrior Elite, чтобы выбрать для них приказ в моей фазе командования?"
+        ],
+        [
+          54,
+          "qa",
+          "When I set up a unit using the Cult Ambush army rule without using a Cult Ambush marker, can I target that unit with the Tunnel Crawlers Stratagem?",
+          "Когда я выставляю юнит с помощью правила армии Cult Ambush без использования маркера Cult Ambush, могу ли я выбрать тот юнит целью стратагемы Tunnel Crawlers?"
+        ],
+        [
+          55,
+          "qa",
+          "If one of my CHARACTER models is destroyed, do I need to have another GENESTEALER CULTS CHARACTER model on the battlefield or in Reserves to use the Vengeance for the Martyr! Stratagem?",
+          "Если одна из моих моделей CHARACTER уничтожена, нужна ли мне другая модель GENESTEALER CULTS CHARACTER на поле боя или в резервах, чтобы использовать стратагему Vengeance for the Martyr!?"
+        ],
+        [
+          56,
+          "qa",
+          "Do I have to remove ‘unused’ Cult Ambush markers from the battlefield at the end of my opponent’s next Movement phase?",
+          "Обязан ли я убирать «неиспользованные» маркеры Cult Ambush с поля боя в конце следующей фазы движения моего оппонента?"
+        ],
+        [
+          57,
+          "qa",
+          "If I have no units in Cult Ambush, do I have to remove any remaining Cult Ambush markers from the battlefield?",
+          "Если у меня нет юнитов в Cult Ambush, обязан ли я убирать оставшиеся маркеры Cult Ambush с поля боя?"
+        ]
+      ]
+    ],
+    [
+      "leagues-of-votann",
+      "Leagues of Votann",
+      [
+        [
+          0,
+          "errata",
+          "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Persecution Prospect Detachment, Writ of Acquisition Enhancement",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Persecution Prospect Detachment, Surgical Saboteur Enhancement",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "LEAGUES OF VOTANN - Ûthar the Destined, Grim Efficiency Ability",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Hearthfyre Arsenal Detachment, Optimal Application Detachment Rule",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Hearthfyre Arsenal Detachment, Mantle of Elders Enhancement",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "Hearthfyre Arsenal Detachment, Graviton Vault Enhancement",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "Hearthfyre Arsenal Detachment, Unwavering Accuracy Stratagem",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Hearthfyre Arsenal Detachment, First Concern Stratagem",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Persecution Prospect Detachment, Assailed from Every Angle Detachment Rule",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Persecution Prospect, Dispersed Formation Stratagem",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Needgaârd Oathband Detachment, Void Hardened Stratagem, Effect Section",
+          "Needgaârd Oathband Detachment, стратагема Void Hardened, секция «Эффект»"
+        ],
+        [
+          12,
+          "errata",
+          "Needgaârd Oathband Detachment, Reactive Reprisal Stratagem, Effect Section",
+          "Needgaârd Oathband Detachment, стратагема Reactive Reprisal, секция «Эффект»"
+        ],
+        [
+          13,
+          "errata",
+          "Brandfast Oathband Detachment, Secure Positions Stratagem",
+          "Brandfast Oathband Detachment, стратагема Secure Positions"
+        ],
+        [
+          14,
+          "errata",
+          "Dêlve Assault Shift Detachment, Dêlvewerke Navigator Enhancement, Last Sentence",
+          "Dêlve Assault Shift Detachment, улучшение Dêlvewerke Navigator, последнее предложение"
+        ],
+        [
+          15,
+          "errata",
+          "Persection Prosepct Detachment, Claimstaker Reflex Stratagem, Target Section",
+          "Persection Prosepct Detachment, стратагема Claimstaker Reflex, секция «Цель»"
+        ],
+        [
+          16,
+          "errata",
+          "Berekh Stornbröw, Relentless Avalanche Ability",
+          "Berekh Stornbröw, способность Relentless Avalanche"
+        ],
+        [
+          17,
+          "errata",
+          "Hekaton Land Fortress, Sagitaur – Keywords Section",
+          "Hekaton Land Fortress, Sagitaur, секция «Ключевые слова»"
+        ],
+        [
+          18,
+          "errata",
+          "Hekaton Land Fortress, Transport Section",
+          "Hekaton Land Fortress, секция «Транспорт»"
+        ],
+        [
+          19,
+          "errata",
+          "Buri Aegnirssen, Unhinged Vengeance Ability",
+          "Buri Aegnirssen, способность Unhinged Vengeance"
+        ],
+        [
+          20,
+          "errata",
+          "Hernkyn Yaegirs, Pragmatic Hunters Ability",
+          "Hernkyn Yaegirs, способность Pragmatic Hunters"
+        ],
+        [
+          21,
+          "errata",
+          "Memnyr Strategist, Predictive Guidance Ability",
+          "Memnyr Strategist, способность Predictive Guidance"
+        ],
+        [
+          22,
+          "errata",
+          "Sagitaur, Transport Section",
+          "Sagitaur, секция «Транспорт»"
+        ],
+        [
+          23,
+          "errata",
+          "Ûthar the Destined, Ancestral Fortune Ability",
+          "Ûthar the Destined, способность Ancestral Fortune"
+        ],
+        [
+          24,
+          "qa",
+          "Does an Arkanyst Evaluator’s Science Guild Support ability give that model Lone Operative if the only other unit within 3\" is another Arkanyst Evaluator?",
+          "Даёт ли способность Science Guild Support у Arkanyst Evaluator этой модели Lone Operative, если единственный другой юнит в пределах 3\" — другой Arkanyst Evaluator?"
+        ],
+        [
+          25,
+          "errata",
+          "Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "necrons",
+      "Necrons",
+      [
+        [
+          0,
+          "qa",
+          "If I target a Canoptek Wraiths unit with the Canoptek Court Reactive Subroutines stratagem, can this trigger that unit’s Wraith Form ability?",
+          "Если я выбираю юнит Canoptek Wraiths целью стратагемы Reactive Subroutines детачмента Canoptek Court, может ли это вызвать срабатывание способности Wraith Form этого юнита?"
+        ],
+        [
+          1,
+          "qa",
+          "When my Necron Warriors are within range of my Canoptek Reanimator's Nanoscarab Reanimation Beam Aura, and I use the Necron Warriors' ability to re-roll the Reanimation Protocols roll, do I also re-roll the D3 additional wounds from the Nanoscarab Reanimation Beam Aura?",
+          "Если мои Necron Warriors находятся в радиусе ауры Nanoscarab Reanimation Beam моего Canoptek Reanimator и я использую способность Necron Warriors перебросить бросок Reanimation Protocols, могу ли я также перебросить D3 дополнительных ран от этой ауры?"
+        ],
+        [
+          2,
+          "errata",
+          "Malevolent Arcing",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite — фракционные способности"
+        ],
+        [
+          4,
+          "errata",
+          "Reanimation Protocols Army Rule",
+          "Армейское правило Reanimation Protocols"
+        ],
+        [
+          5,
+          "errata",
+          "NECRONS - Imotekh the Stormlord, Grand Strategist Ability",
+          "Imotekh the Stormlord — способность Grand Strategist"
+        ],
+        [
+          6,
+          "errata",
+          "NECRONS - Overlord, Overlord with Translocation Shroud, My Will be Done Ability",
+          "Overlord, Overlord with Translocation Shroud — способность My Will be Done"
+        ],
+        [
+          7,
+          "errata",
+          "Annihilation Legion Detachment, Annihilation Protocol Detachment Rule",
+          "Annihilation Legion Detachment, правило детачмента Annihilation Protocol"
+        ],
+        [
+          8,
+          "errata",
+          "Cursed Legion Detachment, Cold Fervour Detachment Rule",
+          "Cursed Legion — правило детачмента Cold Fervour"
+        ],
+        [
+          9,
+          "errata",
+          "Army Rules, Reanimation Protocols Army Rule",
+          "Правила армии, правило армии Reanimation Protocols"
+        ],
+        [
+          10,
+          "errata",
+          "Pantheon of Woe Detachment, Singularity Matrix Enhancement, Lord of Deceit (Aura) ability",
+          "Pantheon of Woe Detachment, улучшение Singularity Matrix, способность Lord of Deceit (Aura)"
+        ],
+        [
+          11,
+          "errata",
+          "Cursed Legion Detachment, Cursed Circlet Enhancement",
+          "Cursed Legion Detachment, улучшение Cursed Circlet"
+        ],
+        [
+          12,
+          "errata",
+          "Annihilation Legion Detachment, Annihilation Protocol Detachment Rule",
+          "Annihilation Legion Detachment, правило детачмента Annihilation Protocol"
+        ],
+        [
+          13,
+          "errata",
+          "Canoptek Court Detachment, Cynosure of Eradication Stratagem, Effect Section",
+          "Canoptek Court Detachment, стратагема Cynosure of Eradication, секция «Эффект»"
+        ],
+        [
+          14,
+          "errata",
+          "Canoptek Court Detachment, Reactive Subroutines Stratagem, Target Section",
+          "Canoptek Court Detachment, стратагема Reactive Subroutines, секция «Цель»"
+        ],
+        [
+          15,
+          "errata",
+          "Hypercrypt Legion Detachment, Hyperphasing Detachment Rule, Battle Size Table",
+          "Hypercrypt Legion Detachment, правило детачмента Hyperphasing, таблица размера битвы"
+        ],
+        [
+          16,
+          "errata",
+          "Hypercrypt Legion Detachment, Cosmic Precision Stratagem, Target Section",
+          "Детачмент Hypercrypt Legion, стратагема Cosmic Precision, раздел Target"
+        ],
+        [
+          17,
+          "errata",
+          "Obeisance Phalanx Detachment, Worthy Foes Detachment Rule",
+          "Obeisance Phalanx Detachment, правило детачмента Worthy Foes"
+        ],
+        [
+          18,
+          "errata",
+          "Obeisance Phalanx Detachment, Territorial Obsession Stratagem, Target Section",
+          "Obeisance Phalanx Detachment, стратагема Territorial Obsession, секция «Цель»"
+        ],
+        [
+          19,
+          "errata",
+          "Chronomancer, Geomancer, Orikan The Diviner, Plasmancer, Psychomancer, Technomancer",
+          null
+        ],
+        [
+          20,
+          "errata",
+          "Annihilation Barge, Catacomb Command Barge, Convergence of Dominion, Doomsday Ark, Ghost Ark, Monolith, Obelisk, Seraptek Heavy Construct, Tesseract Vault, Triarch Stalker – Keywords Section",
+          "Annihilation Barge, Catacomb Command Barge, Convergence of Dominion, Doomsday Ark, Ghost Ark, Monolith, Obelisk, Seraptek Heavy Construct, Tesseract Vault, Triarch Stalker – секция «Ключевые слова»"
+        ],
+        [
+          21,
+          "errata",
+          "Doom Scythe, Profile",
+          "Doom Scythe, профиль"
+        ],
+        [
+          22,
+          "errata",
+          "Night Scythe",
+          null
+        ],
+        [
+          23,
+          "errata",
+          "Monolith, Eternity Gate Ability",
+          "Monolith, способность Eternity Gate"
+        ],
+        [
+          24,
+          "errata",
+          "Plasmancer, Living Lightning Ability",
+          "Plasmancer, способность Living Lightning"
+        ],
+        [
+          25,
+          "errata",
+          "The Silent King",
+          null
+        ],
+        [
+          26,
+          "errata",
+          "Ophydian Destroyers, Tunnelling Horrors Ability",
+          "Ophydian Destroyers, способность Tunnelling Horrors"
+        ],
+        [
+          27,
+          "errata",
+          "Transcendent C'tan, Transdimensional Displacement Ability",
+          "Transcendent C'tan, способность Transdimensional Displacement"
+        ],
+        [
+          28,
+          "errata",
+          "Insanity’s Ire Stratagem",
+          "Стратагема Insanity's Ire"
+        ],
+        [
+          29,
+          "errata",
+          "Awakened Dynasty Detachment, Veil of Darkness Enhancement",
+          "Awakened Dynasty Detachment, улучшение Veil of Darkness"
+        ],
+        [
+          30,
+          "errata",
+          "Awakened Dynasty Detachment, Protocol of the Eternal Revenant Stratagem, Effect Section",
+          "Awakened Dynasty Detachment, стратагема Protocol of the Eternal Revenant, секция «Эффект»"
+        ],
+        [
+          31,
+          "errata",
+          "Lokhust Lord, Overlord, Overlord with Translocation Shroud – Resurrection Orb Ability",
+          "Lokhust Lord, Overlord, Overlord with Translocation Shroud – способность Resurrection Orb"
+        ],
+        [
+          32,
+          "errata",
+          "Canoptek Reanimator, Nanoscarab Reanimation Beam Ability",
+          "Canoptek Reanimator, способность Nanoscarab Reanimation Beam"
+        ],
+        [
+          33,
+          "errata",
+          "Catacomb Command Barge",
+          null
+        ],
+        [
+          34,
+          "errata",
+          "Chronomancer, Timesplinter Mantle Ability",
+          "Chronomancer, способность Timesplinter Mantle"
+        ],
+        [
+          35,
+          "errata",
+          "Night Scythe",
+          null
+        ],
+        [
+          36,
+          "errata",
+          "Ophydian Destroyers, Tunnelling Horrors Ability",
+          "Ophydian Destroyers, способность Tunnelling Horrors"
+        ],
+        [
+          37,
+          "errata",
+          "Transcendent C'tan, Transdimensional Displacement Ability",
+          "Transcendent C'tan, способность Transdimensional Displacement"
+        ],
+        [
+          38,
+          "qa",
+          "Can a unit be affected by a Resurrection Orb (e.g. from a Catacomb Command Barge and an Overlord) more than once per turn?",
+          "Может ли юнит быть затронут Resurrection Orb (например, от Catacomb Command Barge и Overlord) более одного раза за ход?"
+        ],
+        [
+          39,
+          "qa",
+          "When using the Protocol of the Undying Legions Stratagem, are any other rules that are applicable to Reanimation Protocols applied (e.g. Necron Warriors’ Their Number is Legion ability)?",
+          "При использовании стратагемы Protocol of the Undying Legions применяются ли другие правила, относящиеся к Reanimation Protocols (например, способность Their Number is Legion юнита Necron Warriors)?"
+        ],
+        [
+          40,
+          "qa",
+          "If I am using the Canoptek Court Detachment, if there are no objective markers within No Man’s Land or within my opponent’s deployment zone, can those areas be within my army’s Power Matrix?",
+          "Если я использую детачмент Canoptek Court, и внутри ничейной земли (No Man's Land) или в зоне развёртывания моего оппонента нет маркеров целей, могут ли эти области находиться внутри Power Matrix моей армии?"
+        ],
+        [
+          41,
+          "qa",
+          "Can I use the Cosmic Precision Stratagem to set up a unit anywhere on the battlefield instead of only wholly within 6\" of a battlefield edge, even if it doesn’t have the Deep Strike ability?",
+          "Могу ли я использовать стратагему Cosmic Precision, чтобы выставить юнит в любом месте поля боя, а не только полностью в пределах 6\" от края поля боя, даже если у него нет способности Deep Strike?"
+        ],
+        [
+          42,
+          "qa",
+          "When being set up using the Cosmic Precision Stratagem, does a model that is large (e.g. a Tesseract Vault) have to follow the rules for large models in the Setting Up Large Models Appendix (03.02.02)?",
+          "При выставлении с помощью стратагемы Cosmic Precision, должна ли крупная модель (например, Tesseract Vault) следовать правилам для крупных моделей из приложения «Установка крупных моделей» (03.02.02)?"
+        ],
+        [
+          43,
+          "qa",
+          "When using the Protocol of the Conquering Tyrant Stratagem or Lokhust Destroyers’ Hard-wired for Destruction ability, to be eligible to re-roll the Hit roll, does the unit also need to be eligible to re-roll a Hit roll of 1?",
+          "При использовании стратагемы Protocol of the Conquering Tyrant или способности Hard-wired for Destruction юнита Lokhust Destroyers, чтобы иметь право перебросить бросок попадания, должен ли юнит также иметь право перебрасывать бросок попадания 1?"
+        ],
+        [
+          44,
+          "qa",
+          "When I set up a unit using the Monolith’s Eternity Gate ability, do I have to set that unit up wholly within 6\" of one battlefield edge?",
+          "Когда я выставляю юнит с помощью способности Eternity Gate юнита Monolith, должен ли я выставлять этот юнит полностью в пределах 6\" от одного края поля боя?"
+        ],
+        [
+          45,
+          "qa",
+          "When I set up a unit using the Monolith’s Eternity Gate ability, and that unit is not wholly within 6\" of one battlefield edge, is that unit eligible to shoot in my Shooting phase?",
+          "Когда я выставляю юнит с помощью способности Eternity Gate юнита Monolith, и этот юнит не находится полностью в пределах 6\" от одного края поля боя, имеет ли этот юнит право стрелять в моей фазе стрельбы?"
+        ],
+        [
+          46,
+          "qa",
+          "Does the Canoptek Court Autodivinator Enhancement trigger when army rule effects such as Code Chivalric (Imperial Knights) award a player CP, or when an opponent discards a Secondary Mission card for 1CP?",
+          "Срабатывает ли улучшение Autodivinator детачмента Canoptek Court, когда эффекты армейских правил, такие как Code Chivalric (Imperial Knights), присуждают игроку CP, или когда оппонент сбрасывает карту Secondary Mission за 1CP?"
+        ],
+        [
+          47,
+          "qa",
+          "If a unit is removed from the battlefield using the Hypercrypt Legion Hyperphasing Detachment rule and it has the Deep Strike ability, can that unit arrive from Reserves in the first battle round?",
+          "Если юнит убирается с поля боя с помощью правила детачмента Hyperphasing детачмента Hypercrypt Legion и имеет способность Deep Strike, может ли этот юнит прибыть из резервов в первом боевом раунде?"
+        ],
+        [
+          48,
+          "qa",
+          "If I target a Canoptek Wraiths unit with the Canoptek Court Reactive Subroutines Stratagem, can this trigger that unit’s Wraith Form ability?",
+          "Если я выбираю юнит Canoptek Wraiths целью стратагемы Reactive Subroutines детачмента Canoptek Court, может ли это вызвать срабатывание способности Wraith Form этого юнита?"
+        ],
+        [
+          49,
+          "errata",
+          "NECRONS Army Rules",
+          "Армейские правила NECRONS"
+        ],
+        [
+          50,
+          "errata",
+          "Seraptek Heavy Construct abilities",
+          "Seraptek Heavy Construct, способности"
+        ]
+      ]
+    ],
+    [
+      "orks",
+      "Orks",
+      [
+        [
+          0,
+          "errata",
+          "Wreckas Detachment, Grab It Stratagem, Effect Section",
+          "Wreckas — стратагема Grab It, эффект"
+        ],
+        [
+          1,
+          "qa",
+          "If I use the Grot Shields stratagem when an enemy unit targets my GRETCHIN unit, what happens to that enemy unit's [SUSTAINED HITS] attacks?",
+          "Если я использую стратагему Grot Shields, когда вражеский юнит выбирает целью мой юнит GRETCHIN, что происходит с атаками этого юнита с [SUSTAINED HITS]?"
+        ],
+        [
+          2,
+          "qa",
+          "If I use the Grot Shields stratagem when an enemy unit targets my GRETCHIN unit, what happens to that enemy unit's [LETHAL HITS] attacks?",
+          "Если я использую стратагему Grot Shields, когда вражеский юнит выбирает целью мой юнит GRETCHIN, что происходит с атаками этого юнита с [LETHAL HITS]?"
+        ],
+        [
+          3,
+          "errata",
+          "Grot Shields",
+          null
+        ],
+        [
+          4,
+          "qa",
+          "When I use the Grot Shields stratagem, what happens if my opponent has more than enough hits to destroy my GRETCHIN unit?",
+          "Что происходит, если при применении стратагемы Grot Shields у оппонента больше попаданий, чем нужно для уничтожения моего юнита GRETCHIN?"
+        ],
+        [
+          5,
+          "qa",
+          "When I use this stratagem, what happens to my opponent's [LETHAL HITS]/[SUSTAINED HITS] attacks?",
+          "Что происходит с атаками оппонента с [LETHAL HITS] или [SUSTAINED HITS], когда я использую эту стратагему?"
+        ],
+        [
+          6,
+          "qa",
+          "When I use the Grot Shields stratagem, what happens to my opponent's [LETHAL HITS]/[SUSTAINED HITS] attacks?",
+          "Что происходит с атаками оппонента с [LETHAL HITS] или [SUSTAINED HITS], когда я использую стратагему Grot Shields?"
+        ]
+      ]
+    ],
+    [
+      "tau-empire",
+      "T’au Empire",
+      [
+        [
+          0,
+          "errata",
+          "Manta, Ta'unar Supremacy Armour, Keywords section",
+          "Manta, Ta'unar Supremacy Armour, секция «Ключевые слова»"
+        ],
+        [
+          1,
+          "errata",
+          "Tiger Shark",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Manta",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "AX-1-0 Tiger Shark",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Ta'unar Supremacy Armour",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "T’AU EMPIRE - Commander Farsight, Puretide’s Teachings Ability",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "T’AU EMPIRE - Kroot War Shaper, War Leader Ability",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Auxiliary Cadre Detachment, Integrated Command Structure Detachment Rule",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Auxiliary Cadre Detachment, Experimental Modifications Stratagem, Effect Section",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "Auxiliary Cadre Detachment, Alien Expertise Stratagem, When Section",
+          null
+        ],
+        [
+          11,
+          "errata",
+          "Kauyon Detachment, Photon Grenades Stratagem, Effect Section",
+          null
+        ],
+        [
+          12,
+          "errata",
+          "Army Rules, For the Greater Good",
+          "Правила армии, правило армии For the Greater Good"
+        ],
+        [
+          13,
+          "errata",
+          "Kauyon Detachment, Patient Hunter Detachment Rule",
+          "Kauyon Detachment, правило детачмента Patient Hunter"
+        ],
+        [
+          14,
+          "errata",
+          "Kauyon Detachment, Through Unity, Devastation Enhancement",
+          "Kauyon Detachment, улучшение Through Unity, Devastation"
+        ],
+        [
+          15,
+          "errata",
+          "Kauyon Detachment, Photon Grenades Stratagem, When Section",
+          "Kauyon Detachment, стратагема Photon Grenades, секция «Когда»"
+        ],
+        [
+          16,
+          "errata",
+          "Mont'ka Detachment, Killing Blow Detachment rule",
+          "Mont'ka Detachment, правило детачмента Killing Blow"
+        ],
+        [
+          17,
+          "errata",
+          "Mont'ka Detachment, Coordinated Exploitation Enhancement",
+          "Mont'ka Detachment, улучшение Coordinated Exploitation"
+        ],
+        [
+          18,
+          "errata",
+          "Mont'ka Detachment, Strike Swiftly Enhancement, Second Sentence",
+          "Mont'ka Detachment, улучшение Strike Swiftly, второе предложение"
+        ],
+        [
+          19,
+          "errata",
+          "Retaliation Cadre Detachment, Bonded Heroes Detachment Rule",
+          "Retaliation Cadre Detachment, правило детачмента Bonded Heroes"
+        ],
+        [
+          20,
+          "errata",
+          "Retaliation Cadre Detachment, Puretide Engram Neurochip Enhancement",
+          "Retaliation Cadre Detachment, улучшение Puretide Engram Neurochip"
+        ],
+        [
+          21,
+          "errata",
+          "Retaliation Cadre Detachment, The Shortened Blade Stratagem",
+          "Retaliation Cadre Detachment, стратагема The Shortened Blade"
+        ],
+        [
+          22,
+          "errata",
+          "The Twin Lance, Neocapacitor Shields ability",
+          "The Twin Lance, способность Neocapacitor Shields"
+        ],
+        [
+          23,
+          "errata",
+          "Crisis Sunforge Battlesuits, Sunforge Ability",
+          "Crisis Sunforge Battlesuits, способность Sunforge"
+        ],
+        [
+          24,
+          "errata",
+          "Ethereal, Abilities",
+          "Ethereal, способности"
+        ],
+        [
+          25,
+          "errata",
+          "Firesight Team, Precise Targeting Ability",
+          "Firesight Team, способность Precise Targeting"
+        ],
+        [
+          26,
+          "errata",
+          "Kroot Trail Shaper",
+          null
+        ],
+        [
+          27,
+          "errata",
+          "Pathfinder Team, Target Uploaded Ability",
+          "Pathfinder Team, способность Target Uploaded"
+        ],
+        [
+          28,
+          "errata",
+          "Riptide Battlesuit",
+          null
+        ],
+        [
+          29,
+          "errata",
+          "Stealth Battlesuits",
+          null
+        ],
+        [
+          30,
+          "errata",
+          "Razorshark Strike Fighter, Sun Shark Bomber",
+          "Razorshark Strike Fighter, Sun Shark Bomber, секция «Ключевые слова»"
+        ],
+        [
+          31,
+          "errata",
+          "Devilfish, Hammerhead Gunship, Piranhas, Sky Ray Gunship, Tidewall Droneport, Tidewall Gunrig, Tidewall Shieldline – Keywords Section",
+          "Devilfish, Hammerhead Gunship, Piranhas, Sky Ray Gunship, Tidewall Droneport, Tidewall Gunrig и Tidewall Shieldline, секция «Ключевые слова»"
+        ],
+        [
+          32,
+          "errata",
+          "Sun Shark Bomber, Pulse Bombs Ability",
+          "Sun Shark Bomber, способность Pulse Bombs"
+        ],
+        [
+          33,
+          "qa",
+          "If I am using the Kroot Hunting Pack Detachment, if an enemy unit selects a KROOT unit from my army as a target of its ranged attacks, but I use the Hidden Hunters Stratagem so that my KROOT unit is no longer an eligible target for any of those attacks, and there are no other eligible targets for those attacks (as described in the Rules Commentary), can my nearby KROOTOX RIDERS unit still use its Kroot Packmates ability to shoot at that attacking unit?",
+          "Если я использую детачмент Kroot Hunting Pack и вражеский юнит выбирает юнит KROOT моей армии целью своих атак дальнего боя, но я использую стратагему Hidden Hunters, из-за чего мой юнит KROOT больше не является допустимой целью ни для одной из этих атак, и других допустимых целей для этих атак нет (как описано в Rules Commentary), может ли мой находящийся поблизости юнит KROOTOX RIDERS всё равно использовать свою способность Kroot Packmates, чтобы обстрелять тот атакующий юнит?"
+        ],
+        [
+          34,
+          "qa",
+          "Can I use an Ethereal’s Coordinated Leadership ability while it is embarked within a TRANSPORT?",
+          "Могу ли я использовать способность Coordinated Leadership юнита Ethereal, пока он находится погруженным в TRANSPORT?"
+        ],
+        [
+          35,
+          "errata",
+          "T’AU EMPIRE Army Rules",
+          null
+        ]
+      ]
+    ],
+    [
+      "tyranids",
+      "Tyranids",
+      [
+        [
+          0,
+          "errata",
+          "Hive Tyrant, Weapon Updates",
+          null
+        ],
+        [
+          1,
+          "errata",
+          "Winged Hive Tyrant, Weapon Updates",
+          null
+        ],
+        [
+          2,
+          "errata",
+          "Harpy, Weapon Updates",
+          null
+        ],
+        [
+          3,
+          "errata",
+          "Old one eye, Weapon Updates",
+          null
+        ],
+        [
+          4,
+          "errata",
+          "Genestealers, Weapon Updates",
+          null
+        ],
+        [
+          5,
+          "errata",
+          "Venomthropes, Foul Spores Datasheet Ability",
+          null
+        ],
+        [
+          6,
+          "errata",
+          "TYRANIDS - Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
+          null
+        ],
+        [
+          7,
+          "errata",
+          "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+          null
+        ],
+        [
+          8,
+          "errata",
+          "Exocrine, Weapon Updates",
+          null
+        ],
+        [
+          9,
+          "errata",
+          "Carnifex, Weapon Updates",
+          null
+        ],
+        [
+          10,
+          "errata",
+          "TYRANIDS - The Swarmlord, Hive Commander Ability",
+          null
+        ],
+        [
+          11,
+          "qa",
+          "If my unit is within 6\" of an enemy Maleceptor and some of my unit’s attacks target that unit, while some target another unit, what happens if my unit’s attacks destroy the Maleceptor before my unit’s other attacks are resolved?",
+          "Мой юнит находится в пределах 6\" от вражеского Maleceptor. Часть атак моего юнита направлена в Maleceptor, а часть — в другой юнит. Что происходит, если мои атаки уничтожают Maleceptor до того, как отыграны остальные атаки?"
+        ],
+        [
+          12,
+          "errata",
+          "Crusher Stampede Detachment, Enraged Reserves Enhancement",
+          null
+        ],
+        [
+          13,
+          "errata",
+          "Crusher Stampede Detachment, Null Nodes Enhancement Replacement",
+          null
+        ],
+        [
+          14,
+          "errata",
+          "Crusher Stampede Detachment, Null Nodes Enhancement Lore Replacement",
+          null
+        ],
+        [
+          15,
+          "errata",
+          "Crusher Stampede Detachment, Untrammelled Ferocity Stratagem",
+          null
+        ],
+        [
+          16,
+          "errata",
+          "Crusher Stampede Detachment, Massive Impact Stratagem Replacement",
+          null
+        ],
+        [
+          17,
+          "errata",
+          "Crusher Stampede Detachment, Massive Impact Stratagem Lore Replacement",
+          null
+        ],
+        [
+          18,
+          "errata",
+          "Broodlord, Weapon Updates",
+          null
+        ],
+        [
+          19,
+          "errata",
+          "Tyranid Prime with Lash Whip Aggressive Leader-beast Ability",
+          "Tyranid Prime with Lash Whip, способность Aggressive Leader-beast"
+        ],
+        [
+          20,
+          "errata",
+          "Hyperadapted Raveners Hypersensory Array Ability",
+          "Hyperadapted Raveners, способность Hypersensory Array"
+        ],
+        [
+          21,
+          "errata",
+          "Vanguard Onslaught, Neuronode Enhancement",
+          "Vanguard Onslaught, улучшение Neuronode"
+        ],
+        [
+          22,
+          "errata",
+          "Surprise Assault Stratagem",
+          "стратагема Surprise Assault"
+        ],
+        [
+          23,
+          "errata",
+          "The Swarmlord, Abilities, Malign Presence",
+          "The Swarmlord, способности, Malign Presence"
+        ],
+        [
+          24,
+          "errata",
+          "Harridan",
+          null
+        ],
+        [
+          25,
+          "errata",
+          "The following units have the FRAME keyword:",
+          "Следующие юниты имеют ключевое слово FRAME:"
+        ],
+        [
+          26,
+          "errata",
+          "Reinforced Hive Node Stratagem, Effect Section",
+          "стратагема Reinforced Hive Node, секция «Эффект»"
+        ],
+        [
+          27,
+          "errata",
+          "The following units lose the Hover core ability:",
+          "Следующие юниты теряют базовую способность «Hover»:"
+        ],
+        [
+          28,
+          "errata",
+          "The following units have M and OC of \"-\":",
+          "Следующие юниты имеют M и OC, равные «-»:"
+        ],
+        [
+          29,
+          "errata",
+          "Synapse Army Rule",
+          "Правила армии, правило армии Synapse"
+        ],
+        [
+          30,
+          "errata",
+          "Shadow in the Warp Army Rule",
+          "Правила армии, правило армии Shadow in the Warp"
+        ],
+        [
+          31,
+          "errata",
+          "Feed the Swarm Detachment Rule",
+          "Правило детачмента Feed the Swarm"
+        ],
+        [
+          32,
+          "errata",
+          "Instinctive Defence Enhancement",
+          "Улучшение Instinctive Defence"
+        ],
+        [
+          33,
+          "errata",
+          "Enraged Behemoths Detachment Rule",
+          "Правило детачмента Enraged Behemoths"
+        ],
+        [
+          34,
+          "errata",
+          "Untrammelled Ferocity Stratagem, Effect Section",
+          "стратагема Untrammelled Ferocity, секция «Эффект»"
+        ],
+        [
+          35,
+          "errata",
+          "Insurmountable Odds Detachment Rule",
+          "Правило детачмента Insurmountable Odds"
+        ],
+        [
+          36,
+          "errata",
+          "Neuronode Enhancement",
+          "Улучшение Neuronode"
+        ],
+        [
+          37,
+          "errata",
+          "Hypersensory Scillia Stratagem, Target Section",
+          "стратагема Hypersensory Scillia, секция «Цель»"
+        ],
+        [
+          38,
+          "errata",
+          "Biovores, Seed Spore Mine Ability",
+          "Biovores, способность Seed Spore Mine"
+        ],
+        [
+          39,
+          "errata",
+          "Broodlord, Parasite of Mortrex",
+          null
+        ],
+        [
+          40,
+          "errata",
+          "Exocrine, Ranged Weapons, bio-plasmic cannon",
+          null
+        ],
+        [
+          41,
+          "errata",
+          "Hive Tyrant, Onslaught Ability",
+          "Hive Tyrant, способность Onslaught"
+        ],
+        [
+          42,
+          "errata",
+          "Harpy, Spore Mine Cysts Ability",
+          "Harpy, способность Spore Mine Cysts"
+        ],
+        [
+          43,
+          "errata",
+          "Hive Tyrant, Winged Hive Tyrant – Will of the Hive Mind Ability",
+          "Hive Tyrant, Winged Hive Tyrant, способность Will of the Hive Mind"
+        ],
+        [
+          44,
+          "errata",
+          "Mawloc, Raveners, Trygon – Keywords Section",
+          "Mawloc, Raveners, Trygon, секция «Ключевые слова»"
+        ],
+        [
+          45,
+          "errata",
+          "Neurolictor, Keywords Section",
+          "Neurolictor, секция «Ключевые слова»"
+        ],
+        [
+          46,
+          "errata",
+          "Norn Assimilator, Keywords Section",
+          "Norn Assimilator, секция «Ключевые слова»"
+        ],
+        [
+          47,
+          "errata",
+          "Norn Assimilator, [HARPOONED] Weapon Ability",
+          "Norn Assimilator, способность оружия [HARPOONED]"
+        ],
+        [
+          48,
+          "errata",
+          "Psychophage",
+          null
+        ],
+        [
+          49,
+          "errata",
+          "The Swarmlord, Malign Presence Ability",
+          "The Swarmlord, способность Malign Presence"
+        ],
+        [
+          50,
+          "errata",
+          "Tyrannofex, Ranged Weapons, Rupture Cannon",
+          null
+        ],
+        [
+          51,
+          "errata",
+          "Trygon, Subterranean Tunnels Ability",
+          "Trygon, способность Subterranean Tunnels"
+        ],
+        [
+          52,
+          "errata",
+          "Termagants, Skulking Horrors Ability",
+          "Termagants, способность Skulking Horrors"
+        ],
+        [
+          53,
+          "errata",
+          "Von Ryan's Leapers, Pouncing Leap ability",
+          "Von Ryan's Leapers, способность Pouncing Leap"
+        ],
+        [
+          54,
+          "errata",
+          "Sporocyst, Seed Mucolids Ability",
+          "Sporocyst, способность Seed Mucolids"
+        ],
+        [
+          55,
+          "errata",
+          "Vanguard Onslaught Detachment, Chameleonic Enhancement",
+          "Vanguard Onslaught Detachment, улучшение Chameleonic"
+        ],
+        [
+          56,
+          "errata",
+          "Tyranid Warriors with Melee Bio-weapons, Adaptive Instincts Ability",
+          "Tyranid Warriors with Melee Bio-weapons, способность Adaptive Instincts"
+        ],
+        [
+          57,
+          "errata",
+          "Tyrannocyte, Aerial Seeding Ability",
+          "Tyrannocyte, способность Aerial Seeding"
+        ],
+        [
+          58,
+          "errata",
+          "Venomthropes, Foul Spores ability",
+          "Venomthropes, способность Foul Spores"
+        ],
+        [
+          59,
+          "errata",
+          "Synaptic Goading Stratagem, When and Effect Sections",
+          "Стратагема Synaptic Goading, разделы When и Effect"
+        ],
+        [
+          60,
+          "qa",
+          "While using the Subterranean Assault Detachment, does a Mawloc’s Terror from the Deep ability trigger when arriving via a Tunnel Marker?",
+          "При использовании Subterranean Assault Detachment, срабатывает ли способность Terror from the Deep у Mawloc при прибытии через Tunnel Marker?"
+        ],
+        [
+          61,
+          "qa",
+          "What is the effect of the Unseen Lurkers Stratagem with respect to the Balance Dataslate ruling on Stratagems that prevent units from being targeted?",
+          "Как соотносится эффект стратагемы Unseen Lurkers с постановлением Balance Dataslate о стратагемах, что не позволяют выбирать юниты целью?"
+        ],
+        [
+          62,
+          "qa",
+          "Do units that are repositioned by rules that do not specify that the unit being repositioned is first placed into Reserves (e.g. the Grey Knights Teleport Assault rule) need to take a Battle-shock test on a roll of 2+ if a TYRANIDS CHARACTER with the Hunting Grounds Enhancement is on the battlefield?",
+          "Должны ли юниты, что перемещаются по правилам, не указывающим, что перемещаемый юнит сперва помещается в резерв (например, правило Grey Knights Teleport Assault), проходить проверку боевого шока при броске 2+, если на поле боя есть юнит TYRANIDS CHARACTER с улучшением Hunting Grounds?"
+        ],
+        [
+          63,
+          "qa",
+          "Can I use the Rapid Regeneration Stratagem when an ability like Doombolt or Vortex of Doom would inflict mortal wounds on a TYRANIDS unit from my army?",
+          "Могу ли я использовать стратагему Rapid Regeneration, когда такая способность, как Doombolt или Vortex of Doom, наносит смертельные раны юниту TYRANIDS моей армии?"
+        ],
+        [
+          64,
+          "qa",
+          "When resolving a Mawloc’s Terror From the Deep ability, which units need to take a Battle-shock test: every unit within 12\" of the Mawloc, or only those units for which a 5+ was rolled when resolving that ability?",
+          "При разыгрывании способности Terror From the Deep у Mawloc, какие юниты обязаны пройти проверку боевого шока: каждый юнит в пределах 12\" от Mawloc, или только те юниты, для которых при разыгрывании этой способности был выброшен результат 5+?"
+        ],
+        [
+          65,
+          "qa",
+          "If my opponent uses a rule to place a unit into Strategic Reserves during the first battle round, and that rule states that the unit must arrive on the battlefield in the next battle round, what happens if a model from my army uses the Psychostatic Disruption Enhancement in the second battle round when that enemy Strategic Reserves unit is due to arrive?",
+          "Если мой оппонент использует правило, чтобы поместить юнит в стратегический резерв в первом раунде боя, и то правило гласит, что юнит должен прибыть на поле боя в следующем раунде боя, что происходит, если модель моей армии использует улучшение Psychostatic Disruption во втором раунде боя, когда тот вражеский юнит из стратегического резерва должен прибыть?"
+        ],
+        [
+          66,
+          "qa",
+          "If I select a unit of Neurogaunts for a Neurotyrant’s Neuroloids ability that is not led by a SYNAPSE unit, does that unit of Neurogaunts gain the SYNAPSE keyword?",
+          "Если я выбираю юнит Neurogaunts для способности Neuroloids у Neurotyrant, что не возглавляется юнитом SYNAPSE, получает ли тот юнит Neurogaunts ключевое слово SYNAPSE?"
+        ],
+        [
+          67,
+          "qa",
+          "When using the Reclaim Biomass Stratagem, can the Stratagem effect be used on the unit that was just destroyed?",
+          "При использовании стратагемы Reclaim Biomass, можно ли применить эффект стратагемы к юниту, что был только что уничтожен?"
+        ],
+        [
+          68,
+          "qa",
+          "Does an Attached unit containing a Hive Tyrant and Tyrant Guard receive the Stealth ability from a Venomthrope’s Foul Spores ability?",
+          "Получает ли составной юнит, содержащий Hive Tyrant и Tyrant Guard, способность Stealth от способности Foul Spores у Venomthrope?"
+        ],
+        [
+          69,
+          "qa",
+          "Are Spore Mines units that are added to an army during a battle restricted by abilities that prevent Reserves from being set up within a certain range (e.g. Space Marines Infiltrators’ Omniscrambers)?",
+          "Ограничены ли юниты Spore Mines, добавляемые в армию во время битвы, способностями, что не позволяют выставлять резервы в пределах определённого расстояния (например, Omni-scramblers у Space Marines Infiltrators)?"
+        ],
+        [
+          70,
+          "qa",
+          "Do rules such as the Insurmountable Odds Detachment rule and the Carnifexes’ Blistering Assault ability let me choose between not moving the unit in question or moving the unit as far as possible following the conditions?",
+          "Позволяют ли такие правила, как правило детачмента Insurmountable Odds и способность Blistering Assault у Carnifexes, выбирать между тем, чтобы не двигать юнит, о котором идёт речь, или двигать его на максимально возможное расстояние с учётом условий?"
+        ],
+        [
+          71,
+          "qa",
+          "If I roll one D6 for a Carnifexes unit’s Blistering Assault move and then choose not to move the models, do they still count as having made a Blistering Assault move that phase?",
+          "Если я бросаю один D6 для манёвра Blistering Assault юнита Carnifexes, а затем решаю не двигать модели, считается ли всё равно, что они совершили манёвр Blistering Assault в эту фазу?"
+        ],
+        [
+          72,
+          "qa",
+          "When a CARNIFEX model makes a Blistering Assault move or an ENDLESS MULTITUDE model makes a Surge move, does that model have to move the full amount allowed by the dice result?",
+          "Когда модель CARNIFEX совершает манёвр Blistering Assault, или модель ENDLESS MULTITUDE совершает рывок, обязана ли та модель пройти полное расстояние, разрешённое результатом броска?"
+        ],
+        [
+          73,
+          "qa",
+          "Does a unit affected by the Psychostatic Disruption Enhancement have to arrive from Reserves in the next Movement phase?",
+          "Обязан ли юнит, затронутый улучшением Psychostatic Disruption, прибыть из резерва в следующей фазе перемещения?"
+        ],
+        [
+          74,
+          "qa",
+          "Does the Synaptic Goading Stratagem allow a unit to leave Engagement Range and move towards the closest objective marker?",
+          "Позволяет ли стратагема Synaptic Goading юниту покинуть радиус связывания и двигаться к ближайшему маркеру цели?"
+        ],
+        [
+          75,
+          "qa",
+          "Can units targeted by the Shadow in the Warp army rule use the Insane Bravery Stratagem?",
+          "Могут ли юниты, ставшие целью правила армии Shadow in the Warp, использовать стратагему Insane Bravery?"
+        ],
+        [
+          76,
+          "qa",
+          "When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?",
+          "Когда мой юнит Biovores использует способность Seed Spore Mines, теряет ли мой юнит статус скрытого?"
+        ],
+        [
+          77,
+          "errata",
+          "TYRANIDS Army Rules",
+          null
+        ]
+      ]
+    ]
+  ]
+}
