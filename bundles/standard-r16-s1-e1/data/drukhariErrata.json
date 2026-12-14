@@ -1,0 +1,13 @@
+{
+  "LABYRINTHINE_CUNNING": {
+    "en": "ARCHON model only. This unit’s ranged attacks have [ASSAULT]. Advancing or Falling Back does not prevent this unit from shooting, declaring a charge or starting an action.",
+    "name": "Labyrinthine Cunning",
+    "ru": "Только модель ARCHON. Атаки дальнего боя этого юнита имеют [ASSAULT]. Продвижение или отступление не лишает этот юнит права стрелять, объявлять нападение или начинать действие."
+  },
+  "PRELUDE_PERFORMER": {
+    "en": "SUCCUBUS model only. This unit has [core:Scouts 8\"].",
+    "name": "Prelude Performer",
+    "nameRu": "Исполнительница прелюдии",
+    "ru": "Только модель SUCCUBUS. Этот юнит имеет [core:Scouts 8\"]."
+  }
+}
