@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": 18,
+  "catalogRevision": 19,
   "defaultFamily": "standard",
   "families": {
     "standard": {
       "currentBySchema": {
-        "1": "standard-r17-s1-e1"
+        "1": "standard-r18-s1-e1"
       },
       "releases": [
         {
@@ -585,6 +585,40 @@
             "url": "https://github.com/wh-rules/wh-rules-data/releases/download/standard-r17-s1-e1/standard-r17-s1-e1.zip"
           },
           "publishedAt": "2026-12-16T09:43:57Z"
+        },
+        {
+          "family": "standard",
+          "revision": 18,
+          "exportRevision": 1,
+          "tag": "standard-r18-s1-e1",
+          "rulesetRef": {
+            "id": "rs-6018567a7e3ba5918f02dce058c4f025f49ef393f8ce8ae4c1d775b6ff073a73",
+            "contentHash": "6018567a7e3ba5918f02dce058c4f025f49ef393f8ce8ae4c1d775b6ff073a73"
+          },
+          "baseRulesetRef": null,
+          "names": {
+            "en": "GW App 2.9.0 · MFM 1.7",
+            "ru": "Приложение GW 2.9.0 · MFM 1.7"
+          },
+          "scope": null,
+          "highlights": null,
+          "changeRefs": [
+            "mfm-1.7"
+          ],
+          "effectiveFrom": null,
+          "effectiveTo": null,
+          "appDataVersion": 1008,
+          "mfmVersion": "1.7",
+          "manifest": {
+            "path": "bundles/standard-r18-s1-e1/manifest.json",
+            "sha256": "aa23c3bd4860c0b8227624c644615c2ccf0df3b00dcf8bbfde6d4847ea56d4b0"
+          },
+          "archive": {
+            "path": "archives/standard-r18-s1-e1.zip",
+            "sha256": "d8511e9853d548516d1ed145b252ebbc3d56d6e61f7c9b1ce14e7320e525b377",
+            "url": "https://github.com/wh-rules/wh-rules-data/releases/download/standard-r18-s1-e1/standard-r18-s1-e1.zip"
+          },
+          "publishedAt": "2026-12-17T13:39:35Z"
         }
       ]
     },
