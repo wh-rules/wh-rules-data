@@ -1,0 +1,14 @@
+{
+  "STRATEGIC_COMMANDER": {
+    "en": "### Strategic Commander\nAt the start of the battle round, gain 1 CP if a model with this ability is your WARLORD.",
+    "ru": "### Strategic Commander | Стратегический командир\nВ начале боевого раунда получите 1 CP, если модель с этой способностью — ваш WARLORD."
+  },
+  "SUPER_HEAVY_WALKER": {
+    "en": "Each time a unit with this ability makes a **[gloss:normal-move:normal]**, **[gloss:advance:advance]** or **[gloss:fall-back-move:fall-back move]**:\n▪ Models in that unit can move through enemy models (including MONSTER/VEHICLE models, but excluding TITANIC models) and can move horizontally through sections of **[gloss:terrain-feature:terrain features]** that are 4\" or less in height.\n▪ Before moving that unit, you can select for all models in that unit to have the MOBILE keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 **[gloss:mortal-wound:mortal wounds]**.",
+    "ru": "Каждый раз, когда юнит с этой способностью совершает **[gloss:normal-move:обычный манёвр]** (normal move), **[gloss:advance:ускорение]** или **[gloss:fall-back-move:отступление]**:\n▪ Модели в этом юните могут перемещаться сквозь вражеские модели (включая модели MONSTER/VEHICLE, кроме моделей TITANIC) и могут перемещаться горизонтально сквозь части **элементов укрытий** (terrain features) высотой 4\" и менее.\n▪ Перед манёвром этого юнита вы можете выбрать, чтобы все модели в этом юните имели ключевое слово MOBILE до окончания этого манёвра. Если вы делаете это, то когда этот манёвр заканчивается, бросьте один D6. На 1 этот юнит получает D3 **[gloss:mortal-wound:смертельных ранений]**."
+  },
+  "TACTICAL_LEADER": {
+    "en": "Once per battle round for your army, when you target this unit with a core Stratagem, reduce the cost of that use by 1 CP.",
+    "ru": "Один раз за боевой раунд на армию, когда вы выбираете этот юнит целью базовой стратагемы, уменьшите стоимость этого применения на 1 CP."
+  }
+}

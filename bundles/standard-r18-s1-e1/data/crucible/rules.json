@@ -1,0 +1,192 @@
+{
+  "abilities": {
+    "CRUCIBLE": {
+      "en": "A CHARACTER created using Crucible rules has the Crucible ability. Your army may include up to three units with the Crucible ability and these units cannot be given Enhancements.",
+      "name": "Crucible",
+      "ru": "CHARACTER, созданный по правилам Crucible, имеет способность Crucible. Ваша армия может включать до трёх юнитов со способностью Crucible, и им нельзя давать улучшения."
+    }
+  },
+  "allowsEnhancements": false,
+  "bodyguardAliases": {
+    "custodian guard": [
+      "Custodian Guard Sodality",
+      "Custodian Guard Sodality with Adrasite Spears",
+      "Custodian Guard Sodality with Pyrithite Spears"
+    ],
+    "death company marines with bolt rifles": [
+      "Death Company Marines with Boltguns"
+    ],
+    "electro-priests": [
+      "Corpuscarii Electro-Priests",
+      "Fulgurite Electro-Priests"
+    ],
+    "emperor's children terminator squad": [
+      "Chaos Terminators"
+    ],
+    "grey knights terminator squad": [
+      "Brotherhood Terminator Squad"
+    ],
+    "kataphrons": [
+      "Kataphron Breachers",
+      "Kataphron Destroyers"
+    ],
+    "prosecutors": [
+      "Prosecutor Squad"
+    ],
+    "purifiers": [
+      "Purifier Squad"
+    ],
+    "raiders": [
+      "Red Corsairs Raiders"
+    ],
+    "tactical squad": [],
+    "terminator squad": [
+      "Chaos Terminators"
+    ],
+    "tyranid warriors": [
+      "Tyranid Warriors with Melee Bio-weapons",
+      "Tyranid Warriors with Ranged Bio-weapons"
+    ],
+    "vigilators": [
+      "Vigilator Squad"
+    ],
+    "witchseekers": [
+      "Witchseeker Squad"
+    ]
+  },
+  "bodyguardKeywords": [
+    {
+      "all": [
+        "Battleline"
+      ],
+      "exclude": [],
+      "prefix": "astra militarum battleline"
+    },
+    {
+      "all": [
+        "Kill Team"
+      ],
+      "exclude": [
+        "Fly",
+        "Gravis",
+        "Terminator"
+      ],
+      "prefix": "kill team units"
+    },
+    {
+      "all": [
+        "Imperium",
+        "Battleline"
+      ],
+      "exclude": [],
+      "prefix": "imperium battleline"
+    },
+    {
+      "all": [
+        "Tacticus"
+      ],
+      "exclude": [
+        "Fly"
+      ],
+      "prefix": "tacticus units"
+    },
+    {
+      "all": [
+        "Gravis"
+      ],
+      "exclude": [
+        "Fly"
+      ],
+      "prefix": "gravis units"
+    }
+  ],
+  "defaultAbilityCount": 1,
+  "defaultRangedLimit": 1,
+  "extraWeaponCost": 5,
+  "factions": {
+    "adepta-sororitas": {},
+    "adeptus-custodes": {},
+    "adeptus-mechanicus": {},
+    "aeldari": {},
+    "astra-militarum": {},
+    "black-templars": {
+      "excludedKeywords": [
+        "PSYKER"
+      ],
+      "inherits": "space-marines"
+    },
+    "blood-angels": {
+      "inherits": "space-marines"
+    },
+    "chaos-daemons": {},
+    "chaos-space-marines": {},
+    "dark-angels": {
+      "inherits": "space-marines"
+    },
+    "death-guard": {},
+    "deathwatch": {
+      "inherits": "space-marines",
+      "name": "Deathwatch"
+    },
+    "drukhari": {},
+    "emperors-children": {},
+    "genestealer-cults": {},
+    "grey-knights": {},
+    "imperial-agents": {},
+    "leagues-of-votann": {},
+    "necrons": {},
+    "orks": {},
+    "space-marines": {},
+    "space-wolves": {
+      "inherits": "space-marines"
+    },
+    "tau-empire": {},
+    "thousand-sons": {},
+    "tyranids": {},
+    "world-eaters": {}
+  },
+  "includedWeapons": 2,
+  "patronBodyguardExcludes": {
+    "Infantry": [
+      "Possessed"
+    ]
+  },
+  "patronBodyguardRequires": "Daemon",
+  "patronGods": [
+    "KHORNE",
+    "NURGLE",
+    "SLAANESH",
+    "TZEENTCH"
+  ],
+  "requiredWeaponCategory": "melee",
+  "role": "leader",
+  "selectionText": {
+    "pairedAbilities": {
+      "en": "1 general or 2 CRYPTEK",
+      "ru": "1 общая или 2 CRYPTEK"
+    },
+    "walker": {
+      "en": "Choose a primary and an auxiliary loadout. Some primary loadouts also require a second arm.",
+      "ru": "Выберите основное и вспомогательное вооружение. Для некоторых основных орудий нужна вторая рука."
+    },
+    "weapons": {
+      "en": "Choose at least one melee weapon. The third and subsequent weapons cost 5 points each unless individually priced.",
+      "ru": "Нужно хотя бы одно оружие ближнего боя. Третье и последующее оружие стоит по 5 очков, если для него не указана своя цена."
+    }
+  },
+  "specialismHints": {
+    "Cherub": {
+      "en": "Once per battle, gain a Miracle die after this unit performs an Act of Faith.",
+      "ru": "Раз за бой после Act of Faith своего юнита даёт один Miracle die."
+    },
+    "Eldritch Flames": {
+      "en": "In your Shooting phase, deny cover to one enemy hit by the character for the rest of the phase.",
+      "ru": "В свою фазу стрельбы герой лишает одну поражённую цель укрытия до конца фазы."
+    },
+    "Path of the Witch": {
+      "en": "The character gains PSYKER.",
+      "ru": "Персонаж получает PSYKER."
+    }
+  },
+  "unitLimit": 3
+}
