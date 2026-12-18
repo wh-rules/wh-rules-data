@@ -1,0 +1,88 @@
+{
+  "default": {
+    "detachmentOverrides": {
+      "xenos resilience": {
+        "note": {
+          "en": "With Claw of Ascension, spend 2 Resurgence points to return one of the listed units in Cult Ambush.",
+          "ru": "С Claw of Ascension потратьте 2 Resurgence points, чтобы вернуть один из указанных юнитов в Cult Ambush."
+        },
+        "spends": [
+          {
+            "cost": 2,
+            "label": "Claw of Ascension Hybrid Metamorphs ×5"
+          },
+          {
+            "cost": 2,
+            "label": "Claw of Ascension Atalan Jackals ×5"
+          }
+        ],
+        "startBonus": null
+      }
+    },
+    "kind": "counter",
+    "label": "Resurgence points",
+    "min": 0,
+    "note": {
+      "en": "When a unit whose non-CHARACTER models all have Cult Ambush is destroyed, spend the points above to return the non-CHARACTER models at Starting Strength and place a Cult Ambush marker. Points are set at the start of battle and are not replenished. The Deeds That Speak to the Masses enhancement starts you with +2.",
+      "ru": "При уничтожении отряда, у которого все модели, кроме CHARACTER, имеют Cult Ambush, потратьте указанные очки. Верните модели без CHARACTER в начальной численности и поставьте маркер Cult Ambush. Очки задаются в начале боя и не восполняются. Улучшение Deeds That Speak to the Masses даёт +2 к старту."
+    },
+    "ruleName": "Cult Ambush",
+    "slug": "genestealer-cults",
+    "spends": [
+      {
+        "cost": 3,
+        "label": "Aberrants ×5"
+      },
+      {
+        "cost": 6,
+        "label": "Aberrants ×10"
+      },
+      {
+        "cost": 2,
+        "label": "Acolytes / Metamorphs ×5"
+      },
+      {
+        "cost": 3,
+        "label": "Acolytes / Metamorphs ×10"
+      },
+      {
+        "cost": 2,
+        "label": "Atalan Jackals ×5"
+      },
+      {
+        "cost": 5,
+        "label": "Atalan Jackals ×9"
+      },
+      {
+        "cost": 5,
+        "label": "Atalan Jackals ×10"
+      },
+      {
+        "cost": 2,
+        "label": "Neophytes ×10"
+      },
+      {
+        "cost": 5,
+        "label": "Neophytes ×20"
+      },
+      {
+        "cost": 2,
+        "label": "Purestrains ×5"
+      },
+      {
+        "cost": 5,
+        "label": "Purestrains ×10"
+      }
+    ],
+    "start": {
+      "combatPatrol": 2,
+      "incursion": 6,
+      "onslaught": 14,
+      "strikeForce": 10
+    },
+    "startBonus": {
+      "amount": 2,
+      "label": "Deeds That Speak to the Masses"
+    }
+  }
+}
