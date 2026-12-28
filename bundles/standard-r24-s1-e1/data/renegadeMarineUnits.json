@@ -1,0 +1,26 @@
+{
+  "armies": [
+    "chaos-space-marines",
+    "death-guard",
+    "thousand-sons",
+    "world-eaters"
+  ],
+  "sicaranExcludedWeapons": [
+    "Arcus Multi-launcher",
+    "Omega Plasma Array"
+  ],
+  "sicaranInstruction": {
+    "en": "The Herakles-pattern Autocannon can be replaced with 1 Punisher Rotary Cannon or 1 Venator Neutron Laser.",
+    "ru": "Herakles-pattern Autocannon можно заменить на 1 Punisher Rotary Cannon или 1 Venator Neutron Laser."
+  },
+  "units": [
+    "cerberus",
+    "falchion",
+    "kratos",
+    "mastodon",
+    "rapier-carrier",
+    "sicaran",
+    "terrax-pattern-termite",
+    "typhon"
+  ]
+}

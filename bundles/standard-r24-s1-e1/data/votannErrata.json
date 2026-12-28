@@ -1,0 +1,36 @@
+{
+  "GRAVITON_VAULT": {
+    "en": "LEAGUES OF VOTANN model only. After this unit attacks in any phase, you can select an enemy unit hit by those attacks. It is suppressed until the start of your next Command phase. Subtract 1 from Hit rolls made by a suppressed unit.",
+    "name": "Graviton Vault",
+    "req": [
+      {
+        "fac": [
+          "Leagues of Votann"
+        ]
+      }
+    ],
+    "ru": "Только модель LEAGUES OF VOTANN. В любой фазе после атак этого юнита вы можете выбрать вражеский юнит, по которому попала хотя бы одна из них. Выбранный юнит подавлен до начала вашей следующей фазы командования. Вычитайте 1 из бросков на попадание подавленного юнита."
+  },
+  "MANTLE_OF_ELDERS": {
+    "en": "IRON-MASTER or MEMNYR STRATEGIST model only. This unit’s ranged attacks have [IGNORES COVER].",
+    "name": "Mantle of Elders",
+    "req": [
+      {
+        "kw": [
+          "Iron-master"
+        ]
+      },
+      {
+        "kw": [
+          "Memnyr Strategist"
+        ]
+      }
+    ],
+    "ru": "Только модель IRON-MASTER или MEMNYR STRATEGIST. Атаки дальнего боя этого юнита имеют [IGNORES COVER]."
+  },
+  "WRIT_OF_ACQUISITION": {
+    "en": "LEAGUES OF VOTANN model only. While your army has Hostile Acquisition, this unit’s ranged attacks have [ASSAULT].",
+    "name": "Writ of Acquisition",
+    "ru": "Только модель LEAGUES OF VOTANN. Пока ваша армия имеет Hostile Acquisition, атаки дальнего боя этого юнита имеют [ASSAULT]."
+  }
+}

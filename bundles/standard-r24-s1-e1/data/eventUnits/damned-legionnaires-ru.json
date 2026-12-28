@@ -1,0 +1,28 @@
+{
+  "namesRu": {
+    "Combat Squads": "Боевые отделения",
+    "Legionnaire Banner": "Знамя легионера",
+    "Vengeful Spectres": "Мстительные призраки"
+  },
+  "ru": {
+    "abilities": {
+      "Combat Squads": "На этапе объявления боевых формирований вы можете разделить этот юнит на два юнита так, чтобы число моделей в них было как можно более равным. При разделении запишите, какие модели входят в каждый из двух новых юнитов.",
+      "Vengeful Spectres": "В вашей фазе стрельбы или в фазе боя, когда этот юнит завершил свои атаки, выберите один вражеский юнит (кроме юнитов MONSTER/VEHICLE), по которому попали эти атаки. Этот юнит совершает **[gloss:battle-shock-test:бросок на боевой шок]** с модификатором -1 к этому **броску на боевой шок**."
+    },
+    "aliasesRu": [
+      "легионеры проклятых",
+      "проклятые легионеры"
+    ],
+    "loadout": "**Legionnaire Sergeant вооружён:** 1 Bolt Pistol; 1 Chainsword.\n\n**Каждый Legionnaire вооружён:** 1 Boltgun; 1 Bolt Pistol; 1 Spectral Weapon.",
+    "options": [
+      "Bolt Pistol у Legionnaire Sergeant можно заменить на 1 Plasma Pistol.",
+      "Chainsword у Legionnaire Sergeant можно заменить на 1 Blazing Blade.",
+      "У 1 модели Legionnaire можно заменить Boltgun на 1 Heavy Flamer.",
+      "У 1 модели Legionnaire можно заменить Boltgun на одно из следующего:\n▪ 1 Meltagun\n▪ 1 Plasma Gun",
+      "1 модель Legionnaire с Boltgun можно снабдить 1 Legionnaire Banner."
+    ],
+    "wargearAbilities": {
+      "Legionnaire Banner": "В конце вашей фазы движения, если этот юнит контролирует **[gloss:objective:цель]**, эта **цель** становится **[gloss:secured-objective:закреплённой]**."
+    }
+  }
+}
